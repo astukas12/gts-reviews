@@ -1,0 +1,313 @@
+{
+  "meta": {
+    "as_of": {
+      "slate_id": "2026-12-04-fri",
+      "window": "FRI",
+      "sheet_file": "2026-12-04_CFB_FRI.xlsx",
+      "sheet_md5": "e6cda061e0a18b62417f70f03c1b0d76",
+      "sheet_modified": "2026-12-04 10:42 ET",
+      "lines_source": "Pinnacle 2026-12-04",
+      "lines_file": "market_2026-12-04_1035_FRI.rds",
+      "lines_pulled_at": "2026-12-04 10:35 ET",
+      "newer_market_pull_than_sheet": false,
+      "newest_market_file": "market_2026-12-04_1035_FRI.rds",
+      "props_file": "pinnacle_props_2026-12-04_1024_FRI.rds",
+      "props_pulled_at": "2026-12-04 10:24 ET",
+      "props_rows": 0,
+      "availability_file": "2026-12-04_CFB_FRI_outs.csv",
+      "availability_pulled_at": "2026-12-04 10:42 ET",
+      "built_at": "2026-12-04 10:59 ET",
+      "footer": "Lines as of 2026-12-04 10:35 ET"
+    },
+    "rule": "Built by R/research_page_sync.R from the sheet workbook, the market and props files the build read, and the build's OUT list. No second source."
+  },
+  "games": [
+    {
+      "away": "JACST",
+      "home": "LIB",
+      "fav": "LIB",
+      "dog": "JACST",
+      "spread": 10.5,
+      "total": 51,
+      "label": "LIB -10.5",
+      "implied": {
+        "LIB": 30.75,
+        "JACST": 20.25
+      },
+      "market_source": "Pinnacle 2026-12-04",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    },
+    {
+      "away": "LT",
+      "home": "GSU",
+      "fav": "GSU",
+      "dog": "LT",
+      "spread": 3,
+      "total": 50.5,
+      "label": "GSU -3.0",
+      "implied": {
+        "GSU": 26.75,
+        "LT": 23.75
+      },
+      "market_source": "Pinnacle 2026-12-04",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    },
+    {
+      "away": "SDSU",
+      "home": "BSU",
+      "fav": "BSU",
+      "dog": "SDSU",
+      "spread": 17.5,
+      "total": 57.5,
+      "label": "BSU -17.5",
+      "implied": {
+        "BSU": 37.5,
+        "SDSU": 20
+      },
+      "market_source": "Pinnacle 2026-12-04",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    },
+    {
+      "away": "TTU",
+      "home": "UTAH",
+      "fav": "UTAH",
+      "dog": "TTU",
+      "spread": 2.5,
+      "total": 61.5,
+      "label": "UTAH -2.5",
+      "implied": {
+        "UTAH": 32,
+        "TTU": 29.5
+      },
+      "market_source": "Pinnacle 2026-12-04",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    },
+    {
+      "away": "NDSU",
+      "home": "UNM",
+      "fav": "UNM",
+      "dog": "NDSU",
+      "spread": 9.5,
+      "total": 39,
+      "label": "UNM -9.5",
+      "implied": {
+        "UNM": 24.25,
+        "NDSU": 14.75
+      },
+      "market_source": "Pinnacle 2026-12-04",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    }
+  ],
+  "teams": {
+    "JACST": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 10:24 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-04_1024_FRI.rds"
+      }
+    },
+    "LT": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 10:24 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-04_1024_FRI.rds"
+      }
+    },
+    "TTU": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 10:24 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-04_1024_FRI.rds"
+      }
+    },
+    "SDSU": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 10:24 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-04_1024_FRI.rds"
+      }
+    },
+    "NDSU": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 10:24 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-04_1024_FRI.rds"
+      }
+    },
+    "LIB": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 10:24 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-04_1024_FRI.rds"
+      }
+    },
+    "GSU": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 10:24 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-04_1024_FRI.rds"
+      }
+    },
+    "UTAH": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 10:24 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-04_1024_FRI.rds"
+      }
+    },
+    "BSU": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 10:24 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-04_1024_FRI.rds"
+      }
+    },
+    "UNM": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 10:24 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-04_1024_FRI.rds"
+      }
+    }
+  },
+  "availability": {
+    "outs": [
+      {
+        "team": "UNM",
+        "player": "James Laubstein",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "UNM",
+        "player": "Jack Layne",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "GSU",
+        "player": "Jeremiah Ware",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "GSU",
+        "player": "Terrance Gibbs",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "LIB",
+        "player": "Justin Marshall",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "NDSU",
+        "player": "Braylon Toliver",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "SDSU",
+        "player": "Bert Emanuel Jr.",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "SDSU",
+        "player": "Jacob Bostick",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "LT",
+        "player": "Dane Benedix",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "TTU",
+        "player": "Jalen Jones",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "TTU",
+        "player": "Donte Lee Jr.",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "UNM",
+        "player": "Shawn Miller",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "UNM",
+        "player": "Abraham Williams",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "UNM",
+        "player": "Massiah Mingo",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "UNM",
+        "player": "Troy Omeire",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "SDSU",
+        "player": "Jack Ellis",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "SDSU",
+        "player": "De'yhare Overstreet-Glover",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "SDSU",
+        "player": "Craig Walker",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "GSU",
+        "player": "King Phillips",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "GSU",
+        "player": "Ashton Hollins",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "LIB",
+        "player": "Bryce Randolph",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "NDSU",
+        "player": "Cash Danner",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "NDSU",
+        "player": "Drake Schlosser",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      },
+      {
+        "team": "NDSU",
+        "player": "Kye Schlichting",
+        "source": "DK status OUT (live draftables 4 Dec)"
+      }
+    ],
+    "source": "2026-12-04_CFB_FRI_outs.csv"
+  }
+}

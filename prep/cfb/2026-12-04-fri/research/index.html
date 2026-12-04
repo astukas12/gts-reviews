@@ -1,6 +1,3 @@
-<!doctype html>
-<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<style>html{background:#0e1014}body{margin:0}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
 <title>Game Research Cards</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
@@ -132,20 +129,19 @@ details{margin-top:8px;font-size:12px;color:var(--mute)}details pre{white-space:
 
 .hero{background:#FFE500;color:#111;margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 18px);padding-bottom:18px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));border-bottom:4px solid #111}
 .hin{max-width:760px;margin:0 auto;display:flex;gap:16px;align-items:center}
-.hin img{border-radius:14px;border:3px solid #111;flex:0 0 auto;height:auto;width:112px;box-shadow:0 4px 0 #111}
-.hb{font:700 13px var(--disp);letter-spacing:.16em;text-transform:uppercase;color:#111}
-.hero h1{color:#111;margin:4px 0 6px;font-size:28px;line-height:1.1}
+.hin img{border-radius:12px;border:3px solid #111;flex:0 0 auto;height:auto;width:78px}
+.hb{font:700 11px var(--disp);letter-spacing:.14em;text-transform:uppercase;color:#111;opacity:.8}
+.hero h1{color:#111;margin:4px 0 6px;font-size:23px}
 .hs{font-size:13px;line-height:1.4;color:#222}
 body::before{display:none}
 .tabs{padding-top:calc(env(safe-area-inset-top,0px) + 10px);top:0}
 .blk>h3{border-left:5px solid var(--gold);padding-left:10px}
 .match{border-left:5px solid var(--gold);padding-left:12px}
-.foot{display:flex;gap:12px;align-items:center;margin-top:28px;padding-top:16px;border-top:2px solid var(--gold)}.foot img{width:72px;height:auto;border-radius:10px}.topbar{background:#000;border-bottom:3px solid #FFE500;margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));padding:6px max(16px,env(safe-area-inset-left,0px));display:flex;justify-content:space-between;align-items:center}.topbar b{font:700 13px var(--disp);letter-spacing:.14em;text-transform:uppercase;color:#FFE500}.topbar a{color:#FFE500;border:1px solid #FFE500;border-radius:6px;padding:3px 10px;font:600 13px var(--body);text-decoration:none}@media(max-width:520px){.hin{flex-direction:column;align-items:flex-start}.hin img{width:96px}.hero h1{font-size:24px}}
+.foot{display:flex;gap:12px;align-items:center;margin-top:28px;padding-top:16px;border-top:2px solid var(--gold)}.foot img{width:44px;height:auto;border-radius:8px}
+.asof{display:inline-block;background:#111;color:#FFE500;font:700 12px var(--body);padding:4px 10px;border-radius:6px;margin:2px 0 8px}.asof.warn{background:#b3261e;color:#fff}.asof:empty{display:none}.pt{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}.pt th{color:var(--mute);font-weight:600;text-align:left;padding:4px 6px;border-bottom:1px solid var(--line)}.pt td{padding:5px 6px;border-bottom:1px solid var(--line)}
 </style>
 
-</head><body>
-<div class="topbar"><b>Golden Ticket Sims</b><a href="../../">&larr; Back</a></div>
-<div class="hero"><div class="hin"><img src="logo.jpg" alt="Golden Ticket Sims" width="112" height="146"><div><div class="hb">Golden Ticket Sims · Research Center</div><h1>Championship Friday: The Data Behind the Sim</h1><div class="hs">Fri 4 Dec 2026 · five title games. Results, usage, routes by week, goal-line work, receiving mix, depth charts and our estimated roles, injuries and props. Each section is tagged with the sim input it feeds.</div></div></div></div>
+<div class="hero"><div class="hin"><img src="logo.jpg" alt="Golden Ticket Sims" width="86" height="112"><div><div class="hb">Golden Ticket Sims · Research Center</div><h1>Championship Friday: The Data Behind the Sim</h1><div class="asof" id="asof"></div><div class="hs">Fri 4 Dec 2026 · five title games. Results, usage, routes by week, goal-line work, receiving mix, depth charts and our estimated roles, injuries and props. Each section is tagged with the sim input it feeds.</div></div></div></div>
 <div class="wrap">
 <nav class="tabs" id="tabs" role="tablist" aria-label="Games"></nav>
 <main id="game" class="game"></main>
@@ -223,7 +219,7 @@ function dataView(t){
  const tc=t[3],gl=R.game_log,st={},posx=R.receiving_pos_existing||{};
  (R.availability.dk_status_live&&R.availability.dk_status_live.length?R.availability.dk_status_live:R.availability.dk_status_flags||[]).forEach(x=>{if(x&&x.name)st[x.name]=x.status});
  t[6].concat(t[7]).forEach(p=>{if(p[3]&&!st[p[0]])st[p[0]]=p[3]});
- const missBy={};(R.missed_games||[]).forEach(m=>missBy[m.player]=m);
+ const missBy={};(R.missed_games||[]).forEach(m=>missBy[m.player]=m);((R.n5||{}).missed_games||[]).forEach(m=>{const o=missBy[m.player]||{};missBy[m.player]=Object.assign({},o,{missed_weeks:m.missed_weeks||o.missed_weeks,reason:m.reason,detail:m.detail})});
  const qbg={};(R.qb_by_game||[]).forEach(g=>{if(g.label)qbg[g.wk]=g.label});
  const maxy=Math.max(...gl.map(g=>Math.max(g.rush_yds,g.pass_yds)));
  const qbBy={};(R.qb_by_game||[]).forEach(g=>qbBy[g.wk]=g);
@@ -237,10 +233,10 @@ function dataView(t){
  const role=(p,kind)=>{const d=p.delta_last3,dc=d>.04?'up':d<-.04?'dn':'',m=missBy[p.player],mw=m?m.missed_weeks:[],a=amf[p.player];
   const sh=p.weekly_share.map((v,i)=>p.weeks_uncharted&&p.weeks_uncharted.includes(gl[i].wk)?null:v);
   const rr=a&&a.route_rate.some(x=>x!=null)?`<div class="sub2" style="margin:6px 0 0">Routes run (% of pass plays), raw routes under it</div>${chartBars(a.route_rate.map(x=>x==null?null:x/100),gl,tc,null,{miss:mw,qb:qbg,h:66,max:1.05,lab:v=>Math.round(v*100)})}${rawRow(a.routes,mw,gl)}${a.derived_weeks&&a.derived_weeks.length?`<div class="meta">Week ${a.derived_weeks.join(', ')} routes are derived from the season total.</div>`:''}`:'';
-  return `<div class="card"><div class="top"><span class="nm">${p.player}<span class="pos">${(posx[p.player]||p.pos).replace('HB','RB')} · ${money(p.dk_salary)}</span>${badge(st[p.player])}</span><span class="delta ${dc}">${d>=0?'+':''}${Math.round(d*100)} pts last 3</span></div>
+  return `<div class="card"><div class="top"><span class="nm">${p.player}<span class="pos">${(posx[p.player]||p.pos||'').replace('HB','RB')} · ${money(p.dk_salary)}</span>${badge(st[p.player])}</span><span class="delta ${dc}">${d>=0?'+':''}${Math.round(d*100)} pts last 3</span></div>
   ${(()=>{const w=(R.raw||{})[p.player];if(!w)return '';const r=w.rush,c=w.rec,L=[];if(r&&r.att>=5)L.push(`Rushing <b>${r.att}</b> att · <b>${r.yds}</b> yds · <b>${r.ypc}</b> ypc · <b>${r.td}</b> TD`);if(c&&c.targets>=5)L.push(`Receiving <b>${c.targets}</b> tgt · <b>${c.catches}</b> rec · <b>${c.yds}</b> yds · <b>${c.td}</b> TD`);return L.map(x=>`<div class="meta" style="margin-top:4px">${x}</div>`).join('')})()}<div class="meta" style="margin:6px 0 2px"><b>${pct(p.season_share)}</b> of ${kind} this season (<b>${p.total}</b> of ${Math.round(p.total/p.season_share)}) · <b>${pct(p.last3_share)}</b> last 3</div>
   <div class="sub2" style="margin:0">${kind==='carries'?'Carry':'Target'} share by game, with raw ${kind} under it</div>${chartBars(sh,gl,tc,p.season_share,{miss:mw,qb:qbg})}${rawRow(p.weekly_n,mw,gl)}${rr}
-  ${m?`<div class="flag">Missed week ${mw.join(', ')}. Reason: ${m.reason==='unknown'?'not on file':'mentioned in our notes'}.</div>`:''}${p.role_flag?`<div class="flag">Role note: ${p.role_flag}</div>`:''}</div>`};
+  ${m?`<div class="flag">Missed week ${mw.join(', ')}. Reason: ${m.reason==='unknown'?'not on file':m.reason}${m.detail?' ('+m.detail+')':''}.</div>`:''}${p.role_flag?`<div class="flag">Role note: ${p.role_flag}</div>`:''}</div>`};
  const pairRow=(n,a,b,ns,nl)=>`<div class="pair"><div class="nm2">${n}</div><div><div class="pbar"><i style="width:${a?a.share*100/.8:0}%;background:${tc}"></i></div><div class="pbar"><i style="width:${b?b.share*100/.8:0}%;background:var(--gold)"></i></div><small>Season ${a?pct(a.share)+' ('+a.n+' of '+ns+')':'0%'} · last 4 ${b?pct(b.share)+' ('+b.n+' of '+nl+')':'0%'}</small></div></div>`;
  const glB=(title,sea,l4)=>{const names=[];(sea.players||[]).slice(0,5).forEach(x=>names.push(x.player));(l4.players||[]).slice(0,4).forEach(x=>{if(!names.includes(x.player))names.push(x.player)});
   return `<div class="sub2">${title} · ${sea.n_plays} plays this season, ${l4.n_plays} in the last 4</div>`+(names.length?names.map(n=>pairRow(n,(sea.players||[]).find(x=>x.player===n),(l4.players||[]).find(x=>x.player===n),sea.n_plays,l4.n_plays)).join(''):'<div class="empty">No plays found.</div>')};
@@ -281,8 +277,8 @@ function dataView(t){
  let est=`<div class="sub2" style="margin-top:14px">Our estimated depth chart and roles</div><div class="meta" style="margin-bottom:6px">Built from our data only: recent carries, targets, routes, goal-line work and DK status. Gold means we disagree with the school chart.</div>`;
  ['QB','RB','WR','TE'].forEach(g=>{est+=`<div class="estg"><div class="estt">${g}</div>${(E3[g]||[]).map(p=>e3row(p,g)).join('')||'<div class="meta">No data.</div>'}</div>`});
  (R.official_starters_not_in_our_list||[]).forEach(x=>{est+=`<div class="flag">School chart has ${x.name} (${x.group} #${x.official_rank}), but he has little or no charted usage in our data.</div>`});
- const av=R.availability,flags=(av.dk_status_live&&av.dk_status_live.length?av.dk_status_live:av.dk_status_flags)||[],pr=R.props,news=av.news_items||[];
- const mg=(R.missed_games||[]);
+ const ab=AB[t[1]]||t[1],LV=D.live||{},lt=(LV.teams||{})[ab],av=R.availability,flags=((av.dk_status_live&&av.dk_status_live.length?av.dk_status_live:av.dk_status_flags)||[]).slice(),pr=(lt&&lt.props)||R.props,news=av.news_items||[];((LV.availability||{}).outs||[]).filter(o=>o.team===ab&&!flags.some(f=>(f.name||f.player)===o.player)).forEach(o=>flags.push({name:o.player,pos:'',status:'OUT'}));
+ const mg=(()=>{const o=Object.values(missBy);return o})();
  return `<section class="team">
  <div class="blk"><h3>Results and team stats<span class="tag">feeds team total, pass rate</span></h3><p>How ${t[0]} has played in 2026: score, yards split by run and pass, and who threw. QB changes and splits are inferred from pass attempts.</p>
  <div class="leg"><span><s style="background:${tc}"></s>Rush yards and carries</span><span><s style="background:var(--gold)"></s>Pass yards and completions/attempts</span></div>${rows}
@@ -295,14 +291,20 @@ function dataView(t){
  <div class="blk"><h3>Quarterbacks by game<span class="tag">feeds QB share and pass volume</span></h3><p>Every QB who threw, game by game. Gold rows are the starter, others came in as a split or change.</p><div style="overflow-x:auto"><table class="tb"><thead><tr><th>Wk</th><th>QB</th><th>C/A</th><th>Yds</th><th>TD</th><th>INT</th><th>Runs</th></tr></thead><tbody>${(R.qb_by_game||[]).map(g=>g.qbs.filter(x=>x.att>=1).map(x=>`<tr class="${x.passer===g.starter_inferred?'st':''}"><td>${g.wk}</td><td>${lastn(x.passer)}</td><td>${x.comp}/${x.att}</td><td>${x.yds}</td><td>${x.td}</td><td>${x.int}</td><td>${x.rush_att}</td></tr>`).join('')).join('')}</tbody></table></div></div>
  <div class="blk"><h3>What kind of receiving<span class="tag">feeds depth columns</span></h3><p>Share of each player's targets at each depth past the line, in yards. Darker cells are where the work is. Backs and tight ends included.</p><div class="chips" style="margin-bottom:10px">${fb}</div>${heat||'<div class="empty">No players at this position with enough targets.</div>'}</div>
  <div class="blk"><h3>Depth chart and roles<span class="tag">decides who is in the sheet</span></h3>${dch}${est}</div>
+ ${((R.n5||{}).team_notes||[]).length?`<div class="blk"><h3>From the team's game notes</h3><p>Role, injury and context items from the school's own notes.</p>${R.n5.team_notes.map(n=>`<div class="card"><div class="meta"><b>${n.type.toUpperCase()}</b> · ${n.date}</div><div style="font-size:14px;margin-top:4px">${n.text}</div><div class="meta" style="margin-top:4px;font-size:11px">${n.source}</div></div>`).join('')}${((R.n5||{}).qb_changes||[]).length?`<div class="sub2">QB changes</div>${R.n5.qb_changes.map(q=>`<div class="card meta">${q.games}: ${q.from} to ${q.to}. Reason: ${String(q.reason).replace(/^unknown.*/,'not stated in the notes')}</div>`).join('')}`:''}</div>`:`<div class="blk"><h3>From the team's game notes</h3><div class="empty">No current game notes on file for ${t[0]} yet.</div></div>`}
  <div class="blk"><h3>Injury news and availability</h3>${flags.length?`<div class="chips">${flags.map(x=>`<span class="chip">${x.name||x.player||x} ${x.pos||''}${badge(x.status)}</span>`).join('')}</div>`:'<div class="empty">No DraftKings status flags on skill players.</div>'}
  ${news.map(n=>`<div class="card" style="margin-top:8px"><div class="meta"><b>${n.date}</b> · ${n.source}</div><div style="font-size:14px;margin-top:4px">${n.item}</div></div>`).join('')}
  <div class="card meta" style="margin-top:8px">${av.conference_report||t[8]}</div>${news.length?'':`<div class="meta" style="margin-top:6px">${av.news_null_reason||'No dated injury news found.'}</div>`}
- ${mg.length?`<div class="sub2">Missed games this season</div><div class="card meta">${mg.map(m=>`<div><b>${m.player}</b>: week ${m.missed_weeks.join(', ')} · ${m.reason==='unknown'?'reason not on file':'noted in our files'}</div>`).join('')}</div>`:''}</div>
- <div class="blk"><h3>Props<span class="tag">anchors the sim</span></h3>${pr.lines?pr.lines.map(l=>`<div class="card meta">${JSON.stringify(l)}</div>`).join(''):`<div class="empty">No player props are posted for this game yet (checked ${pr.pull_time}). When lines post, the sim lines up with them first and ETR is the fallback.</div>`}</div>
+ ${mg.length?`<div class="sub2">Missed games this season</div><div class="card meta">${mg.map(m=>`<div><b>${m.player}</b>: week ${m.missed_weeks.join(', ')} · ${m.reason==='unknown'?'reason not on file':m.reason}${m.detail?' · '+m.detail:''}</div>`).join('')}</div>`:''}</div>
+ <div class="blk"><h3>Props<span class="tag">anchors the sim</span></h3>${pr.lines&&pr.lines.length?`<div class="sub2">Pulled ${pr.pull_time||''} · ${pr.source||''}</div><div style="overflow-x:auto"><table class="pt"><thead><tr><th>Player</th><th>Market</th><th>Line</th><th>Over</th><th>Under</th></tr></thead><tbody>${pr.lines.map(l=>`<tr><td>${l.player}</td><td>${l.market}</td><td><b>${l.line}</b></td><td>${l.price??''}</td><td>${l.price_under??''}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">No player props are posted for this game yet (checked ${pr.pull_time}). When lines post, the sim lines up with them first and ETR is the fallback.</div>`}</div>
  </section>`}
 
-let RF='All';
+let RF='All',CUR=[0,0];
+function applyLive(){const L=D.live;if(!L)return;
+ (L.games||[]).forEach(pg=>{G.forEach(g=>{const a=g.T[0],b=g.T[1];if((AB[a[1]]||a[1])===pg.away&&(AB[b[1]]||b[1])===pg.home){g.sp=pg.label;g.tot=pg.total;if(pg.implied){a[10]=pg.implied[pg.away]??a[10];b[10]=pg.implied[pg.home]??b[10]}}})});
+ const m=(L.meta||{}).as_of||{},e=document.getElementById('asof');if(e){e.textContent=m.footer?m.footer+(m.props_pulled_at?' · Props checked '+m.props_pulled_at.replace('2026-12-04 ',''):''):'';e.className='asof'+((L.meta||{}).warning?' warn':'');if((L.meta||{}).warning)e.textContent+=' · A newer odds pull exists'}}
+function LIVEAPPLY(){applyLive()}
+function loadLive(rerender){return fetch('data/page_live.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j)return;const old=D.live&&D.live.meta&&D.live.meta.as_of&&D.live.meta.as_of.built_at;D.live=j;applyLive();if(rerender&&old!==(j.meta.as_of||{}).built_at)show(CUR[0],CUR[1])}).catch(()=>{})}
 const $=s=>document.querySelector(s), money=n=>n?'$'+n.toLocaleString():'';
 const pct=x=>Math.round(x*100)+'%', fmt=n=>n.toLocaleString();
 function badge(s){return s?`<span class="badge ${s}">${s==='Q'?'QUESTIONABLE':s==='D'?'DOUBTFUL':s==='P'?'PROBABLE':s}</span>`:''}
@@ -318,7 +320,7 @@ function facts(t){
  const qr=bk.find(p=>p[1]==='QB'&&p[5]>=.12); if(qr) out.push(`<b>QB runs:</b> ${qr[0]} takes ${pct(qr[5])} of the carries (${qr[7]} rushing TD).`);
  const r=rc[0]; out.push(`<b>Top target ${r[0]}:</b> ${pct(r[5])} of targets, ${fmt(r[7])} yds, ${r[8]} TD.`);
  return out.map(x=>`<li>${x}</li>`).join('')}
-function show(gi,ti){
+function show(gi,ti){CUR=[gi,ti];
  const g=G[gi], t=g.T[ti], [a,b]=g.T, imp=a[10]+b[10];
  const q=[];[a,b].forEach(x=>{[x[6],x[7]].flat?0:0;x[6].concat(x[7]).forEach(p=>{if(p[3]&&!q.some(y=>y[0]===p[0]))q.push([p[0],p[3],x[1]])})});
  const qbs=[a,b].filter(x=>x[5][2]).map(x=>[x[5][0],x[5][2],x[1]]);qbs.forEach(z=>{if(!q.some(y=>y[0]===z[0]))q.unshift(z)});
@@ -336,8 +338,6 @@ function show(gi,ti){
 }
 $('#tabs').innerHTML=G.map((g,i)=>`<button class="tab" role="tab" data-g="${i}">${g.tab}<small>${g.ko.replace('Fri ','').replace(' ET','')}</small></button>`).join('');
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(+b.dataset.g,0));
-Promise.all([fetch('data/team_data.json').then(r=>r.json()),fetch('data/team_data2.json').then(r=>r.json()),fetch('data/team_data3.json').then(r=>r.json()),fetch('data/team_data4_raw.json').then(r=>r.json())]).then(([j,j2,j3,j4])=>{D=j;Object.keys(j.teams).forEach(k=>Object.assign(j.teams[k],j2[k]||{},{estimated:(j3[k]||{}).estimated,official_starters_not_in_our_list:(j3[k]||{}).official_starters_not_in_our_list,est_src:(j3[k]||{}).official_depth_source,raw:Object.fromEntries(((j4[k]||{}).players_raw||[]).map(x=>[x.player,x]))}));const h=G.findIndex(g=>'#'+g.id===location.hash);show(h<0?0:h,0)}).catch(e=>{console.error(e.stack);$('#game').innerHTML='<div class="empty">Could not load the team data.</div>'});
+Promise.all([fetch('data/team_data.json').then(r=>r.json()),fetch('data/team_data2.json').then(r=>r.json()),fetch('data/team_data3.json').then(r=>r.json()),fetch('data/team_data4_raw.json').then(r=>r.json()),fetch('data/team_data5_notes.json').then(r=>r.json()).catch(()=>({teams:{}})),fetch('data/page_live.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,j2,j3,j4,j5,jl])=>{D=null;D=j;D.live=jl;Object.keys(j.teams).forEach(k=>Object.assign(j.teams[k],j2[k]||{},{estimated:(j3[k]||{}).estimated,official_starters_not_in_our_list:(j3[k]||{}).official_starters_not_in_our_list,est_src:(j3[k]||{}).official_depth_source,n5:((j5.teams||{})[k]||{}),raw:Object.fromEntries(((j4[k]||{}).players_raw||[]).map(x=>[x.player,x]))}));LIVEAPPLY();const h=G.findIndex(g=>'#'+g.id===location.hash);show(h<0?0:h,0);setInterval(()=>loadLive(true),300000)}).catch(e=>{console.error(e.stack);$('#game').innerHTML='<div class="empty">Could not load the team data.</div>'});
 addEventListener('hashchange',()=>{const i=G.findIndex(g=>'#'+g.id===location.hash);if(i>=0&&D)show(i,0)});
 </script>
-
-</body></html>
