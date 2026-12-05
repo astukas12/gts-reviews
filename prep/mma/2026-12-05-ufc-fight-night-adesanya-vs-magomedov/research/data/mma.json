@@ -26,12 +26,13 @@
   "ownership_source": "RTS file mma_fighters_ufc_fight_night_adesanya_vs_magomedov.csv (Own% column, downloaded 4 Dec 21:30)",
   "as_of": {
    "sheet_file": "UFC_Simulation_Input_12-05.xlsx",
-   "sheet_md5": "c9c871f2e6f25c325053c03147775c1c",
-   "sheet_modified": "2026-12-04 21:56",
-   "sheet_built": "2026-12-04 21:55",
+   "sheet_md5": "e299c4e8dd87e693ec9ffeb23543a3c1",
+   "sheet_modified": "2026-12-05 08:34",
+   "sheet_built": "2026-12-05 08:34",
    "base_data": "base_data.json",
-   "built_at": "2026-12-04 22:19",
+   "built_at": "2026-12-05 08:48",
    "odds_books": [
+    "BetOnline",
     "DK Sportsbook",
     "Pinnacle"
    ],
@@ -3335,8 +3336,8 @@
    "event_date": "December 05, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Israel Adesanya": 0.6094,
-    "Roman Kopylov": 0.3906
+    "Israel Adesanya": 0.6,
+    "Roman Kopylov": 0.4
    }
   },
   {
@@ -3353,8 +3354,8 @@
    "event_date": "December 05, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Ian Machado Garry": 0.5833,
-    "Yaroslav Amosov": 0.4167
+    "Ian Machado Garry": 0.5763,
+    "Yaroslav Amosov": 0.4237
    }
   },
   {
@@ -3371,8 +3372,8 @@
    "event_date": "December 05, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Luke Riley": 0.5215,
-    "Gabriel Santos": 0.4785
+    "Luke Riley": 0.5283,
+    "Gabriel Santos": 0.4717
    }
   },
   {
@@ -3405,10 +3406,10 @@
    "start_et": "2026-12-05 13:20 ET",
    "event": "UFC Fight Night: Adesanya vs. Kopylov",
    "event_date": "December 05, 2026",
-   "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
+   "odds_source": "BetOnline (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Mairon Santos": 0.2695,
-    "Akbar Abdullaev": 0.7305
+    "Mairon Santos": 0.2915,
+    "Akbar Abdullaev": 0.7085
    }
   },
   {
@@ -3425,8 +3426,8 @@
    "event_date": "December 05, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Magomed Tuchalov": 0.6198,
-    "Ion Cutelaba": 0.3802
+    "Magomed Tuchalov": 0.6269,
+    "Ion Cutelaba": 0.3731
    }
   },
   {
@@ -3443,8 +3444,8 @@
    "event_date": "December 05, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Uran Satybaldiev": 0.5816,
-    "Ivan Gnizditskiy": 0.4184
+    "Uran Satybaldiev": 0.5798,
+    "Ivan Gnizditskiy": 0.4202
    }
   },
   {
@@ -3461,8 +3462,8 @@
    "event_date": "December 05, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Abdul Hussein": 0.6403,
-    "Hecher Sosa": 0.3597
+    "Abdul Hussein": 0.6416,
+    "Hecher Sosa": 0.3584
    }
   },
   {
@@ -3479,8 +3480,8 @@
    "event_date": "December 05, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Mateusz Rebecki": 0.5641,
-    "Elves Brener": 0.4359
+    "Mateusz Rebecki": 0.5671,
+    "Elves Brener": 0.4329
    }
   },
   {
@@ -3495,10 +3496,10 @@
    "start_et": "2026-12-05 11:20 ET",
    "event": "UFC Fight Night: Adesanya vs. Kopylov",
    "event_date": "December 05, 2026",
-   "odds_source": "DK Sportsbook (moneyline de-vigged; round prices derived, de-vigged across the bout)",
+   "odds_source": "BetOnline (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Modestino Rodrigues": 0.4762,
-    "Matthieu Letho-Duclos": 0.5238
+    "Modestino Rodrigues": 0.4785,
+    "Matthieu Letho-Duclos": 0.5215
    }
   },
   {
@@ -3533,8 +3534,8 @@
    "event_date": "December 05, 2026",
    "odds_source": "DK Sportsbook (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Pavel Andrusca": 0.5327,
-    "Mahammadali Osmanli": 0.4673
+    "Pavel Andrusca": 0.5261,
+    "Mahammadali Osmanli": 0.4739
    }
   },
   {
@@ -3549,10 +3550,10 @@
    "start_et": "2026-12-05 10:20 ET",
    "event": "UFC Fight Night: Adesanya vs. Kopylov",
    "event_date": "December 05, 2026",
-   "odds_source": "DK Sportsbook (moneyline de-vigged; round prices derived, de-vigged across the bout)",
+   "odds_source": "BetOnline (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Marco Tulio": 0.6063,
-    "JunYong Park": 0.3937
+    "Marco Tulio": 0.6047,
+    "JunYong Park": 0.3953
    }
   },
   {
@@ -3569,8 +3570,8 @@
    "event_date": "December 05, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Anvarbek Daniyalbekov": 0.7159,
-    "Robert Bryczek": 0.2841
+    "Anvarbek Daniyalbekov": 0.7093,
+    "Robert Bryczek": 0.2907
    }
   }
  ],
@@ -3856,7 +3857,7 @@
    },
    "dk": {
     "salary": 8600,
-    "ownership_pct": 26.43,
+    "ownership_pct": 24.78,
     "start_et": "2026-12-05 14:40 ET",
     "dk_career": {
      "Career Wins": "24",
@@ -3870,16 +3871,16 @@
     "notebook: main event: ranges are 3-round until odds set 5 rounds"
    ],
    "odds": {
-    "ml_american": -156.0,
-    "win_prob": 0.6094,
+    "ml_american": -150.0,
+    "win_prob": 0.6,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0908,
-     "R2": 0.0696,
-     "R3": 0.0486,
-     "R4": 0.0375,
-     "R5": 0.0333,
-     "Decision": 0.3295
+     "R1": 0.0906,
+     "R2": 0.0668,
+     "R3": 0.0511,
+     "R4": 0.0428,
+     "R5": 0.0372,
+     "Decision": 0.3115
     },
     "rounds": 5,
     "source": "sheet Fights tab"
@@ -4530,7 +4531,7 @@
    },
    "dk": {
     "salary": 7600,
-    "ownership_pct": 20.81,
+    "ownership_pct": 18.71,
     "start_et": "2026-12-05 14:40 ET",
     "dk_career": {
      "Career Wins": "16",
@@ -4543,16 +4544,16 @@
     "notebook: main event: ranges are 3-round until odds set 5 rounds"
    ],
    "odds": {
-    "ml_american": 156.0,
-    "win_prob": 0.3906,
+    "ml_american": 150.0,
+    "win_prob": 0.4,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0928,
-     "R2": 0.0711,
-     "R3": 0.0498,
-     "R4": 0.0384,
-     "R5": 0.0341,
-     "Decision": 0.1045
+     "R1": 0.0931,
+     "R2": 0.0687,
+     "R3": 0.0525,
+     "R4": 0.044,
+     "R5": 0.0383,
+     "Decision": 0.1033
     },
     "rounds": 5,
     "source": "sheet Fights tab"
@@ -5127,7 +5128,7 @@
      {
       "outcome": "R4",
       "side": "loss",
-      "p5": 13.8,
+      "p5": 13.9,
       "p10": 16.9,
       "p25": 22.5,
       "p50": 38.4,
@@ -5179,7 +5180,7 @@
    },
    "dk": {
     "salary": 8700,
-    "ownership_pct": 23.73,
+    "ownership_pct": 21.89,
     "start_et": "2026-12-05 14:20 ET",
     "dk_career": {
      "Career Wins": "17",
@@ -5190,16 +5191,16 @@
    },
    "flags": [],
    "odds": {
-    "ml_american": -140.0,
-    "win_prob": 0.5833,
+    "ml_american": -136.0,
+    "win_prob": 0.5763,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0606,
-     "R2": 0.047,
-     "R3": 0.0362,
-     "R4": 0.0363,
-     "R5": 0.0277,
-     "Decision": 0.3755
+     "R1": 0.0598,
+     "R2": 0.0464,
+     "R3": 0.0354,
+     "R4": 0.0362,
+     "R5": 0.0276,
+     "Decision": 0.3708
     },
     "rounds": 5,
     "source": "sheet Fights tab"
@@ -5642,7 +5643,7 @@
       "p25": 10.9,
       "p50": 16.7,
       "p75": 25.5,
-      "p90": 34.9,
+      "p90": 34.8,
       "p95": 40.4
      },
      {
@@ -5752,7 +5753,7 @@
       "p25": 69.7,
       "p50": 82.7,
       "p75": 102.8,
-      "p90": 128.0,
+      "p90": 127.9,
       "p95": 130.2
      },
      {
@@ -5788,7 +5789,7 @@
    },
    "dk": {
     "salary": 7500,
-    "ownership_pct": 30.94,
+    "ownership_pct": 34.76,
     "start_et": "2026-12-05 14:20 ET",
     "dk_career": {
      "Career Wins": "30",
@@ -5803,16 +5804,16 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": 140.0,
-    "win_prob": 0.4167,
+    "ml_american": 136.0,
+    "win_prob": 0.4237,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0522,
-     "R2": 0.0405,
-     "R3": 0.0312,
-     "R4": 0.0312,
-     "R5": 0.0239,
-     "Decision": 0.2376
+     "R1": 0.0531,
+     "R2": 0.0411,
+     "R3": 0.0314,
+     "R4": 0.0321,
+     "R5": 0.0245,
+     "Decision": 0.2416
     },
     "rounds": 5,
     "source": "sheet Fights tab"
@@ -6141,7 +6142,7 @@
    },
    "dk": {
     "salary": 8400,
-    "ownership_pct": 23.02,
+    "ownership_pct": 26.14,
     "start_et": "2026-12-05 14:00 ET",
     "dk_career": {
      "Career Wins": "14",
@@ -6156,14 +6157,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -109.0,
-    "win_prob": 0.5215,
+    "ml_american": -112.0,
+    "win_prob": 0.5283,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1508,
-     "R2": 0.102,
-     "R3": 0.0649,
-     "Decision": 0.2038
+     "R1": 0.1528,
+     "R2": 0.1034,
+     "R3": 0.0682,
+     "Decision": 0.204
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -6500,7 +6501,7 @@
       "p50": 64.2,
       "p75": 78.6,
       "p90": 93.4,
-      "p95": 103.5
+      "p95": 103.4
      },
      {
       "outcome": "Decision_R3",
@@ -6524,7 +6525,7 @@
     },
     "opp_concedes": {
      "strike": 1.911,
-     "grapple": 1.034,
+     "grapple": 1.033,
      "kd": 0.201
     }
    },
@@ -6535,7 +6536,7 @@
    },
    "dk": {
     "salary": 7800,
-    "ownership_pct": 24.2,
+    "ownership_pct": 22.61,
     "start_et": "2026-12-05 14:00 ET",
     "dk_career": {
      "Career Wins": "12",
@@ -6551,14 +6552,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": 109.0,
-    "win_prob": 0.4785,
+    "ml_american": 112.0,
+    "win_prob": 0.4717,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1281,
-     "R2": 0.0867,
-     "R3": 0.0552,
-     "Decision": 0.2084
+     "R1": 0.1263,
+     "R2": 0.0855,
+     "R3": 0.0564,
+     "Decision": 0.2035
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -6608,7 +6609,7 @@
       "p25": 49.5,
       "p50": 64.2,
       "p75": 78.6,
-      "p95": 103.5
+      "p95": 103.4
      },
      "division_range": {
       "p5": 20.31,
@@ -6904,7 +6905,7 @@
       "p10": 16.2,
       "p25": 22.4,
       "p50": 30.0,
-      "p75": 39.9,
+      "p75": 39.8,
       "p90": 50.1,
       "p95": 56.8
      }
@@ -6930,7 +6931,7 @@
    },
    "dk": {
     "salary": 7500,
-    "ownership_pct": 24.72,
+    "ownership_pct": 25.19,
     "start_et": "2026-12-05 13:40 ET",
     "dk_career": {
      "Career Wins": "15",
@@ -6951,8 +6952,8 @@
     "outcome_prob": {
      "R1": 0.197,
      "R2": 0.084,
-     "R3": 0.0225,
-     "Decision": 0.1079
+     "R3": 0.0214,
+     "Decision": 0.1091
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -7227,7 +7228,7 @@
    },
    "dk": {
     "salary": 8700,
-    "ownership_pct": 45.36,
+    "ownership_pct": 36.42,
     "start_et": "2026-12-05 13:40 ET",
     "dk_career": {
      "Career Wins": "12",
@@ -7248,10 +7249,10 @@
     "win_prob": 0.5885,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.3026,
+     "R1": 0.3027,
      "R2": 0.1292,
-     "R3": 0.0346,
-     "Decision": 0.1221
+     "R3": 0.033,
+     "Decision": 0.1235
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -7559,7 +7560,7 @@
    },
    "dk": {
     "salary": 7100,
-    "ownership_pct": 4.33,
+    "ownership_pct": 5.02,
     "start_et": "2026-12-05 13:20 ET",
     "dk_career": {
      "Career Wins": "18",
@@ -7574,14 +7575,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": 271.0,
-    "win_prob": 0.2695,
+    "ml_american": 243.0,
+    "win_prob": 0.2915,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0795,
-     "R2": 0.0426,
-     "R3": 0.0193,
-     "Decision": 0.1281
+     "R1": 0.0737,
+     "R2": 0.0567,
+     "R3": 0.0433,
+     "Decision": 0.1179
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -7858,7 +7859,7 @@
       "side": "loss",
       "p5": 12.3,
       "p10": 15.2,
-      "p25": 21.0,
+      "p25": 21.1,
       "p50": 28.2,
       "p75": 37.5,
       "p90": 47.2,
@@ -7941,7 +7942,7 @@
    },
    "dk": {
     "salary": 9100,
-    "ownership_pct": 28.57,
+    "ownership_pct": 29.47,
     "start_et": "2026-12-05 13:20 ET",
     "dk_career": {
      "Career Wins": "14",
@@ -7956,14 +7957,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -271.0,
-    "win_prob": 0.7305,
+    "ml_american": -243.0,
+    "win_prob": 0.7085,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.27,
-     "R2": 0.1447,
-     "R3": 0.0656,
-     "Decision": 0.2502
+     "R1": 0.2344,
+     "R2": 0.15,
+     "R3": 0.1035,
+     "Decision": 0.2206
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -8188,7 +8189,7 @@
     "weighted_minutes": 14.2,
     "pace_vs_division": 1.141,
     "own_rates": {
-     "strike": 1.681,
+     "strike": 1.682,
      "grapple": 1.537,
      "kd": 0.275
     },
@@ -8205,7 +8206,7 @@
    },
    "dk": {
     "salary": 8900,
-    "ownership_pct": 30.89,
+    "ownership_pct": 32.68,
     "start_et": "2026-12-05 13:00 ET",
     "dk_career": {
      "Career Wins": "7",
@@ -8220,14 +8221,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -163.0,
-    "win_prob": 0.6198,
+    "ml_american": -168.0,
+    "win_prob": 0.6269,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.243,
-     "R2": 0.1533,
-     "R3": 0.0534,
-     "Decision": 0.1701
+     "R1": 0.242,
+     "R2": 0.1526,
+     "R3": 0.0531,
+     "Decision": 0.1792
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -8531,7 +8532,7 @@
     "own_rates": {
      "strike": 1.994,
      "grapple": 1.629,
-     "kd": 0.232
+     "kd": 0.233
     },
     "opp_concedes": {
      "strike": 1.7,
@@ -8546,7 +8547,7 @@
    },
    "dk": {
     "salary": 7300,
-    "ownership_pct": 12.02,
+    "ownership_pct": 12.12,
     "start_et": "2026-12-05 13:00 ET",
     "dk_career": {
      "Career Wins": "20",
@@ -8559,14 +8560,14 @@
     "notebook: coming off a KO/TKO loss"
    ],
    "odds": {
-    "ml_american": 163.0,
-    "win_prob": 0.3802,
+    "ml_american": 168.0,
+    "win_prob": 0.3731,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.102,
-     "R2": 0.0643,
-     "R3": 0.0224,
-     "Decision": 0.1916
+     "R1": 0.1039,
+     "R2": 0.0655,
+     "R3": 0.0228,
+     "Decision": 0.1809
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -9140,7 +9141,7 @@
    },
    "dk": {
     "salary": 8300,
-    "ownership_pct": 20.96,
+    "ownership_pct": 22.45,
     "start_et": "2026-12-05 12:20 ET",
     "dk_career": {
      "Career Wins": "9",
@@ -9157,14 +9158,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -139.0,
-    "win_prob": 0.5816,
+    "ml_american": -138.0,
+    "win_prob": 0.5798,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.253,
+     "R1": 0.2521,
      "R2": 0.125,
-     "R3": 0.0526,
-     "Decision": 0.151
+     "R3": 0.051,
+     "Decision": 0.1518
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -9452,7 +9453,7 @@
    },
    "dk": {
     "salary": 7900,
-    "ownership_pct": 14.62,
+    "ownership_pct": 14.45,
     "start_et": "2026-12-05 12:20 ET",
     "dk_career": {
      "Career Wins": "7",
@@ -9467,14 +9468,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": 139.0,
-    "win_prob": 0.4184,
+    "ml_american": 138.0,
+    "win_prob": 0.4202,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1703,
-     "R2": 0.0842,
-     "R3": 0.0354,
-     "Decision": 0.1285
+     "R1": 0.1706,
+     "R2": 0.0848,
+     "R3": 0.0346,
+     "Decision": 0.1302
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -9606,7 +9607,7 @@
       "p25": 30.4,
       "p50": 39.8,
       "p75": 50.3,
-      "p90": 62.4,
+      "p90": 62.3,
       "p95": 71.6
      },
      {
@@ -9617,7 +9618,7 @@
       "p25": 46.1,
       "p50": 59.7,
       "p75": 73.7,
-      "p90": 88.2,
+      "p90": 88.1,
       "p95": 97.9
      },
      {
@@ -9691,7 +9692,7 @@
     "weighted_minutes": 12.4,
     "pace_vs_division": 1.179,
     "own_rates": {
-     "strike": 1.944,
+     "strike": 1.943,
      "grapple": 1.275,
      "kd": 0.246
     },
@@ -9708,7 +9709,7 @@
    },
    "dk": {
     "salary": 8800,
-    "ownership_pct": 28.44,
+    "ownership_pct": 30.51,
     "start_et": "2026-12-05 12:00 ET",
     "dk_career": {
      "Career Wins": "16",
@@ -9723,14 +9724,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -178.0,
-    "win_prob": 0.6403,
+    "ml_american": -179.0,
+    "win_prob": 0.6416,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1362,
-     "R2": 0.1128,
-     "R3": 0.0535,
-     "Decision": 0.3378
+     "R1": 0.138,
+     "R2": 0.1115,
+     "R3": 0.0536,
+     "Decision": 0.3385
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -10005,7 +10006,7 @@
    },
    "dk": {
     "salary": 7400,
-    "ownership_pct": 12.0,
+    "ownership_pct": 11.69,
     "start_et": "2026-12-05 12:00 ET",
     "dk_career": {
      "Career Wins": "15",
@@ -10020,14 +10021,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": 178.0,
-    "win_prob": 0.3597,
+    "ml_american": 179.0,
+    "win_prob": 0.3584,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0692,
-     "R2": 0.0573,
+     "R1": 0.0699,
+     "R2": 0.0565,
      "R3": 0.0271,
-     "Decision": 0.2061
+     "Decision": 0.2049
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -10346,7 +10347,7 @@
    },
    "dk": {
     "salary": 8300,
-    "ownership_pct": 25.98,
+    "ownership_pct": 28.51,
     "start_et": "2026-12-05 11:40 ET",
     "dk_career": {
      "Career Wins": "21",
@@ -10359,14 +10360,14 @@
     "notebook: decision-win median at division percentile 78 (outside the middle half, 25-75)"
    ],
    "odds": {
-    "ml_american": -130.0,
-    "win_prob": 0.5641,
+    "ml_american": -131.0,
+    "win_prob": 0.5671,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1389,
-     "R2": 0.1096,
-     "R3": 0.0485,
-     "Decision": 0.2672
+     "R1": 0.1392,
+     "R2": 0.1012,
+     "R3": 0.0549,
+     "Decision": 0.2718
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -10942,7 +10943,7 @@
    },
    "dk": {
     "salary": 7900,
-    "ownership_pct": 15.31,
+    "ownership_pct": 14.52,
     "start_et": "2026-12-05 11:40 ET",
     "dk_career": {
      "Career Wins": "17",
@@ -10953,14 +10954,14 @@
    },
    "flags": [],
    "odds": {
-    "ml_american": 129.0,
-    "win_prob": 0.4359,
+    "ml_american": 131.0,
+    "win_prob": 0.4329,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1037,
-     "R2": 0.082,
-     "R3": 0.0362,
-     "Decision": 0.214
+     "R1": 0.1051,
+     "R2": 0.0765,
+     "R3": 0.0415,
+     "Decision": 0.2099
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -11408,7 +11409,7 @@
    },
    "dk": {
     "salary": 7700,
-    "ownership_pct": 25.77,
+    "ownership_pct": 25.32,
     "start_et": "2026-12-05 11:20 ET",
     "dk_career": {
      "Career Wins": "8",
@@ -11423,14 +11424,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": 110.0,
-    "win_prob": 0.4762,
+    "ml_american": 109.0,
+    "win_prob": 0.4785,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.2675,
-     "R2": 0.0843,
-     "R3": 0.0401,
-     "Decision": 0.0843
+     "R1": 0.2588,
+     "R2": 0.0863,
+     "R3": 0.0299,
+     "Decision": 0.1035
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -11664,7 +11665,7 @@
    },
    "dk": {
     "salary": 8500,
-    "ownership_pct": 27.94,
+    "ownership_pct": 28.57,
     "start_et": "2026-12-05 11:20 ET",
     "dk_career": {
      "Career Wins": "11",
@@ -11677,14 +11678,14 @@
     "thin UFC sample (1 fight)"
    ],
    "odds": {
-    "ml_american": -110.0,
-    "win_prob": 0.5238,
+    "ml_american": -109.0,
+    "win_prob": 0.5215,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.2953,
-     "R2": 0.0902,
-     "R3": 0.0427,
-     "Decision": 0.0955
+     "R1": 0.2769,
+     "R2": 0.0969,
+     "R3": 0.0369,
+     "Decision": 0.1108
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -12003,7 +12004,7 @@
    },
    "dk": {
     "salary": 7800,
-    "ownership_pct": 13.45,
+    "ownership_pct": 13.41,
     "start_et": "2026-12-05 11:00 ET",
     "dk_career": {
      "Career Wins": "15",
@@ -12018,10 +12019,10 @@
     "win_prob": 0.4367,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1052,
-     "R2": 0.0772,
-     "R3": 0.0555,
-     "Decision": 0.1988
+     "R1": 0.1061,
+     "R2": 0.0765,
+     "R3": 0.056,
+     "Decision": 0.1981
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -12628,7 +12629,7 @@
    },
    "dk": {
     "salary": 8400,
-    "ownership_pct": 18.29,
+    "ownership_pct": 18.67,
     "start_et": "2026-12-05 11:00 ET",
     "dk_career": {
      "Career Wins": "17",
@@ -12647,10 +12648,10 @@
     "win_prob": 0.5633,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1371,
-     "R2": 0.1007,
-     "R3": 0.0723,
-     "Decision": 0.2532
+     "R1": 0.1382,
+     "R2": 0.0997,
+     "R3": 0.0729,
+     "Decision": 0.2525
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -12961,7 +12962,7 @@
       "p10": 5.4,
       "p25": 12.3,
       "p50": 14.1,
-      "p75": 17.0,
+      "p75": 16.9,
       "p90": 19.5,
       "p95": 24.3
      },
@@ -13040,7 +13041,7 @@
       "p50": 16.8,
       "p75": 25.6,
       "p90": 34.9,
-      "p95": 40.5
+      "p95": 40.4
      },
      {
       "outcome": "R3",
@@ -13086,7 +13087,7 @@
    },
    "dk": {
     "salary": 8500,
-    "ownership_pct": 23.73,
+    "ownership_pct": 25.08,
     "start_et": "2026-12-05 10:40 ET",
     "dk_career": {
      "Career Wins": "9",
@@ -13102,14 +13103,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -114.0,
-    "win_prob": 0.5327,
+    "ml_american": -111.0,
+    "win_prob": 0.5261,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.129,
-     "R2": 0.086,
-     "R3": 0.0596,
-     "Decision": 0.2581
+     "R1": 0.1274,
+     "R2": 0.085,
+     "R3": 0.0588,
+     "Decision": 0.2549
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -13257,123 +13258,123 @@
       "side": "loss",
       "p5": 0.1,
       "p10": 0.1,
-      "p25": 0.5,
+      "p25": 0.4,
       "p50": 0.8,
-      "p75": 1.4,
-      "p90": 2.5,
-      "p95": 2.9
+      "p75": 1.2,
+      "p90": 2.2,
+      "p95": 2.6
      },
      {
       "outcome": "R1",
       "side": "loss",
-      "p5": 0.9,
-      "p10": 1.2,
-      "p25": 2.4,
-      "p50": 4.7,
-      "p75": 9.2,
-      "p90": 14.5,
-      "p95": 18.8
+      "p5": 0.8,
+      "p10": 1.1,
+      "p25": 2.2,
+      "p50": 4.2,
+      "p75": 8.2,
+      "p90": 13.0,
+      "p95": 16.7
      },
      {
       "outcome": "R2",
       "side": "loss",
-      "p5": 5.1,
-      "p10": 6.6,
-      "p25": 10.6,
-      "p50": 16.3,
-      "p75": 25.2,
-      "p90": 34.6,
-      "p95": 40.2
+      "p5": 4.6,
+      "p10": 5.9,
+      "p25": 9.5,
+      "p50": 14.6,
+      "p75": 22.5,
+      "p90": 30.8,
+      "p95": 35.8
      },
      {
       "outcome": "R3",
       "side": "loss",
-      "p5": 10.9,
-      "p10": 13.1,
-      "p25": 19.1,
-      "p50": 28.0,
-      "p75": 39.9,
-      "p90": 53.9,
-      "p95": 64.1
+      "p5": 9.7,
+      "p10": 11.7,
+      "p25": 17.0,
+      "p50": 25.0,
+      "p75": 35.6,
+      "p90": 48.1,
+      "p95": 57.2
      },
      {
       "outcome": "Decision_R3",
       "side": "loss",
-      "p5": 14.3,
-      "p10": 17.7,
-      "p25": 24.5,
-      "p50": 32.8,
-      "p75": 43.5,
-      "p90": 54.6,
-      "p95": 61.8
+      "p5": 12.8,
+      "p10": 15.8,
+      "p25": 21.8,
+      "p50": 29.2,
+      "p75": 38.8,
+      "p90": 48.7,
+      "p95": 55.2
      },
      {
       "outcome": "QuickWin_R1",
       "side": "win",
-      "p5": 3.7,
-      "p10": 5.2,
-      "p25": 11.9,
-      "p50": 13.7,
-      "p75": 16.5,
-      "p90": 19.1,
-      "p95": 24.0
+      "p5": 3.3,
+      "p10": 4.7,
+      "p25": 10.6,
+      "p50": 12.2,
+      "p75": 14.8,
+      "p90": 17.1,
+      "p95": 21.4
      },
      {
       "outcome": "R1",
       "side": "win",
-      "p5": 5.7,
-      "p10": 8.4,
-      "p25": 14.3,
-      "p50": 18.7,
-      "p75": 28.3,
-      "p90": 38.9,
-      "p95": 46.5
+      "p5": 5.1,
+      "p10": 7.5,
+      "p25": 12.7,
+      "p50": 16.7,
+      "p75": 25.2,
+      "p90": 34.7,
+      "p95": 41.5
      },
      {
       "outcome": "R2",
       "side": "win",
-      "p5": 18.2,
-      "p10": 21.3,
-      "p25": 27.6,
-      "p50": 36.1,
-      "p75": 46.0,
-      "p90": 57.4,
-      "p95": 66.0
+      "p5": 16.2,
+      "p10": 19.0,
+      "p25": 24.6,
+      "p50": 32.2,
+      "p75": 41.0,
+      "p90": 51.2,
+      "p95": 58.9
      },
      {
       "outcome": "R3",
       "side": "win",
-      "p5": 26.7,
-      "p10": 30.7,
-      "p25": 41.8,
-      "p50": 54.2,
-      "p75": 67.4,
-      "p90": 81.0,
-      "p95": 90.1
+      "p5": 23.8,
+      "p10": 27.4,
+      "p25": 37.3,
+      "p50": 48.4,
+      "p75": 60.1,
+      "p90": 72.2,
+      "p95": 80.4
      },
      {
       "outcome": "Decision_R3",
       "side": "win",
-      "p5": 28.8,
-      "p10": 33.0,
-      "p25": 41.6,
-      "p50": 52.0,
-      "p75": 66.6,
-      "p90": 82.2,
-      "p95": 92.3
+      "p5": 25.7,
+      "p10": 29.5,
+      "p25": 37.2,
+      "p50": 46.4,
+      "p75": 59.5,
+      "p90": 73.3,
+      "p95": 82.3
      }
     ],
     "ufc_fights_used": 1.0,
     "weighted_minutes": 2.3,
-    "pace_vs_division": 0.941,
+    "pace_vs_division": 0.955,
     "own_rates": {
-     "strike": 1.951,
-     "grapple": 1.201,
+     "strike": 1.95,
+     "grapple": 0.826,
      "kd": 0.212
     },
     "opp_concedes": {
      "strike": 1.69,
-     "grapple": 1.115,
+     "grapple": 0.768,
      "kd": 0.245
     }
    },
@@ -13384,7 +13385,7 @@
    },
    "dk": {
     "salary": 7700,
-    "ownership_pct": 11.9,
+    "ownership_pct": 10.75,
     "start_et": "2026-12-05 10:40 ET",
     "dk_career": {
      "Career Wins": "13",
@@ -13399,14 +13400,14 @@
     "notebook: grapple override set: High"
    ],
    "odds": {
-    "ml_american": 114.0,
-    "win_prob": 0.4673,
+    "ml_american": 111.0,
+    "win_prob": 0.4739,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.11,
-     "R2": 0.0825,
-     "R3": 0.055,
-     "Decision": 0.2199
+     "R1": 0.1115,
+     "R2": 0.0836,
+     "R3": 0.0558,
+     "Decision": 0.223
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -13452,11 +13453,11 @@
      "takedowns": 0,
      "control_sec": 0,
      "expected": {
-      "p5": 0.9,
-      "p25": 2.4,
-      "p50": 4.7,
-      "p75": 9.2,
-      "p95": 18.8
+      "p5": 0.8,
+      "p25": 2.2,
+      "p50": 4.2,
+      "p75": 8.2,
+      "p95": 16.7
      },
      "division_range": {
       "p5": 0.4,
@@ -13589,7 +13590,7 @@
       "p10": 5.4,
       "p25": 12.3,
       "p50": 14.2,
-      "p75": 17.0,
+      "p75": 16.9,
       "p90": 19.4,
       "p95": 24.1
      },
@@ -13618,7 +13619,7 @@
      {
       "outcome": "R3",
       "side": "win",
-      "p5": 27.7,
+      "p5": 27.6,
       "p10": 31.8,
       "p25": 43.4,
       "p50": 56.2,
@@ -13714,7 +13715,7 @@
    },
    "dk": {
     "salary": 8600,
-    "ownership_pct": 23.68,
+    "ownership_pct": 26.72,
     "start_et": "2026-12-05 10:20 ET",
     "dk_career": {
      "Career Wins": "14",
@@ -13728,14 +13729,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -154.0,
-    "win_prob": 0.6063,
+    "ml_american": -153.0,
+    "win_prob": 0.6047,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1697,
-     "R2": 0.1272,
-     "R3": 0.0848,
-     "Decision": 0.2246
+     "R1": 0.1669,
+     "R2": 0.1252,
+     "R3": 0.0884,
+     "Decision": 0.2242
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -14150,7 +14151,7 @@
    },
    "dk": {
     "salary": 7600,
-    "ownership_pct": 11.38,
+    "ownership_pct": 10.03,
     "start_et": "2026-12-05 10:20 ET",
     "dk_career": {
      "Career Wins": "19",
@@ -14164,14 +14165,14 @@
     "notebook: layoff 406 days since last UFC fight"
    ],
    "odds": {
-    "ml_american": 154.0,
-    "win_prob": 0.3937,
+    "ml_american": 153.0,
+    "win_prob": 0.3953,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0821,
-     "R2": 0.0632,
-     "R3": 0.0432,
-     "Decision": 0.2052
+     "R1": 0.0737,
+     "R2": 0.0579,
+     "R3": 0.0477,
+     "Decision": 0.2161
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -14715,7 +14716,7 @@
    },
    "dk": {
     "salary": 9000,
-    "ownership_pct": 27.33,
+    "ownership_pct": 25.5,
     "start_et": "2026-12-05 10:00 ET",
     "dk_career": {
      "Career Wins": "14",
@@ -14730,14 +14731,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -252.0,
-    "win_prob": 0.7159,
+    "ml_american": -244.0,
+    "win_prob": 0.7093,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.2163,
-     "R2": 0.1436,
-     "R3": 0.0991,
-     "Decision": 0.2569
+     "R1": 0.2134,
+     "R2": 0.147,
+     "R3": 0.0899,
+     "Decision": 0.259
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -14906,7 +14907,7 @@
       "side": "loss",
       "p5": 7.8,
       "p10": 9.4,
-      "p25": 13.7,
+      "p25": 13.8,
       "p50": 20.1,
       "p75": 27.9,
       "p90": 37.1,
@@ -14973,7 +14974,7 @@
       "p5": 20.8,
       "p10": 23.8,
       "p25": 30.0,
-      "p50": 37.4,
+      "p50": 37.5,
       "p75": 47.0,
       "p90": 57.1,
       "p95": 63.7
@@ -15000,7 +15001,7 @@
    },
    "dk": {
     "salary": 7200,
-    "ownership_pct": 4.2,
+    "ownership_pct": 4.04,
     "start_et": "2026-12-05 10:00 ET",
     "dk_career": {
      "Career Wins": "18",
@@ -15011,14 +15012,14 @@
    },
    "flags": [],
    "odds": {
-    "ml_american": 252.0,
-    "win_prob": 0.2841,
+    "ml_american": 244.0,
+    "win_prob": 0.2907,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0906,
-     "R2": 0.0602,
-     "R3": 0.0416,
-     "Decision": 0.0917
+     "R1": 0.0938,
+     "R2": 0.0646,
+     "R3": 0.0395,
+     "Decision": 0.0927
     },
     "rounds": 3,
     "source": "sheet Fights tab"
