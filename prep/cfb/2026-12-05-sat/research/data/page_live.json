@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "as_of": {
+      "slate_id": "2026-12-05-sat",
+      "window": "SAT",
+      "sheet_file": "2026-12-05_CFB_SAT.xlsx",
+      "sheet_md5": "bd50e1090ede9f930ec350a42790549f",
+      "sheet_modified": "2026-12-05 08:35 ET",
+      "lines_source": "Pinnacle 2026-12-04",
+      "lines_file": "market_2026-12-05_2215_SAT.rds",
+      "lines_pulled_at": "2026-12-04 22:15 ET",
+      "newer_market_pull_than_sheet": false,
+      "newest_market_file": "market_2026-12-05_2215_SAT.rds",
+      "props_file": "pinnacle_props_2026-12-05_2157_SAT.rds",
+      "props_pulled_at": "2026-12-04 21:57 ET",
+      "props_rows": 0,
+      "availability_file": "2026-12-05_CFB_SAT_outs.csv",
+      "availability_pulled_at": "2026-12-05 08:35 ET",
+      "built_at": "2026-12-05 08:37 ET",
+      "footer": "Lines as of 2026-12-04 22:15 ET"
+    },
+    "rule": "Built by R/research_page_sync.R from the sheet workbook, the market and props files the build read, and the build's OUT list. No second source."
+  },
+  "games": [
+    {
+      "away": "TOL",
+      "home": "BUFF",
+      "fav": "TOL",
+      "dog": "BUFF",
+      "spread": 7.5,
+      "total": 50,
+      "label": "TOL -7.5",
+      "implied": {
+        "TOL": 28.75,
+        "BUFF": 21.25
+      },
+      "market_source": "Pinnacle 2026-12-04",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    },
+    {
+      "away": "WAKE",
+      "home": "MIA",
+      "fav": "MIA",
+      "dog": "WAKE",
+      "spread": 3,
+      "total": 57.5,
+      "label": "MIA -3.0",
+      "implied": {
+        "MIA": 30.25,
+        "WAKE": 27.25
+      },
+      "market_source": "DraftKings 2026-12-04",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    },
+    {
+      "away": "TEX",
+      "home": "UGA",
+      "fav": "UGA",
+      "dog": "TEX",
+      "spread": 8,
+      "total": 43.5,
+      "label": "UGA -8.0",
+      "implied": {
+        "UGA": 25.75,
+        "TEX": 17.75
+      },
+      "market_source": "Pinnacle 2026-12-04",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    },
+    {
+      "away": "UCLA",
+      "home": "IU",
+      "fav": "IU",
+      "dog": "UCLA",
+      "spread": 14,
+      "total": 38,
+      "label": "IU -14.0",
+      "implied": {
+        "IU": 26,
+        "UCLA": 12
+      },
+      "market_source": "Pinnacle 2026-12-04",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    },
+    {
+      "away": "UNT",
+      "home": "UTSA",
+      "fav": "UTSA",
+      "dog": "UNT",
+      "spread": 4.5,
+      "total": 57,
+      "label": "UTSA -4.5",
+      "implied": {
+        "UTSA": 30.75,
+        "UNT": 26.25
+      },
+      "market_source": "Pinnacle 2026-12-04",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    }
+  ],
+  "teams": {
+    "WAKE": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 21:57 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-05_2157_SAT.rds"
+      }
+    },
+    "TOL": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 21:57 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-05_2157_SAT.rds"
+      }
+    },
+    "TEX": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 21:57 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-05_2157_SAT.rds"
+      }
+    },
+    "UCLA": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 21:57 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-05_2157_SAT.rds"
+      }
+    },
+    "UNT": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 21:57 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-05_2157_SAT.rds"
+      }
+    },
+    "MIA": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 21:57 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-05_2157_SAT.rds"
+      }
+    },
+    "BUFF": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 21:57 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-05_2157_SAT.rds"
+      }
+    },
+    "UGA": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 21:57 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-05_2157_SAT.rds"
+      }
+    },
+    "IU": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 21:57 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-05_2157_SAT.rds"
+      }
+    },
+    "UTSA": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-04 21:57 ET",
+        "lines": null,
+        "source": "pinnacle_props_2026-12-05_2157_SAT.rds"
+      }
+    }
+  },
+  "availability": {
+    "outs": [
+      {
+        "team": "UCLA",
+        "player": "Nico Iamaleava",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "UNT",
+        "player": "Chris Jimerson Jr.",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "BUFF",
+        "player": "Elijah Holmes",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "UNT",
+        "player": "Corri Milliner",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "WAKE",
+        "player": "Ty Clark III",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "MIA",
+        "player": "CharMar Brown",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "TEX",
+        "player": "Hollywood Smothers",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "UTSA",
+        "player": "Bryson Donnell",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "WAKE",
+        "player": "Landon Morris",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "MIA",
+        "player": "Luka Gilbert",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "MIA",
+        "player": "Joshua Moore",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "UCLA",
+        "player": "Jonah Smith",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "UCLA",
+        "player": "Shane Rosenthal",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "UCLA",
+        "player": "Jalen Saint Paul",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "UCLA",
+        "player": "Mikey Matthews",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "TEX",
+        "player": "Nick Townsend",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      },
+      {
+        "team": "UNT",
+        "player": "Brec Long",
+        "source": "DK status OUT (live draftables 5 Dec)"
+      }
+    ],
+    "source": "2026-12-05_CFB_SAT_outs.csv"
+  }
+}

@@ -1,0 +1,315 @@
+<meta charset="utf-8">
+<title>Game Research Cards · Sat 5 Dec 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: sticky game tabs, one game card at a time, team toggle, player cards with share bars. Dark ground, GTS yellow accent, school color per team. */
+:root{--bg:#f6f6f2;--panel:#fff;--panel2:#efefe9;--fg:#15171c;--mute:#5d6470;--line:#dcdcd3;--gold:#b88a00;--goldfg:#15171c;--good:#1a7f4b;--warn:#a86a00;--bad:#b3261e;--tc:#c8102e;
+--disp:'Space Grotesk',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1014;--panel:#171a21;--panel2:#1f232c;--fg:#eef0f4;--mute:#9aa2b1;--line:#2a2f3a;--gold:#ffe500;--goldfg:#111;--good:#4cd08a;--warn:#f0b24a;--bad:#ff6b61;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1014;--panel:#171a21;--panel2:#1f232c;--fg:#eef0f4;--mute:#9aa2b1;--line:#2a2f3a;--gold:#ffe500;--goldfg:#111;--good:#4cd08a;--warn:#f0b24a;--bad:#ff6b61;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.45 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 40px}
+.wrap{max-width:760px;margin:0 auto}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+header{padding:20px 0 8px}
+.brand{font:700 12px var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+h1{font:700 26px/1.15 var(--disp);margin:6px 0 4px;text-wrap:balance}
+.sub{color:var(--mute);font-size:13px}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:10px 0;border-bottom:1px solid var(--line);scroll-snap-type:x proximity}
+.tab{flex:0 0 auto;scroll-snap-align:start;border:1px solid var(--line);background:var(--panel);color:var(--fg);border-radius:10px;padding:8px 12px;font:600 13px var(--body);cursor:pointer;text-align:left;min-width:112px}
+.tab small{display:block;color:var(--mute);font-weight:400;font-size:11px;margin-top:1px}
+.tab[aria-selected=true]{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.game{padding:18px 0 0}
+.event{font:600 12px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.match{font:700 24px/1.2 var(--disp);margin:4px 0 2px}
+.when{color:var(--mute);font-size:14px}
+.lines{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:14px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.stat b{display:block;font:700 18px var(--disp)}
+.stat span{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.07em}
+.imp{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:14px}
+.imp .bar{display:flex;height:12px;border-radius:6px;overflow:hidden;margin:8px 0 6px;background:var(--panel2)}
+.imp .row{display:flex;justify-content:space-between;font-size:13px;font-weight:600}
+.imp p{margin:6px 0 0;font-size:12px;color:var(--mute)}
+.oq{border:1px solid var(--warn);border-radius:10px;padding:10px 12px;margin-bottom:14px;background:var(--panel)}
+.oq h3{margin:0 0 6px;font:700 12px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--warn)}
+.oq ul{margin:0;padding-left:18px;font-size:13px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:14px}
+.seg button{border:1px solid var(--line);background:var(--panel);color:var(--fg);border-radius:10px;padding:10px;font:700 15px var(--disp);cursor:pointer;border-bottom:4px solid var(--line)}
+.seg button[aria-selected=true]{background:var(--panel2);border-bottom-color:var(--tc)}
+.team h2{font:700 22px var(--disp);margin:0;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.rec{font:500 14px var(--body);color:var(--mute)}
+.form{display:flex;gap:6px;margin:10px 0;flex-wrap:wrap}
+.chip{border-radius:8px;padding:6px 9px;font-size:12px;background:var(--panel);border:1px solid var(--line);min-width:0}
+.chip b{margin-right:4px}.W b{color:var(--good)}.L b{color:var(--bad)}
+.facts{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--tc);border-radius:10px;padding:12px 14px;margin:12px 0}
+.facts h3,.sec{margin:0 0 8px;font:700 12px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.facts ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:14px}
+.sec{margin:20px 0 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.card .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.nm{font:600 15px var(--body);min-width:0;overflow-wrap:anywhere}
+.pos{font-size:11px;color:var(--mute);margin-left:6px;font-weight:500}
+.px{font:600 13px var(--body);font-variant-numeric:tabular-nums;color:var(--mute);white-space:nowrap}
+.bar{height:8px;background:var(--panel2);border-radius:4px;overflow:hidden;margin:8px 0 6px}
+.bar i{display:block;height:100%;background:var(--tc);border-radius:4px}
+.meta{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.meta b{color:var(--fg);font-weight:600}
+.badge{display:inline-block;font:700 10px var(--body);letter-spacing:.06em;padding:2px 6px;border-radius:5px;margin-left:6px;vertical-align:1px;color:var(--goldfg)}
+.OUT{background:var(--bad);color:#fff}.Q{background:var(--warn)}.D{background:var(--bad);color:#fff}.P{background:var(--good);color:#fff}
+.qbline{font-size:14px}
+footer{margin-top:28px;font-size:12px;color:var(--mute)}
+@media(max-width:420px){.lines{grid-template-columns:1fr 1fr 1fr;gap:6px}.stat b{font-size:16px}.match{font-size:21px}}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .4s}}
+
+.views{margin:14px 0 10px}.views button{font-size:14px}
+.note{border:1px dashed var(--gold);border-radius:10px;padding:10px 12px;font-size:13px;color:var(--mute);margin-bottom:14px;background:var(--panel)}
+.note b{color:var(--gold)}
+.chain{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:0}
+.chain li{display:grid;grid-template-columns:28px 1fr;gap:10px;padding-bottom:12px;position:relative}
+.chain li:not(:last-child)::before{content:"";position:absolute;left:13px;top:28px;bottom:0;width:2px;background:var(--line)}
+.chain .n{width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--goldfg);font:700 13px var(--disp);display:grid;place-items:center}
+.chain strong{display:block;font:600 15px var(--body)}
+.chain span{font-size:13px;color:var(--mute)}
+.lev{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px}
+.lev .lt{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.lev .lt b{font:700 15px var(--body)}
+.lev .val{font:700 16px var(--disp);color:var(--gold);white-space:nowrap}
+.lev input[type=range]{width:100%;margin:12px 0 2px;accent-color:var(--gold);height:28px}
+.lev .rg{display:flex;justify-content:space-between;font-size:11px;color:var(--mute)}
+.lev .cell{font-size:12px;color:var(--mute);margin:8px 0 0;overflow-wrap:anywhere}
+.lev .aff{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pill{font-size:12px;border:1px solid var(--line);border-radius:8px;padding:3px 8px;background:var(--panel2);font-variant-numeric:tabular-nums}
+.up{color:var(--good)}.dn{color:var(--bad)}
+.dkv{font:700 20px var(--disp);text-align:right;white-space:nowrap}.dkv small{display:block;font:500 11px var(--body);color:var(--mute)}
+.shr{display:grid;grid-template-columns:1fr 1fr;gap:10px}.shr .meta{font-size:12px}
+.gap{font-size:12px;color:var(--warn);margin-top:6px}
+.reset{border:1px solid var(--line);background:var(--panel);color:var(--fg);border-radius:8px;padding:6px 12px;font:600 13px var(--body);cursor:pointer}
+
+.tag{display:inline-block;font:600 11px var(--body);color:var(--goldfg);background:var(--gold);border-radius:6px;padding:2px 7px;margin-left:8px;letter-spacing:.02em;vertical-align:2px}
+.blk{margin-bottom:22px}
+.blk>h3{margin:0 0 4px;font:700 17px var(--disp)}
+.blk>p{margin:0 0 10px;font-size:13px;color:var(--mute)}
+.gl{display:grid;grid-template-columns:34px 1fr;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}
+.gl:last-child{border-bottom:0}
+.gl .wk{color:var(--mute);font-variant-numeric:tabular-nums}
+.gl .l1{display:flex;justify-content:space-between;gap:8px;margin-bottom:4px}
+.gl .l1 b{font-weight:600}
+.res{font:700 12px var(--body);padding:1px 6px;border-radius:5px;margin-right:6px;color:#fff}
+.res.W{background:var(--good)}.res.L{background:var(--bad)}
+.ybar{display:flex;height:9px;border-radius:5px;overflow:hidden;background:var(--panel2)}
+.ybar i{display:block;height:100%}
+.leg{display:flex;gap:12px;font-size:11px;color:var(--mute);margin:6px 0;flex-wrap:wrap}
+.leg s{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;text-decoration:none}
+svg.ch{width:100%;height:auto;display:block}
+svg.ch text{fill:var(--mute);font:9px var(--body)}
+.delta{font:700 12px var(--body);padding:2px 7px;border-radius:6px;background:var(--panel2)}
+.flag{font-size:12px;color:var(--warn);margin-top:4px}
+.pair{display:grid;grid-template-columns:110px 1fr;gap:8px;align-items:center;padding:5px 0;font-size:13px}
+.pair .nm2{overflow-wrap:anywhere;font-weight:500}
+.pbar{height:7px;border-radius:4px;background:var(--panel2);margin:2px 0;overflow:hidden}.pbar i{display:block;height:100%;border-radius:4px}
+.pair small{color:var(--mute);font-size:11px;font-variant-numeric:tabular-nums}
+.sub2{font:600 12px var(--body);color:var(--mute);margin:10px 0 2px}
+.dp{display:grid;grid-template-columns:50px 1fr;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:13px}
+.dp b{color:var(--mute);font-weight:600}
+details{margin-top:8px;font-size:12px;color:var(--mute)}details pre{white-space:pre-wrap;overflow-x:auto;font:11px/1.4 var(--body)}
+.empty{background:var(--panel);border:1px dashed var(--line);border-radius:10px;padding:12px;font-size:13px;color:var(--mute)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+
+.hg{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:8px}
+.hc{border-radius:6px;padding:7px 2px;text-align:center;border:1px solid var(--line)}.hc b{display:block;font:700 14px var(--disp);font-variant-numeric:tabular-nums}.hc small{font-size:10px;color:var(--fg);opacity:.75}
+.fb{border:1px solid var(--line);background:var(--panel);color:var(--fg);border-radius:8px;padding:6px 14px;font:600 13px var(--body);cursor:pointer}.fb[aria-pressed=true]{background:var(--gold);color:var(--goldfg);border-color:var(--gold)}
+.estg{margin-bottom:10px}.estt{font:700 11px var(--body);letter-spacing:.08em;color:var(--mute);margin:8px 0 4px}
+.est{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:4px;display:grid;gap:2px}.est.diff{border-color:var(--gold);box-shadow:inset 3px 0 0 var(--gold)}
+
+.yb{display:grid;grid-template-columns:32px 1fr 36px 46px;gap:6px;align-items:center;font-size:12px;margin:3px 0}.yb span{color:var(--mute)}.yb b{text-align:right;font-variant-numeric:tabular-nums}.yb small{color:var(--mute);font-size:11px;font-variant-numeric:tabular-nums}.yb .pbar{margin:0;height:8px}
+.rawr{display:grid;margin:1px 0 2px;font:10px var(--body);color:var(--mute);text-align:center;font-variant-numeric:tabular-nums}
+.tb{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}.tb th{color:var(--mute);font-weight:600;text-align:left;padding:4px 6px;border-bottom:1px solid var(--line)}.tb td{padding:4px 6px;border-bottom:1px solid var(--line)}.tb tr.st td:nth-child(2){color:var(--gold);font-weight:600}
+
+.hero{background:#FFE500;color:#111;margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 18px);padding-bottom:18px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));border-bottom:4px solid #111}
+.hin{max-width:760px;margin:0 auto;display:flex;gap:16px;align-items:center}
+.hin img{border-radius:12px;border:3px solid #111;flex:0 0 auto;height:auto;width:78px}
+.hb{font:700 11px var(--disp);letter-spacing:.14em;text-transform:uppercase;color:#111;opacity:.8}
+.hero h1{color:#111;margin:4px 0 6px;font-size:23px}
+.hs{font-size:13px;line-height:1.4;color:#222}
+body::before{display:none}
+.tabs{padding-top:calc(env(safe-area-inset-top,0px) + 10px);top:0}
+.blk>h3{border-left:5px solid var(--gold);padding-left:10px}
+.match{border-left:5px solid var(--gold);padding-left:12px}
+.foot{display:flex;gap:12px;align-items:center;margin-top:28px;padding-top:16px;border-top:2px solid var(--gold)}.foot img{width:44px;height:auto;border-radius:8px}
+.asof{display:inline-block;background:#111;color:#FFE500;font:700 12px var(--body);padding:4px 10px;border-radius:6px;margin:2px 0 8px}.asof.warn{background:#b3261e;color:#fff}.asof:empty{display:none}.pt{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}.pt th{color:var(--mute);font-weight:600;text-align:left;padding:4px 6px;border-bottom:1px solid var(--line)}.pt td{padding:5px 6px;border-bottom:1px solid var(--line)}
+</style>
+
+<div class="hero"><div class="hin"><img src="logo.jpg" alt="Golden Ticket Sims" width="86" height="112"><div><div class="hb">Golden Ticket Sims · Research Center</div><h1>Championship Saturday: The Data Behind the Sim</h1><div class="asof" id="asof"></div><div class="hs">Sat 5 Dec 2026 · five title games. Results, usage, routes by week, goal-line work, receiving mix, depth charts and our estimated roles, injuries and props. Each section is tagged with the sim input it feeds.</div></div></div></div>
+<div class="wrap">
+<nav class="tabs" id="tabs" role="tablist" aria-label="Games"></nav>
+<main id="game" class="game"></main>
+<footer><div class="foot"><img src="logo.jpg" alt=""><b style="color:var(--fg)">Golden Ticket Sims</b></div><p style="margin-top:12px">Lines are the market lines the sheet used (see the as-of stamp). Player usage is 2026 regular season through week 13, from play-by-play. Shares are the player's cut of his team's carries or targets. QB runs count as carries. Prices are DraftKings classic salaries. Status flags come from DK and conference reports and can change before kickoff. Usage comes from play-by-play charting; targets include incompletions and carries exclude sacks and kneels.</p></footer>
+</div>
+
+<script>
+// TEMPLATE for R/research_page_build.R (placeholders {{...}} and the G block are filled by the generator)
+// team: [name, abbr, record, color, last3[[opp,site,pf,pa]], qb[name,price,status,att,cmp,yds,td,int], backs[[name,pos,price,st,car,share,yds,td]], recs[[name,pos,price,st,tgt,share,rec,yds,td]], availNote, notesFound]
+const G=[
+{id:"tolbuff",tab:"Toledo @ Buffalo",ev:"MAC Championship · Buffalo",ko:"Sat 12:00 PM ET",sp:"TOL -7.5",tot:50,
+T:[["Toledo","TOL","10-2","#f2c500",[["Massachusetts","vs",24,0],["Bowling Green","vs",19,0],["Ohio","@",34,31]],["John Alan Richter",6300,"",356,227,2897,26,3],[["CJ Miller","RB",7200,"",180,0.403,971,9],["Connor Walendzak","RB",6200,"",116,0.26,687,8],["Autavius Ison","RB",4500,"",96,0.215,473,5],["John Alan Richter","QB",6300,"",21,0.047,94,1]],[["Adjatay Dabbs","WR",6200,"",94,0.267,53,826,10],["Bryson Hammer","WR",3800,"",46,0.131,36,590,4],["Daryl Barnett Jr.","WR",3600,"",44,0.125,27,333,4],["Terrell Crosby Jr.","WR",3100,"",39,0.111,25,267,1],["Connor Walendzak","RB",6200,"",25,0.071,20,161,3]],"No conference availability report on file for this team.",true,28.75],
+["Buffalo","BUFF","9-3","#3f86e0",[["Ball State","@",28,7],["Central Michigan","vs",40,21],["Akron","@",17,9]],["Jason Wright",5500,"",275,132,1618,12,6],[["Messiah Burch","RB",6900,"",246,0.522,1438,10],["Terrance Shelton Jr.","RB",4900,"",67,0.142,295,2],["Nino Hill","RB",4000,"",63,0.134,198,2],["Jason Wright","QB",5500,"",60,0.127,307,5]],[["Chance Morrow","WR",6100,"",116,0.361,59,749,10],["Clint Walker","TE",3400,"",43,0.134,25,269,2],["Dwayne Early Jr.","WR",3100,"",43,0.134,22,291,1],["Jaylen Andrews","WR",3400,"",42,0.131,25,266,0],["Patrick Clacks III","WR",3200,"",31,0.097,12,144,1]],"No conference availability report on file for this team.",true,21.25]]},
+{id:"wakemia",tab:"Wake Forest @ Miami",ev:"ACC Championship · Charlotte",ko:"Sat 12:00 PM ET",sp:"MIA -3.0",tot:57.5,
+T:[["Wake Forest","WAKE","11-1","#c9a24b",[["SMU","@",49,7],["Georgia Tech","@",50,29],["Duke","vs",31,7]],["Giovanni Lopez",8600,"P",297,197,2904,23,1],[["Ty Clark III","RB",4000,"OUT",115,0.273,567,11],["Deuce Lawrence","RB",5900,"",109,0.258,544,5],["Giovanni Lopez","QB",8600,"P",85,0.201,511,11],["Jamar Searcy","RB",4500,"",43,0.102,313,5]],[["Carlos Hernandez","WR",8000,"",101,0.306,80,1270,8],["Jack Foley","WR",5600,"",52,0.158,33,674,6],["Kameran Shanks","WR",3500,"",40,0.121,24,364,2],["Antonio Meeks","WR",3600,"",34,0.103,26,415,2],["Deuce Lawrence","RB",5900,"",17,0.052,14,164,0]],"ACC availability report Update 2 (posted Fri 4 Dec 8:00 PM ET): Out: RB Ty Clark III, DB Rushaun Tongue, DB Devin Cook, OL Dalton DeBoer, DL Sydir Mitchell, OL Dylan Durbin, TE Landon Morris.",true,27.25],
+["Miami","MIA","11-1","#f47321",[["Duke","vs",36,25],["Virginia Tech","vs",28,20],["Boston College","vs",45,11]],["Darian Mensah",9000,"",396,297,3825,35,4],[["Mark Fletcher Jr.","RB",7000,"",140,0.349,674,13],["Javian Mallory","RB",5800,"",99,0.247,632,10],["Jordan Lyle","RB",4100,"",44,0.11,201,0],["Darian Mensah","QB",9000,"",34,0.085,217,2]],[["Malachi Toney","WR",8800,"P",85,0.209,73,1027,14],["Cooper Barkate","WR",6900,"",75,0.185,61,817,8],["Daylyn Upshaw","WR",5100,"",57,0.14,43,595,2],["Elija Lofton","TE",4000,"P",44,0.108,32,400,3],["Vandrevious Jacobs","WR",5700,"",38,0.094,30,394,3]],"ACC availability report Update 2 (posted Fri 4 Dec 8:00 PM ET): Out: WR Joshua Moore, RB CharMar Brown, DB Romanas \"\"OJ\"\" Frederique Jr., TE Luka Gilbert; Questionable: OL Jackson Cantwell; Probable: WR Malachi Toney, TE Elija Lofton.",true,30.25]]},
+{id:"texuga",tab:"Texas @ Georgia",ev:"SEC Championship · Atlanta",ko:"Sat 4:00 PM ET",sp:"UGA -8.0",tot:43.5,
+T:[["Texas","TEX","10-2","#d9722a",[["LSU","@",22,21],["Arkansas","vs",45,3],["Texas A&M","@",16,6]],["Arch Manning",7200,"",350,227,2612,22,11],[["Raleek Brown","RB",6500,"",138,0.362,587,6],["Daylan Smothers","RB",4000,"OUT",69,0.181,283,2],["Arch Manning","QB",7200,"",66,0.173,367,4],["Michael Terry III","RB",4300,"",48,0.126,220,2]],[["Ryan Wingo","WR",6400,"",85,0.246,59,696,4],["Emmett Mosley V","WR",4800,"",64,0.186,44,645,2],["Cam Coleman","WR",4400,"",49,0.142,27,448,8],["Jermaine Bishop Jr.","WR",3500,"",38,0.11,28,287,2],["Raleek Brown","RB",6500,"",33,0.096,26,170,3]],"SEC availability report Update 2 (posted Fri 4 Dec 8:10 PM ET): Out: RB Hollywood Smothers, DB Kobe Black, OL Trevor Goosby, TE Nick Townsend, DL Hero Kanu; Questionable: EDG Colin Simmons, OL Brandon Baker, OL Andre Cojoe; Probable: EDG Zina Umeozulu.",true,17.75],
+["Georgia","UGA","11-1","#d6313f",[["Missouri","vs",48,21],["South Carolina","@",34,6],["Georgia Tech","vs",63,0]],["Gunner Stockton",7700,"",269,196,2681,27,4],[["Nate Frazier","RB",6800,"Q",104,0.252,565,11],["Dwight Phillips Jr.","RB",5100,"",86,0.209,634,2],["Bo Walker","RB",4800,"",62,0.15,351,2],["Gunner Stockton","QB",7700,"",50,0.121,338,4]],[["Talyn Taylor","WR",6800,"",45,0.144,34,644,8],["Craig Dandridge","WR",5300,"",42,0.135,33,504,3],["London Humphreys","WR",3300,"",27,0.087,18,168,4],["Sacovie White","WR",3000,"",23,0.074,17,210,1],["Lawson Luckie","TE",3200,"",22,0.071,18,265,3]],"SEC availability report Update 2 (posted Fri 4 Dec 8:10 PM ET): Out: ILB AJ Kruah, OLB Amaris Williams, DB Kyron Jones; Questionable: RB Nate Frazier, WR Landon Roldan, OL Drew Bobo.",true,25.75]]},
+{id:"uclaiu",tab:"UCLA @ Indiana",ev:"Big Ten Championship · Indianapolis",ko:"Sat 8:00 PM ET",sp:"IU -14.0",tot:38,
+T:[["UCLA","UCLA","10-2","#4aa3e0",[["Illinois","vs",22,14],["Michigan","@",16,18],["USC","vs",10,45]],["Ty Dieffenbach",5300,"",201,117,1602,9,7],[["Wayne Knight","RB",7700,"",166,0.382,829,13],["Anthony Woods","RB",4700,"",102,0.235,563,6],["Jaivian Thomas","RB",4100,"",73,0.168,338,4],["Ty Dieffenbach","QB",5300,"",38,0.088,103,2]],[["Semaj Morgan","WR",5000,"",76,0.248,54,694,4],["Brian Rowe Jr.","WR",3500,"",42,0.137,22,379,1],["Aidan Mizell","WR",4200,"",41,0.134,20,555,4],["Landon Ellis","WR",3300,"",31,0.101,12,160,1],["Wayne Knight","RB",7700,"",31,0.101,26,207,2]],"Big Ten availability report Update 2 (posted Fri 4 Dec 7:00 PM ET): Out: WR Mikey Matthews, QB Nico Iamaleava, OLB Ryan McCulloch, WR Shane Rosenthal, WR Jonah Smith, DL Ashton Sanders, OL Hall Schmidt, WR Jalen Saint Paul; Doubtful: LB Jalen Woods.",true,12],
+["Indiana","IU","10-2","#d23a32",[["USC","vs",27,13],["Washington","@",24,27],["Purdue","vs",41,14]],["Josh Hoover",7000,"",241,148,2265,23,2],[["Lee Beebe","RB",5000,"",176,0.45,926,5],["Turbo Richard","RB",5700,"",121,0.309,776,7],["Josh Hoover","QB",7000,"",30,0.077,162,2],["Khobie Martin","RB",4300,"",27,0.069,120,1]],[["Charlie Becker","WR",8100,"",99,0.325,64,1246,13],["Nick Marsh","WR",6600,"",82,0.269,48,846,10],["Shazz Preston","WR",3500,"",30,0.098,18,270,1],["Tyler Morris","WR",3000,"",28,0.092,15,172,0],["Davion Chandler","WR",3400,"",18,0.059,11,131,4]],"Big Ten availability report Update 2 (posted Fri 4 Dec 7:00 PM ET): Out: LS Drew Clausen, OL Joe Brunner, OL Bray Lynch; Doubtful: DB A.J. Harris; Probable: DL Kellan Wyatt.",true,26]]},
+{id:"untutsa",tab:"North Texas @ UTSA",ev:"American Championship · San Antonio",ko:"Sat 8:00 PM ET",sp:"UTSA -4.5",tot:57,
+T:[["North Texas","UNT","8-4","#2fb35f",[["UTSA","@",16,35],["Tulane","@",24,28],["UAB","vs",23,8]],["Tayven Jackson",6500,"Q",319,221,2957,22,6],[["Jahiem White","RB",7500,"",215,0.475,1416,16],["Brendon Haygood","RB",4600,"",105,0.232,451,6],["Tayven Jackson","QB",6500,"Q",31,0.068,145,4],["Chris Jimerson Jr.","QB",4500,"OUT",29,0.064,151,2]],[["Justin Stevenson","WR",6500,"",92,0.247,62,1040,8],["Jahiem White","RB",7500,"",51,0.137,38,342,2],["Max Reese","TE",3700,"",51,0.137,37,530,4],["Kyle Koch","WR",3700,"",40,0.107,29,328,6],["Baron Tipton","WR",3300,"",31,0.083,20,312,3]],"No conference availability report on file for this team.",true,26.25],
+["UTSA","UTSA","10-2","#f26b2a",[["North Texas","vs",35,16],["UAB","@",19,17],["Tulsa","vs",28,22]],["Owen McCown",6100,"",355,238,2578,16,6],[["Will Henderson III","RB",6100,"",173,0.42,854,5],["Brandon High","RB",4200,"",90,0.218,376,4],["A'Marion Peterson","RB",5500,"Q",83,0.201,681,16],["Owen McCown","QB",6100,"",42,0.102,213,1]],[["David Amador","WR",4300,"",81,0.231,57,486,1],["Mekhi Anderson","WR",4600,"",52,0.148,40,507,5],["AJ Wilson","WR",3600,"",49,0.14,27,459,3],["DJ Allen","WR",3300,"Q",41,0.117,29,395,2],["Will Henderson III","RB",6100,"",35,0.1,27,132,1]],"No conference availability report on file for this team.",true,30.75]]}
+];
+
+let D=null;
+const AB={};
+const RAW=t=>D.teams[AB[t[1]]||t[1]];
+const dedupe=a=>{const o=[];a.forEach(x=>{if(!o.some(y=>y.player===x.player))o.push(x)});return o};
+const fixm=x=>String(x).replace(/â€™/g,"'").replace(/Ã¢â‚¬â„¢/g,"'");
+
+const lastn=n=>String(n).split(' ').slice(-1)[0].replace(/ Jr\.?$/,'');
+function chartBars(vals,gl,tc,avg,o){o=o||{};const miss=o.miss||[],qbm=o.qb||{},n=vals.length,W=300,H=o.h||84,bw=W/n,lab=o.lab||(v=>Math.round(v*100)),top=H-24,mx=o.max||Math.max(.4,...vals.filter(v=>v!=null))*1.1;let s='';
+ if(avg!=null){const y=H-20-(avg/mx)*(top-8);s+=`<line x1="0" x2="${W}" y1="${y}" y2="${y}" stroke="var(--mute)" stroke-dasharray="3 3" stroke-width=".8"/>`}
+ vals.forEach((v,i)=>{const x=i*bw+bw*.18,w=bw*.64,cx=x+w/2,last=i>=n-3,wk=gl[i].wk,m=miss.includes(wk);
+  if(v==null||m){s+=`<text x="${cx}" y="${H-24}" text-anchor="middle" style="fill:${m?'var(--warn)':'var(--mute)'};font-size:11px;font-weight:700">${m?'✕':'–'}</text>`}
+  else{const h=Math.max(1,(v/mx)*(top-8));s+=`<rect x="${x}" y="${H-20-h}" width="${w}" height="${h}" rx="2" fill="${tc}" opacity="${last?1:.45}"/>`;if(v>0)s+=`<text x="${cx}" y="${H-22-h}" text-anchor="middle" style="font-size:8px;fill:var(--fg)">${lab(v)}</text>`}
+  s+=`<text x="${cx}" y="${H-9}" text-anchor="middle" style="${m?'fill:var(--warn)':''}">${wk}</text>`;
+  if(qbm[wk])s+=`<circle cx="${cx}" cy="${H-2.5}" r="2.3" fill="${qbm[wk]==='change'?'var(--bad)':'var(--gold)'}"/>`});
+ return `<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="by game">${s}</svg>`}
+const rawRow=(arr,miss,gl)=>`<div class="rawr" style="grid-template-columns:repeat(${arr.length},1fr)">${arr.map((v,i)=>`<span>${v==null||miss.includes(gl[i].wk)?'–':v}</span>`).join('')}</div>`;
+function dataView(t){
+ const R=RAW(t);if(!R)return '<div class="empty">Data not loaded for this team.</div>';
+ const tc=t[3],gl=R.game_log,st={},posx=R.receiving_pos_existing||{};
+ (R.availability.dk_status_live&&R.availability.dk_status_live.length?R.availability.dk_status_live:R.availability.dk_status_flags||[]).forEach(x=>{if(x&&x.name)st[x.name]=x.status});
+ t[6].concat(t[7]).forEach(p=>{if(p[3]&&!st[p[0]])st[p[0]]=p[3]});
+ const missBy={};(R.missed_games||[]).forEach(m=>missBy[m.player]=m);((R.n5||{}).missed_games||[]).forEach(m=>{const o=missBy[m.player]||{};missBy[m.player]=Object.assign({},o,{missed_weeks:m.missed_weeks||o.missed_weeks,reason:m.reason,detail:m.detail})});
+ const qbg={};(R.qb_by_game||[]).forEach(g=>{if(g.label)qbg[g.wk]=g.label});
+ const maxy=Math.max(...gl.map(g=>Math.max(g.rush_yds,g.pass_yds)));
+ const qbBy={};(R.qb_by_game||[]).forEach(g=>qbBy[g.wk]=g);
+ const rows=gl.map(g=>{const w=g.pf>g.pa,q=qbBy[g.wk];
+  const qtxt=q?q.qbs.filter(x=>x.att>=3).map(x=>`${lastn(x.passer)} ${x.att} att`).join(', '):'';
+  return `<div class="gl"><span class="wk">Wk ${g.wk}</span><div><div class="l1"><span><span class="res ${w?'W':'L'}">${w?'W':'L'} ${g.pf}-${g.pa}</span><b>${g.site==='A'?'@':'vs'} ${g.opp}</b></span><span class="meta">${g.pass_rate!=null?Math.round(g.pass_rate*100)+'% pass':''}</span></div>
+  <div class="yb"><span>Rush</span><div class="pbar"><i style="width:${g.rush_yds/maxy*100}%;background:${tc}"></i></div><b>${g.rush_yds}</b><small>${g.rush_att} car</small></div><div class="yb"><span>Pass</span><div class="pbar"><i style="width:${g.pass_yds/maxy*100}%;background:var(--gold)"></i></div><b>${g.pass_yds}</b><small>${g.comp}/${g.pass_att}</small></div><div class="meta">${g.rush_td+g.pass_td} TD · ${g.sacks} sacks${g.spread!=null?' · line '+(g.spread>0?'+':'')+g.spread+' / '+g.total:''}</div>
+  ${q?`<div class="meta">QB: <b>${qtxt}</b>${q.label?`<span class="badge ${q.label==='change'?'OUT':'Q'}">${q.label.toUpperCase()}</span>`:''}</div>`:''}</div></div>`}).join('');
+ const avgPR=gl.reduce((a,g)=>a+(g.pass_rate||0),0)/gl.length,last3=gl.slice(-3).reduce((a,g)=>a+(g.pass_rate||0),0)/3;
+ const amf={};(R.amf_weekly||[]).forEach(a=>amf[a.player]=a);
+ const role=(p,kind)=>{const d=p.delta_last3,dc=d>.04?'up':d<-.04?'dn':'',m=missBy[p.player],mw=m?m.missed_weeks:[],a=amf[p.player];
+  const sh=p.weekly_share.map((v,i)=>p.weeks_uncharted&&p.weeks_uncharted.includes(gl[i].wk)?null:v);
+  const rr=a&&a.route_rate.some(x=>x!=null)?`<div class="sub2" style="margin:6px 0 0">Routes run (% of pass plays), raw routes under it</div>${chartBars(a.route_rate.map(x=>x==null?null:x/100),gl,tc,null,{miss:mw,qb:qbg,h:66,max:1.05,lab:v=>Math.round(v*100)})}${rawRow(a.routes,mw,gl)}${a.derived_weeks&&a.derived_weeks.length?`<div class="meta">Week ${a.derived_weeks.join(', ')} routes are derived from the season total.</div>`:''}`:'';
+  return `<div class="card"><div class="top"><span class="nm">${p.player}<span class="pos">${(posx[p.player]||p.pos||'').replace('HB','RB')} · ${money(p.dk_salary)}</span>${badge(st[p.player])}</span><span class="delta ${dc}">${d>=0?'+':''}${Math.round(d*100)} pts last 3</span></div>
+  ${(()=>{const w=(R.raw||{})[p.player];if(!w)return '';const r=w.rush,c=w.rec,L=[];if(r&&r.att>=5)L.push(`Rushing <b>${r.att}</b> att · <b>${r.yds}</b> yds · <b>${r.ypc}</b> ypc · <b>${r.td}</b> TD`);if(c&&c.targets>=5)L.push(`Receiving <b>${c.targets}</b> tgt · <b>${c.catches}</b> rec · <b>${c.yds}</b> yds · <b>${c.td}</b> TD`);return L.map(x=>`<div class="meta" style="margin-top:4px">${x}</div>`).join('')})()}<div class="meta" style="margin:6px 0 2px"><b>${pct(p.season_share)}</b> of ${kind} this season (<b>${p.total}</b> of ${Math.round(p.total/p.season_share)}) · <b>${pct(p.last3_share)}</b> last 3</div>
+  <div class="sub2" style="margin:0">${kind==='carries'?'Carry':'Target'} share by game, with raw ${kind} under it</div>${chartBars(sh,gl,tc,p.season_share,{miss:mw,qb:qbg})}${rawRow(p.weekly_n,mw,gl)}${rr}
+  ${m?`<div class="flag">Missed week ${mw.join(', ')}. Reason: ${m.reason==='unknown'?'not on file':m.reason}${m.detail?' ('+m.detail+')':''}.</div>`:''}${p.role_flag?`<div class="flag">Role note: ${p.role_flag}</div>`:''}</div>`};
+ const pairRow=(n,a,b,ns,nl)=>`<div class="pair"><div class="nm2">${n}</div><div><div class="pbar"><i style="width:${a?a.share*100/.8:0}%;background:${tc}"></i></div><div class="pbar"><i style="width:${b?b.share*100/.8:0}%;background:var(--gold)"></i></div><small>Season ${a?pct(a.share)+' ('+a.n+' of '+ns+')':'0%'} · last 4 ${b?pct(b.share)+' ('+b.n+' of '+nl+')':'0%'}</small></div></div>`;
+ const glB=(title,sea,l4)=>{const names=[];(sea.players||[]).slice(0,5).forEach(x=>names.push(x.player));(l4.players||[]).slice(0,4).forEach(x=>{if(!names.includes(x.player))names.push(x.player)});
+  return `<div class="sub2">${title} · ${sea.n_plays} plays this season, ${l4.n_plays} in the last 4</div>`+(names.length?names.map(n=>pairRow(n,(sea.players||[]).find(x=>x.player===n),(l4.players||[]).find(x=>x.player===n),sea.n_plays,l4.n_plays)).join(''):'<div class="empty">No plays found.</div>')};
+ // receiving heat grid
+ const allRp=dedupe(R.receiving_profile.map(p=>({...p,pos:(posx[p.player]||'WR').replace('HB','RB')})).concat((R.receiving_profile_extra||[]).map(p=>({...p,pos:(p.pos||'RB').replace('HB','RB')})))).sort((a,b)=>b.targets-a.targets);
+ const flt=allRp.filter(p=>RF==='All'||p.pos===RF), ks=['0-2','3-7','8-15','16-30','31+'];
+ const heat=flt.map(p=>{const m=p.depth_mix_targets;return `<div class="card"><div class="top"><span class="nm">${p.player}<span class="pos">${p.pos}</span>${badge(st[p.player])}</span><span class="px">${p.targets} targets</span></div>
+  <div class="hg">${ks.map(k=>{const v=m[k]||0;return `<div class="hc" style="background:color-mix(in srgb, ${tc} ${Math.min(100,Math.round(v*170))}%, var(--panel2))"><b>${Math.round(v*100)}%</b><small>${Math.round(v*p.targets)} · ${k}</small></div>`}).join('')}</div>
+  <div class="meta" style="margin-top:6px"><b>${p.catches}</b> of ${p.targets} caught (<b>${Math.round(p.catch_rate*100)}%</b>) · <b>${p.yds}</b> yds · <b>${p.ypt}</b> yds/target · <b>${p.avg_air_yards}</b> avg air yds${p.route_data_amf?` · routes <b>${p.route_data_amf.route_rate_pct}%</b> · <b>${p.route_data_amf.targets_per_route}</b> tgt/route`:''}</div></div>`}).join('');
+ const fb=['All','WR','TE','RB'].map(k=>`<button class="fb" data-f="${k}" aria-pressed="${RF===k}">${k}</button>`).join('');
+ // depth chart
+ const dc=R.depth_chart;let dch='';const offNames=[];
+ if(dc.parsed){const g={};dc.parsed.forEach(x=>{(g[x.pos]=g[x.pos]||[]).push(x.name+(x.or?' (or)':''));offNames.push(x.name.toLowerCase())});
+  dch=`<div class="sub2">School depth chart · ${dc.source} · ${dc.current?"this week's notes":'older notes, dated '+dc.date}</div>`+Object.entries(g).filter(([k])=>!['LT','LG','C','RG','RT'].includes(k)).map(([k,v])=>`<div class="dp"><b>${k}</b><span>${v.join(' · ')}</span></div>`).join('')}
+ else if(dc.offense_starters_by_game_raw){dch=`<div class="empty">The school notes are in (${dc.source}), but the two-deep page could not be read automatically. They list who started each game.<details><summary>Offense starters by game</summary><pre>${dc.offense_starters_by_game_raw.map(fixm).join('\n')}</pre></details></div>`}
+ else dch=`<div class="empty">${dc.reason||'No depth chart found yet.'} ${dc.source?'Notes on file: '+dc.source+' ('+dc.date+').':''}</div>`;
+ const onChart=n=>offNames.length?offNames.some(x=>x.split(' ').slice(-1)[0].replace(/\W/g,'')===lastn(n).toLowerCase().replace(/\W/g,'')||lastn(x).toLowerCase()===lastn(n).toLowerCase()):null;
+ const tot=R.top_receivers[0].total/R.top_receivers[0].season_share;
+ const sc=(a,b)=>.6*a+.4*b;
+ const backs=R.top_backs.filter(p=>['RB','HB','FB'].includes(p.pos)).map(p=>({n:p.player,s:sc(p.last3_share,p.season_share),l3:p.last3_share,se:p.season_share,pos:'RB',flag:p.role_flag})).sort((a,b)=>b.s-a.s);
+ const recs=R.top_receivers.filter(p=>!['RB','HB','FB'].includes(posx[p.player]||p.pos)&&!['RB','HB','FB'].includes(p.pos)).map(p=>({n:p.player,s:sc(p.last3_share,p.season_share),l3:p.last3_share,se:p.season_share,pos:(posx[p.player]||p.pos),flag:p.role_flag}));
+ (R.receiving_profile_extra||[]).filter(p=>p.pos==='TE'&&!recs.some(r=>r.n===p.player)).forEach(p=>recs.push({n:p.player,s:p.targets/tot,l3:null,se:p.targets/tot,pos:'TE'}));
+ recs.sort((a,b)=>b.s-a.s);
+ const qsum={};(R.qb_by_game||[]).slice(-3).forEach(g=>g.qbs.forEach(x=>qsum[x.passer]=(qsum[x.passer]||0)+x.att));
+ const qs=Object.entries(qsum).sort((a,b)=>b[1]-a[1]).filter(x=>x[1]>=3);
+ const lab=(s,i,kind)=>kind==='RB'?(s>=.3?'Lead':s>=.12?'Rotation':'Depth'):(s>=.2?'Top target':s>=.1?'Regular':'Depth');
+ const er=(n,pos,info,diff,note)=>`<div class="est${diff?' diff':''}"><span class="nm">${n}<span class="pos">${pos}</span>${badge(st[n])}</span><span class="meta">${info}</span>${note?`<div class="flag">${note}</div>`:''}</div>`;
+ const offRB=dc.parsed?dc.parsed.filter(x=>x.pos==='RB').map(x=>x.name):[];
+ const rbDiff=offRB.length&&backs.length&&lastn(offRB[0])!==lastn(backs[0].n);
+ const E3=R.estimated||{},pc=x=>x==null?'–':Math.round(x*100)+'%';
+ const e3row=(p,g)=>{const b=p.basis||{},o=p.official||{};let info='';
+  if(g==='QB')info=`${b.attempts_latest_game} att last game · recency-weighted ${b.recency_weighted_attempts} att`;
+  else if(g==='RB')info=`carries ${pc(b.carry_share_blend)} (season ${pc(b.season)}, last 3 ${pc(b.last3)})${b.gl_carry_share_last4!=null?' · goal line '+pc(b.gl_carry_share_last4):''}${b.amf_route_rate_recent!=null?' · routes '+b.amf_route_rate_recent+'%':''}`;
+  else info=`targets ${pc(b.target_share_blend)} (season ${pc(b.season)}, last 3 ${pc(b.last3)})${b.amf_route_rate_recent!=null?' · routes '+b.amf_route_rate_recent+'%':''}${b.slot_rate_recent!=null?' · slot '+Math.round(b.slot_rate_recent)+'%':''}`;
+  const ol=o.listed?`School chart: ${o.label} #${o.rank}`:(R.est_src?'Not on the school chart':'No school chart to compare');
+  const diff=p.agrees_with_official===false;
+  return `<div class="est${diff?' diff':''}"><span class="nm"><b style="color:var(--gold)">${p.est_rank}</b> ${p.player}<span class="pos">${p.role}</span>${badge(st[p.player])}</span><span class="meta">${info}</span><span class="meta" style="${diff?'color:var(--gold)':''}">${ol}${diff?' (differs from our estimate)':''}</span></div>`};
+ let est=`<div class="sub2" style="margin-top:14px">Our estimated depth chart and roles</div><div class="meta" style="margin-bottom:6px">Built from our data only: recent carries, targets, routes, goal-line work and DK status. Gold means we disagree with the school chart.</div>`;
+ ['QB','RB','WR','TE'].forEach(g=>{est+=`<div class="estg"><div class="estt">${g}</div>${(E3[g]||[]).map(p=>e3row(p,g)).join('')||'<div class="meta">No data.</div>'}</div>`});
+ (R.official_starters_not_in_our_list||[]).forEach(x=>{est+=`<div class="flag">School chart has ${x.name} (${x.group} #${x.official_rank}), but he has little or no charted usage in our data.</div>`});
+ const ab=AB[t[1]]||t[1],LV=D.live||{},lt=(LV.teams||{})[ab],av=R.availability,flags=((av.dk_status_live&&av.dk_status_live.length?av.dk_status_live:av.dk_status_flags)||[]).slice(),pr=(lt&&lt.props)||R.props,news=av.news_items||[];((LV.availability||{}).outs||[]).filter(o=>o.team===ab&&!flags.some(f=>(f.name||f.player)===o.player)).forEach(o=>flags.push({name:o.player,pos:'',status:'OUT'}));
+ const mg=(()=>{const o=Object.values(missBy);return o})();
+ return `<section class="team">
+ <div class="blk"><h3>Results and team stats<span class="tag">feeds team total, pass rate</span></h3><p>How ${t[0]} has played in 2026: score, yards split by run and pass, and who threw. QB changes and splits are inferred from pass attempts.</p>
+ <div class="leg"><span><s style="background:${tc}"></s>Rush yards and carries</span><span><s style="background:var(--gold)"></s>Pass yards and completions/attempts</span></div>${rows}
+ <div class="facts" style="margin-top:10px"><ul><li><b>Pass rate:</b> ${Math.round(avgPR*100)}% over the season, ${Math.round(last3*100)}% in the last 3.</li></ul></div></div>
+ <div class="blk"><h3>Backfield usage by week<span class="tag">feeds carry_usage</span></h3><p>Share of the team's carries each game, with routes run under it. Bright bars are the last 3 games, dashed line is the season average. <span style="color:var(--warn);font-weight:700">✕</span> means he missed the game. A dot under the week marks a QB split <span style="color:var(--gold)">●</span> or change <span style="color:var(--bad)">●</span>.${(R.amf_weeks_without_file||[]).length?` Route data is not published yet for week ${R.amf_weeks_without_file.join(' and ')}.`:''}</p>${R.top_backs.map(p=>role(p,'carries')).join('')}
+ ${glB('Goal line carries (inside the 5)',R.goal_line.rush_season,R.goal_line.rush_last4)}${glB('Short yardage carries (3rd down, 2 or less to go)',R.short_yardage.season,R.short_yardage.last4)}
+ <div class="leg"><span><s style="background:${tc}"></s>Season</span><span><s style="background:var(--gold)"></s>Last 4 games</span></div></div>
+ <div class="blk"><h3>Target share by week<span class="tag">feeds band shares</span></h3><p>Share of the team's targets each game, with routes run under it.</p>${R.top_receivers.map(p=>role(p,'targets')).join('')}
+ ${glB('Goal line targets',R.goal_line.target_season,R.goal_line.target_last4)}</div>
+ <div class="blk"><h3>Quarterbacks by game<span class="tag">feeds QB share and pass volume</span></h3><p>Every QB who threw, game by game. Gold rows are the starter, others came in as a split or change.</p><div style="overflow-x:auto"><table class="tb"><thead><tr><th>Wk</th><th>QB</th><th>C/A</th><th>Yds</th><th>TD</th><th>INT</th><th>Runs</th></tr></thead><tbody>${(R.qb_by_game||[]).map(g=>g.qbs.filter(x=>x.att>=1).map(x=>`<tr class="${x.passer===g.starter_inferred?'st':''}"><td>${g.wk}</td><td>${lastn(x.passer)}</td><td>${x.comp}/${x.att}</td><td>${x.yds}</td><td>${x.td}</td><td>${x.int}</td><td>${x.rush_att}</td></tr>`).join('')).join('')}</tbody></table></div></div>
+ <div class="blk"><h3>What kind of receiving<span class="tag">feeds depth columns</span></h3><p>Share of each player's targets at each depth past the line, in yards. Darker cells are where the work is. Backs and tight ends included.</p><div class="chips" style="margin-bottom:10px">${fb}</div>${heat||'<div class="empty">No players at this position with enough targets.</div>'}</div>
+ <div class="blk"><h3>Depth chart and roles<span class="tag">decides who is in the sheet</span></h3>${dch}${est}</div>
+ ${((R.n5||{}).team_notes||[]).length?`<div class="blk"><h3>From the team's game notes</h3><p>Role, injury and context items from the school's own notes.</p>${R.n5.team_notes.map(n=>`<div class="card"><div class="meta"><b>${n.type.toUpperCase()}</b> · ${n.date}</div><div style="font-size:14px;margin-top:4px">${n.text}</div><div class="meta" style="margin-top:4px;font-size:11px">${n.source}</div></div>`).join('')}${((R.n5||{}).qb_changes||[]).length?`<div class="sub2">QB changes</div>${R.n5.qb_changes.map(q=>`<div class="card meta">${q.games}: ${q.from} to ${q.to}. Reason: ${String(q.reason).replace(/^unknown.*/,'not stated in the notes')}</div>`).join('')}`:''}</div>`:`<div class="blk"><h3>From the team's game notes</h3><div class="empty">No current game notes on file for ${t[0]} yet.</div></div>`}
+ <div class="blk"><h3>Injury news and availability</h3>${flags.length?`<div class="chips">${flags.map(x=>`<span class="chip">${x.name||x.player||x} ${x.pos||''}${badge(x.status)}</span>`).join('')}</div>`:'<div class="empty">No DraftKings status flags on skill players.</div>'}
+ ${news.map(n=>`<div class="card" style="margin-top:8px"><div class="meta"><b>${n.date}</b> · ${n.source}</div><div style="font-size:14px;margin-top:4px">${n.item}</div></div>`).join('')}
+ <div class="card meta" style="margin-top:8px">${av.conference_report||t[8]}</div>${news.length?'':`<div class="meta" style="margin-top:6px">${av.news_null_reason||'No dated injury news found.'}</div>`}
+ ${mg.length?`<div class="sub2">Missed games this season</div><div class="card meta">${mg.map(m=>`<div><b>${m.player}</b>: week ${m.missed_weeks.join(', ')} · ${m.reason==='unknown'?'reason not on file':m.reason}${m.detail?' · '+m.detail:''}</div>`).join('')}</div>`:''}</div>
+ <div class="blk"><h3>Props<span class="tag">anchors the sim</span></h3>${pr.lines&&pr.lines.length?`<div class="sub2">Pulled ${pr.pull_time||''} · ${pr.source||''}</div><div style="overflow-x:auto"><table class="pt"><thead><tr><th>Player</th><th>Market</th><th>Line</th><th>Over</th><th>Under</th></tr></thead><tbody>${pr.lines.map(l=>`<tr><td>${l.player}</td><td>${l.market}</td><td><b>${l.line}</b></td><td>${l.price??''}</td><td>${l.price_under??''}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">No player props are posted for this game yet (checked ${pr.pull_time}). When lines post, the sim lines up with them first and ETR is the fallback.</div>`}</div>
+ </section>`}
+
+let RF='All',CUR=[0,0];
+function applyLive(){const L=D.live;if(!L)return;
+ (L.games||[]).forEach(pg=>{G.forEach(g=>{const a=g.T[0],b=g.T[1];if((AB[a[1]]||a[1])===pg.away&&(AB[b[1]]||b[1])===pg.home){g.sp=pg.label;g.tot=pg.total;if(pg.implied){a[10]=pg.implied[pg.away]??a[10];b[10]=pg.implied[pg.home]??b[10]}}})});
+ const m=(L.meta||{}).as_of||{},e=document.getElementById('asof');if(e){e.textContent=m.footer?m.footer+(m.props_pulled_at?' · Props checked '+m.props_pulled_at.replace(/^\d{4}-\d\d-\d\d /,''):''):'';e.className='asof'+((L.meta||{}).warning?' warn':'');if((L.meta||{}).warning)e.textContent+=' · A newer odds pull exists'}}
+function LIVEAPPLY(){applyLive()}
+function loadLive(rerender){return fetch('data/page_live.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j)return;const old=D.live&&D.live.meta&&D.live.meta.as_of&&D.live.meta.as_of.built_at;D.live=j;applyLive();if(rerender&&old!==(j.meta.as_of||{}).built_at)show(CUR[0],CUR[1])}).catch(()=>{})}
+const $=s=>document.querySelector(s), money=n=>n?'$'+n.toLocaleString():'';
+const pct=x=>Math.round(x*100)+'%', fmt=n=>n.toLocaleString();
+function badge(s){return s?`<span class="badge ${s}">${s==='Q'?'QUESTIONABLE':s==='D'?'DOUBTFUL':s==='P'?'PROBABLE':s}</span>`:''}
+function bars(list,kind){return list.map(p=>{
+ const meta=kind==='r'?`<b>${p[4]}</b> targets (${pct(p[5])}) · <b>${p[6]}</b> catches · <b>${fmt(p[7])}</b> yds · <b>${p[8]}</b> TD`:`<b>${p[4]}</b> carries (${pct(p[5])}) · <b>${fmt(p[6])}</b> yds · <b>${p[7]}</b> TD`;
+ return `<div class="card"><div class="top"><span class="nm">${p[0]}<span class="pos">${p[1]}</span>${badge(p[3])}</span><span class="px">${money(p[2])}</span></div><div class="bar"><i style="width:${Math.min(100,p[5]*100/.6)}%"></i></div><div class="meta">${meta}</div></div>`}).join('')}
+function facts(t){
+ const [nm,ab,rec,col,l3,qb,bk,rc]=t, out=[];
+ const w=l3.filter(g=>g[2]>g[3]).length;
+ out.push(`<b>Form:</b> ${w} win${w===1?'':'s'} in the last 3. Season ${rec}.`);
+ out.push(`<b>QB ${qb[0]}:</b> ${qb[4]} of ${qb[3]} (${pct(qb[4]/qb[3])}), ${fmt(qb[5])} yds, ${qb[6]} TD, ${qb[7]} INT.`);
+ const rb=bk.find(p=>p[1]==='RB'); if(rb) out.push(`<b>Lead back ${rb[0]}:</b> ${pct(rb[5])} of the carries, ${fmt(rb[6])} yds, ${rb[7]} TD.`);
+ const qr=bk.find(p=>p[1]==='QB'&&p[5]>=.12); if(qr) out.push(`<b>QB runs:</b> ${qr[0]} takes ${pct(qr[5])} of the carries (${qr[7]} rushing TD).`);
+ const r=rc[0]; out.push(`<b>Top target ${r[0]}:</b> ${pct(r[5])} of targets, ${fmt(r[7])} yds, ${r[8]} TD.`);
+ return out.map(x=>`<li>${x}</li>`).join('')}
+function show(gi,ti){CUR=[gi,ti];
+ const g=G[gi], t=g.T[ti], [a,b]=g.T, imp=a[10]+b[10];
+ const q=[];[a,b].forEach(x=>{[x[6],x[7]].flat?0:0;x[6].concat(x[7]).forEach(p=>{if(p[3]&&!q.some(y=>y[0]===p[0]))q.push([p[0],p[3],x[1]])})});
+ const qbs=[a,b].filter(x=>x[5][2]).map(x=>[x[5][0],x[5][2],x[1]]);qbs.forEach(z=>{if(!q.some(y=>y[0]===z[0]))q.unshift(z)});
+ const lab={Q:'questionable',OUT:'out',D:'doubtful',P:'probable'};
+ const qh=q.length?`<div class="oq"><h3>Open questions</h3><ul>${q.map(z=>`<li>${z[2]} ${z[0]}: ${lab[z[1]]}</li>`).join('')}</ul></div>`:'';
+ document.documentElement.style.setProperty('--tc',t[3]);
+ $('#game').innerHTML=`<div class="event">${g.ev}</div><div class="match">${a[0]} at ${b[0]}</div><div class="when">${g.ko}</div>
+ <div class="lines"><div class="stat"><span>Favorite</span><b>${g.sp}</b></div><div class="stat"><span>Total</span><b>${g.tot}</b></div><div class="stat"><span>Implied</span><b>${a[1]} ${a[10]} · ${b[1]} ${b[10]}</b></div></div>
+ <div class="imp"><div class="row"><span>${a[1]} ${a[10]}</span><span>${b[1]} ${b[10]}</span></div><div class="bar"><i style="width:${a[10]/imp*100}%;background:${a[3]}"></i><i style="width:${b[10]/imp*100}%;background:${b[3]}"></i></div><p>Points the betting market expects from each side (market lines).</p></div>${qh}
+ <div class="seg" role="tablist">${g.T.map((x,i)=>`<button role="tab" aria-selected="${i===ti}" data-t="${i}" style="--tc:${x[3]}">${x[0]}</button>`).join('')}</div>
+ ${dataView(t)}`;
+ document.querySelectorAll('.fb').forEach(b=>b.onclick=()=>{RF=b.dataset.f;show(gi,ti)});document.querySelectorAll('.seg button[data-t]').forEach(b=>b.onclick=()=>{show(gi,+b.dataset.t)});
+ document.querySelectorAll('.tab').forEach((b,i)=>b.setAttribute('aria-selected',i===gi));
+ try{history.replaceState(null,'','#'+g.id)}catch(e){}
+}
+$('#tabs').innerHTML=G.map((g,i)=>`<button class="tab" role="tab" data-g="${i}">${g.tab}<small>${g.ko.replace(/^[A-Za-z]{3} /,'').replace(' ET','')}</small></button>`).join('');
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(+b.dataset.g,0));
+Promise.all([fetch('data/team_data.json').then(r=>r.json()),fetch('data/team_data2.json').then(r=>r.json()),fetch('data/team_data3.json').then(r=>r.json()),fetch('data/team_data4_raw.json').then(r=>r.json()),fetch('data/team_data5_notes.json').then(r=>r.json()).catch(()=>({teams:{}})),fetch('data/page_live.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,j2,j3,j4,j5,jl])=>{D=null;D=j;D.live=jl;Object.keys(j.teams).forEach(k=>Object.assign(j.teams[k],j2[k]||{},{estimated:(j3[k]||{}).estimated,official_starters_not_in_our_list:(j3[k]||{}).official_starters_not_in_our_list,est_src:(j3[k]||{}).official_depth_source,n5:((j5.teams||{})[k]||{}),raw:Object.fromEntries(((j4[k]||{}).players_raw||[]).map(x=>[x.player,x]))}));LIVEAPPLY();const h=G.findIndex(g=>'#'+g.id===location.hash);show(h<0?0:h,0);setInterval(()=>loadLive(true),300000)}).catch(e=>{console.error(e.stack);$('#game').innerHTML='<div class="empty">Could not load the team data.</div>'});
+addEventListener('hashchange',()=>{const i=G.findIndex(g=>'#'+g.id===location.hash);if(i>=0&&D)show(i,0)});
+</script>
