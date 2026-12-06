@@ -371,6 +371,36 @@ function f1Wins(list, now) {   // biggest first prizes first; the search is kept
   if (jobs.length) setTimeout(run, 60);
   return "<div class='card'><b>What you need to win</b> <span class='mute'>your best lineup against the leader, biggest first prizes first</span></div><div class='f1g'>" + cards.join('') + "</div>";
 }
+// ---- Bonus tracker (6 Dec 2026, Andrew): teammate duels, classified status, constructor bonuses, fastest lap, laps led. Same rules f1Bonus / f1FullScore score with.
+const F1DUEL = {};   // team -> {lead, since}: remembers who was ahead so a flip can be flagged
+function f1BonusBoard(c) {
+  const f = c.f1; if (!f || !c.pm) return '';
+  const src = c.f1full || c.feed || {}, tot = Math.ceil(0.9 * (src.total || c.lapsTotal || 57)), pos = f.pos, now = Date.now();
+  const retNames = new Set(f.ret || []), out = new Set();
+  if (c.f1full) Object.keys(src.retired || {}).forEach((x) => { const m = f1Match(c, x); if (m && src.retired[x] < tot) out.add(m); });
+  else ((src.out) || []).forEach((x) => { const m = f1Match(c, x); if (m) out.add(m); });
+  const led = {}; Object.keys(src.led || {}).forEach((x) => { const m = f1Match(c, x); if (m) led[m] = (led[m] || 0) + src.led[x]; });
+  const teams = {}; Object.keys(pos).forEach((n) => { if (c.pm[n] && c.pm[n].pos !== 'CNSTR') (teams[c.pm[n].team] = teams[c.pm[n].team] || []).push(n); });
+  const col = { g: 'var(--good)', a: '#ff9800', r: 'var(--bad)', x: 'var(--mute)' };
+  const dot = (k, t) => "<span style='display:inline-block;padding:1px 7px;border-radius:9px;margin:1px 3px 1px 0;font-size:11.5px;font-weight:600;background:rgba(255,255,255,.07);color:" + col[k] + ";border:1px solid " + col[k] + "'>" + t + "</span>";
+  const cls = (n) => out.has(n) ? dot('r', 'not classified −1') : retNames.has(n) ? dot('g', 'out late, still classified') : dot('g', 'running · +1');
+  const bw = (n, c2) => 'P' + pos[n];
+  const cards = Object.keys(teams).filter((t) => teams[t].length > 1).map((t) => {
+    const d = teams[t].slice().sort((a, b) => pos[a] - pos[b]), a = d[0], b = d[1], gap = pos[b] - pos[a], pr = F1DUEL[t];
+    let flip = ''; if (!pr) F1DUEL[t] = { lead: a, since: 0 }; else if (pr.lead !== a) { F1DUEL[t] = { lead: a, since: now }; } if (F1DUEL[t].since && now - F1DUEL[t].since < 300000) flip = dot('a', 'just flipped!');
+    const aOut = out.has(a), bOut = out.has(b), both = !aOut && !bOut;
+    const marg = (n, lim) => lim - pos[n];   // places of room inside a limit
+    const c2 = both ? dot(pos[b] <= 20 ? 'g' : 'a', 'both classified +2') : dot('r', 'both classified +2 lost');
+    const t10 = pos[b] <= 10 ? dot(marg(b, 10) <= 1 ? 'a' : 'g', 'both top 10 +5' + (marg(b, 10) <= 1 ? ' (close)' : '')) : dot(pos[b] <= 12 && !bOut ? 'a' : 'r', pos[b] <= 12 && !bOut ? 'top 10 +5: ' + (pos[b] - 10) + ' away' : 'top 10 +5 lost');
+    const t3 = pos[b] <= 3 ? dot(marg(b, 3) <= 0 ? 'a' : 'g', 'both top 3 +3' + (pos[b] === 3 ? ' (close)' : '')) : pos[b] <= 5 && !bOut ? dot('a', 'top 3 +3: ' + (pos[b] - 3) + ' away') : dot('x', 'top 3 +3 no');
+    const tn = esc(String(t).replace(/ F1 Team$/, ''));
+    return "<li><span class='pn'><b>" + tn + "</b><small>" + esc(sn(a)) + " <b class='good'>P" + pos[a] + " +5</b> beats " + esc(sn(b)) + " P" + pos[b] + " · " + gap + " place" + (gap === 1 ? '' : 's') + " " + flip + "</small><small>" + cls(a) + cls(b) + "</small><small>" + c2 + t10 + t3 + "</small></span></li>";
+  }).sort();
+  const lg = Object.keys(led).filter((n) => led[n] > 0).sort((x, y) => led[y] - led[x]).slice(0, 4).map((n) => esc(sn(n)) + ' ' + led[n]).join(' · ');
+  const lost = Object.keys(out), flh = f.fl ? esc(sn(f.fl)) : null;
+  const sum = "<small>Fastest lap " + (flh ? "<b>" + flh + "</b> (+3)" : '–') + " · laps led: " + (lg || '–') + (f.rem && f.lead ? " · " + esc(sn(f.lead)) + " given the " + f.rem + " not counted yet" : '') + (lost.length ? " · <span class='bad'>not classified: " + lost.map((n) => esc(sn(n))).join(', ') + "</span>" : '') + "</small>";
+  return "<div class='lcd' style='margin:8px 0'><b>Bonus tracker</b><div class='lu' style='margin:2px 0 4px'>Green earned if the order holds, amber close to changing, red lost. Same numbers as the scores above.</div>" + sum + "<ul>" + cards.join('') + "</ul></div>";
+}
 function f1Sweat(list) {
   const tile = (k, v, sub, cls) => "<div class='tile'><div class='tk'>" + k + "</div><div class='tv " + (cls || '') + "'>" + v + "</div><div class='ts'>" + sub + "</div></div>";
   const c0 = list[0][0], o = c0.f1.order, pos = c0.f1.pos, bonus = c0.f1.bonus;
@@ -400,7 +430,7 @@ function f1Sweat(list) {
   return (head || "<div class='fresh'><span class='dot'></span><b>" + status + "</b>. Scores are DraftKings plus the bonuses it adds after the race (beat teammate, classified, constructor finish)" + (c0.f1.rem ? ", and " + esc(sn(c0.f1.lead)) + " leading the " + c0.f1.rem + " laps not counted yet (+" + (0.25 * c0.f1.rem) + ")" : '') + ". Order from ESPN; retirements and fastest lap from Formula 1 timing." + (c0.f1.fl ? " Fastest lap: " + esc(sn(c0.f1.fl)) + "." : '') + (c0.f1.ret && c0.f1.ret.length ? " Retired: " + esc(c0.f1.ret.map(sn).join(', ')) + "." : '') + "</div>") +
     "<div class='tiles'>" + tile('Winning, real scores', money(total), 'of ' + money(spent) + ' entered', total >= spent && total > 0 ? 'good' : '') + tile('Entries cashing', cash + ' / ' + ents, list.length + ' contest' + (list.length === 1 ? '' : 's')) + "</div>" +
     "<div class='f1g'>" + box('Root for', good, true) + box('Root against', bad, false) + "</div><div class='lu'>Each line is one overtake for that place and what it would do to your total, with everyone else's scores moving too. A pass for the lead moves the remaining laps led to the new leader. Fastest lap stays with its current holder in the what-ifs.</div>" +
-    f1Wins(list, now) +
+    f1Wins(list, now) + (function () { try { return f1BonusBoard(c0); } catch (e) { console.error(e); return ''; } })() +
     "<div class='f1g'><div class='lcd'><b>Race board</b><ul>" + drv.map((n) => row(n, 'P' + pos[n])).join('') + "</ul></div><div><div class='lcd'><b>Constructors</b><ul>" + cons.map((n) => row(n, 'CN')).join('') + "</ul></div><div class='lcd' style='margin-top:10px'><b>Your contests</b><ul>" + contests + "</ul></div></div></div>";
 }
 function sweatHTML(list) {
@@ -690,6 +720,17 @@ function profileHTML(c, es) {   // duplicate lineups in plain words: one row per
 }
 function sn(n) { const k = String(n).match(/^(.+?)(?: F1 Team| Racing)$/); if (k) return k[1]; const t = String(n).split(' '); while (t.length > 1 && /^(Jr\.?|Sr\.?|II|III|IV|V)$/i.test(t[t.length - 1])) t.pop(); return t.length > 1 ? t[t.length - 1] : t[0]; }
 function slotTag(c, sl, nm) { return c.sport === 'f1' && sl === 'FLEX' ? ((c.pm && c.pm[nm] && c.pm[nm].pos === 'CNSTR') ? 'CN' : 'D') : sl; }
+// ---- F1 PRE-RACE sim figures per lineup (6 Dec 2026, Andrew): fixed at lock from the saved 50,000-draw sim against this contest's payout table; never live.
+function f1SimKey(cpt, others) { return cpt + '|' + others.slice().sort().join('|'); }
+function f1SimMap(s) { const w = s.w, m = {}; for (let k = 0; k < s.lc.length; k++) { const z = s.lu.slice(k * w, (k + 1) * w).filter((x) => x > 0).map((x) => s.nm[x - 1]); if (z.length) m[f1SimKey(z[0], z.slice(1))] = s.sm[k]; } return { m, n: s.sn }; }
+function f1SimLine(c, toks) {
+  if (!c.psim || !toks || !toks.length) return '';
+  let cpt = null; const o = []; toks.forEach((tk) => { const sl = tk.split(' ')[0], nm = tk.slice(sl.length + 1); if (sl === 'CPT') cpt = nm; else o.push(nm); });
+  if (cpt == null || o.some((x) => x === 'LOCKED') || cpt === 'LOCKED') return '';
+  const r = c.psim.m[f1SimKey(cpt, o)]; if (!r || r[0] == null) return '';
+  const pc = (x) => x < 0.005 ? '0%' : x < 0.1 ? x.toFixed(2) + '%' : x < 10 ? x.toFixed(1) + '%' : Math.round(x) + '%';
+  return "<div class='lf' title='Worked out before the race from " + (c.psim.n || 50000).toLocaleString() + " simulated races, against this contest&#39;s payouts. It does not change during the race.'><b>Pre-race sim</b> <span class='mute'>(fixed at lock)</span> · win " + pc(r[0]) + " · top 1% " + pc(r[1]) + " · cash " + pc(r[2]) + " · sim EV " + money(r[3]) + "</div>";
+}
 function lineupHTML(c, e) {   // compact: classic = 2-column grid of "POS Last", showdown = one line with the captain highlighted
   const toks = e[5].map((t) => META.tok[t]);
   const one = (tk, i) => { const sl = tk.split(' ')[0], nm = tk.slice(sl.length + 1); if (nm === 'LOCKED') return "<span class='mute'><span class='tg'>" + esc(sl) + "</span>hidden</span>";
@@ -745,7 +786,7 @@ function lineupCard(c, e, toks, who, dupN) {   // one lineup as a card: rank, po
   if (nLive && !c.f1) facts.push("<span class='live'>" + nLive + " live</span>"); if (!c.f1 && nUp + hid.length) facts.push((nUp + hid.length) + " to start"); if (!c.f1 && nDone) facts.push(nDone + " done");
   if (c.sal && salOk && spent) facts.push((e[2] / (spent / 1000)).toFixed(2) + " pts per $1K");
   return "<div class='lcd'><div class='lh'><div class='rk'><b>" + e[1].toLocaleString() + "</b><small>of " + (size ? size.toLocaleString() : '–') + "</small></div><div class='wh'><b>" + esc(who) + (dupN > 1 ? " ×" + dupN : '') + "</b>" + pill + "</div><div class='tot'><b>" + e[2] + "</b><small>pts</small></div></div>" +
-    "<div class='lf'>" + facts.join(' · ') + "</div>" + proLine(c, e, toks) + "<ul>" + rows.map((r) => r.h).join('') + (hid.length ? "<li class='hid'><span class='tg'>?</span><span class='pn'><b>" + hid.length + " player" + (hid.length > 1 ? 's' : '') + " not shown yet</b><small>" + esc(hid.join(', ')) + " · DraftKings reveals each when his game starts</small></span><span class='pp'><b>" + (left != null ? "$" + (left / 1000).toFixed(1) + "K" : '') + "</b><small>" + (left != null ? 'left' : '') + "</small></span></li>" : '') + "</ul></div>";
+    "<div class='lf'>" + facts.join(' · ') + "</div>" + f1SimLine(c, toks) + proLine(c, e, toks) + "<ul>" + rows.map((r) => r.h).join('') + (hid.length ? "<li class='hid'><span class='tg'>?</span><span class='pn'><b>" + hid.length + " player" + (hid.length > 1 ? 's' : '') + " not shown yet</b><small>" + esc(hid.join(', ')) + " · DraftKings reveals each when his game starts</small></span><span class='pp'><b>" + (left != null ? "$" + (left / 1000).toFixed(1) + "K" : '') + "</b><small>" + (left != null ? 'left' : '') + "</small></span></li>" : '') + "</ul></div>";
 }
 function paceOf(c, toks, qOf, rOf) {   // expected finish of one lineup: each player's expected finish; slots not shown yet get what their share of the unused salary usually returns
   let mu = 0, v = 0, used = 0, hid = 0, left = 0, n = 0, ok = true;
@@ -1165,7 +1206,7 @@ async function applyFast(row) {
     try {
       const s = await gtsFetch('s/' + c.id + '.json'); if (!groups[s.g]) groups[s.g] = gtsFetch('g/' + s.g + '.json'); const g = await groups[s.g];
       if (g.v !== s.v) return;   // the two files are from different moments: keep the published numbers
-      c.pg = g.q ? g : null; c.pj = s.pj; c.ph = s.ph;
+      c.pg = g.q ? g : null; c.pj = s.pj; c.ph = s.ph; c.psim = null; if (s.sm && s.lu && s.lc && s.nm) { try { c.psim = f1SimMap(s); } catch (e) { console.error(e); } }
       let F = decodeField(s); const sd = c.gt === 'showdown'; let bonus = null; c.f1 = null;
       if (c.sport === 'f1' && s.lu && !g.bx && !c.ver) { c.lapsTotal = g.laps; c.lapDK = g.lap; c.feed = g.feed || null; c.dkNow = Object.assign({}, g.p, s.p || {}); const lf = await f1Feed(); c.f1full = f1FeedLive(lf) ? lf : null; let o = await f1Order(); if (c.f1full) o = { st: c.f1full.status === 'Started' || c.f1full.status === 'Aborted' ? 'in' : 'post', lap: c.f1full.lap, order: c.f1full.order }; const fb = f1Bonus(c, o); if (fb) { bonus = fb.B; F = f1Field(s, g.p, bonus); c.f1 = { full: !!c.f1full, at: c.f1full ? c.f1full.t : null, order: o && o.order && o.order.length >= 15 ? o : { st: 'in', order: c.feed.order }, pos: fb.pos, bonus, s, base: g.p, rem: fb.rem, lead: fb.lead, fl: fb.fl, ret: fb.ret }; } }
       const score = (toks) => { let t = 0; for (const tk of toks) { const sl = tk.split(' ')[0], nm = tk.slice(sl.length + 1); if (nm === 'LOCKED') continue; let v = s.p && s.p[nm] != null ? s.p[nm] : g.p[nm]; if (v == null) { const o = c.own && c.own[sd ? 'FLEX ' + nm : nm]; v = o ? o[1] : null; } if (v == null) return null; if (bonus) v += bonus[nm] || 0; t += v * (sd && sl === 'CPT' ? 1.5 : 1); } return Math.round(100 * t); };
@@ -1224,8 +1265,7 @@ function banner() {   // stale-data warning from the loops' heartbeat: only for 
 function stamp() {
   if (!META) return; banner(); const b = new Date(META.built), age = (Date.now() - b) / 60000, chk = LASTCHECK ? Math.round((Date.now() - LASTCHECK) / 1000) : null;
   const on = Object.keys(META.health || {}).some(sportOn), cls = !on || age < 12 ? '' : age < 25 ? 'amber' : 'red';
-  $("fresh").innerHTML = "<span class='dot " + cls + "'></span>Data from " + b.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit', second: '2-digit' }) + " (" + (age < 1 ? 'under a minute' : Math.round(age) + ' min') + " ago)" + (chk != null ? " · checked " + chk + "s ago" : "") + "<button type='button' class='ghost' id='rf'>↻ Refresh</button>";
-  $("rf").addEventListener("click", () => { if (LASTUSER) load(LASTUSER, true); });
+  $("fresh").innerHTML = "<span class='dot " + cls + "'></span>Data from " + b.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit', second: '2-digit' }) + " (" + (age < 1 ? 'under a minute' : Math.round(age) + ' min') + " ago)" + (chk != null ? " · checked " + chk + "s ago" : "");
 }
 async function pageCheck() {   // a tab left open for hours keeps old code: when the deployed page differs from the running one, reload it
   try { const r = await fetch(location.pathname + '?pv=' + Date.now(), { cache: 'no-store' }); const t = await r.text();
