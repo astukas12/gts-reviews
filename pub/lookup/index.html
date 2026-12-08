@@ -119,20 +119,21 @@ table.basic td,table.basic th{vertical-align:top}.xc>summary{line-height:1.5}.bh
 footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);color:var(--mute);font-size:12px}
 @media(max-width:560px){h1{font-size:19px}td.lu{min-width:170px}}
 </style>
+<link rel="stylesheet" href="gts_web_theme.css">
 </head>
 <body>
 <div class="wrap">
-  <header><img src="gts_logo.jpg" alt="Golden Ticket Sims"><div><h1>GTS Live Lookup</h1><div class="sub">Type any DraftKings username to see its live contests in every sport we track: rank, pace, payout, exposure and dupes.</div></div></header>
+  <header class="gts-top"><img src="gts_logo.jpg" alt="Golden Ticket Sims"><div><h1>Live Lookup</h1><div class="sub">Your DraftKings contests, live.</div></div></header>
   <form id="f"><input id="u" placeholder="DraftKings username" autocomplete="off" autocapitalize="off" spellcheck="false"><button>Look up</button></form>
   <div id="banner" hidden></div>
   <div id="fresh" class="fresh"></div>
-  <div class="fresh" id="sortbox" hidden>Order entries by <select id="sortby"><option value="rank">current rank</option><option value="ppk">points per $1K spent</option><option value="proj">projected finish</option></select> · tap an entry for pace and salary details</div>
   <div id="out"></div>
   <p class="sub" id="note"></p>
   <footer>Golden Ticket Sims · live DFS lookup. Built from DraftKings public standings; refreshes every few minutes while slates are live. Not affiliated with DraftKings.</footer>
 </div>
 <script>
 // ---- the ONE data-access function: a login / paywall gate goes here later (check access, add a token header) ----------------
+const SAMPLE = false;
 const BASE = "../live/";
 async function gtsFetch(path) {
   const r = await fetch(BASE + path + (path.includes("?") ? "&" : "?") + "t=" + Date.now(), { cache: "no-store" });
@@ -230,11 +231,11 @@ function visNames(c, e) { return e2n(c, e).filter((n) => n !== 'LOCKED'); }
 function basicRow(c, es, n) {   // one plain line per contest: how you are doing, in words
   const L = c.lines || {}, paid = L.paid, cash = L.cash_pts;
   const best = es.slice().sort((a, b) => a[1] - b[1] || b[2] - a[2])[0], top = es.reduce((a, e) => Math.max(a, e[2]), 0);
-  const inm = paid && best[1] <= paid, pay = es.reduce((a, e) => a + payFor(c, e[1]), 0);
+  const inm = paid && best[1] <= paid, pay = es.reduce((a, e) => a + payFor(c, e[1]), 0), ts = tixSum(c, es);
   const pmv = Object.values(c.pm || {}), over = c.fin || (pmv.length > 0 && pmv.every((m) => m.gs === 'post')), need = cash != null ? cash - top : null;
-  const st = inm ? ["In the money", 'good'] : over ? ["Finished, did not cash", 'mute'] : need != null && need > 0 ? ["Needs +" + need.toFixed(1) + " to cash", 'bh'] : ["Playing", 'mute'];
+  const tx = isTix(c), st = inm ? [tx ? "In a ticket spot" : "In the money", 'good'] : over ? [tx ? "Finished, no ticket" : "Finished, did not cash", 'mute'] : need != null && need > 0 ? ["Needs +" + need.toFixed(1) + (tx ? " for a ticket" : " to cash"), 'bh'] : ["Playing", 'mute'];
   const upd = c.at ? new Date(c.at).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) : '';
-  return { stake: (c.fee || 0) * n, html: "<tr data-q='" + esc((c.name || c.id).toLowerCase()) + "'><td><a class='dk' href='" + DK + c.id + "' target='_blank' rel='noopener noreferrer'>" + esc(c.name || c.id) + "</a><div class='mute sm'>" + esc(SPORT[c.sport] || c.sport) + (c.fee ? ' · ' + money(c.fee) + ' entry' : '') + "</div></td><td class='n' data-v='" + n + "'>" + n + "</td><td class='n' data-v='" + best[1] + "'>" + best[1].toLocaleString() + " <span class='mute'>of " + (c.size || L.n || '').toLocaleString() + "</span></td><td class='stt'><span class='" + st[1] + "'>" + st[0] + "</span></td><td class='n' data-v='" + top + "'><b>" + top + "</b></td><td class='n' data-v='" + (cash == null ? '' : cash) + "'>" + (cash == null ? '–' : cash) + "</td><td class='n " + (pay ? 'good' : '') + "' data-v='" + pay + "'>" + (pay ? money(pay) : '–') + "</td><td class='mute sm'>" + upd + "</td></tr>" };
+  return { stake: (c.fee || 0) * n, html: "<tr data-q='" + esc((c.name || c.id).toLowerCase()) + "'><td><a class='dk' href='" + DK + c.id + "' target='_blank' rel='noopener noreferrer'>" + esc(c.name || c.id) + "</a><div class='mute sm'>" + esc(SPORT[c.sport] || c.sport) + (c.fee ? ' · ' + money(c.fee) + ' entry' : '') + "</div></td><td class='n' data-v='" + n + "'>" + n + "</td><td class='n' data-v='" + best[1] + "'>" + best[1].toLocaleString() + " <span class='mute'>of " + (c.size || L.n || '').toLocaleString() + "</span></td><td class='stt'><span class='" + st[1] + "'>" + st[0] + "</span></td><td class='n' data-v='" + top + "'><b>" + top + "</b></td><td class='n' data-v='" + (cash == null ? '' : cash) + "'>" + (cash == null ? '–' : cash) + "</td><td class='n " + (pay || ts.n ? 'good' : '') + "' data-v='" + (pay + ts.v) + "'>" + (prizeWord(pay, ts) || '–') + "</td><td class='mute sm'>" + upd + "</td></tr>" };
 }
 const ESPN_PATH = { nfl: 'football/nfl', cfb: 'football/college-football', cbb: 'basketball/mens-college-basketball', nba: 'basketball/nba', nhl: 'hockey/nhl' };
 function payAt(sw, x, shift) {   // winnings for a score, given the score needed at each payout step (each step raised by shift[i])
@@ -249,9 +250,9 @@ function swingOf(c, es) {   // player -> dollars you gain (or lose) if he scores
 }
 function nextJump(c, es) {   // best entry: points to the next higher payout
   const sw = c.sw; if (!sw || !sw.b) return null;
-  const best = es.reduce((a, e) => (e[2] > a[2] ? e : a), es[0]), now = payFor(c, best[1]);
+  const best = es.reduce((a, e) => (e[2] > a[2] ? e : a), es[0]), now = valFor(c, best[1]);
   let pick = null; sw.b.forEach((st) => { if (st[2] > now && st[1] > best[2] && (!pick || st[1] < pick[1])) pick = st; });
-  return pick ? { pts: pick[1] - best[2] + 0.01, pay: pick[2] } : null;
+  return pick ? { pts: pick[1] - best[2] + 0.01, pay: pick[2], place: pick[0] } : null;
 }
 function rootAdd(P, c, es, a) {   // add one contest to the rooting data: dollar swing (5 more points) and money-weighted leverage vs the field
   const d = {}, stake = (c.fee || 0) * es.length || es.length * 0.01, mineN = {};
@@ -359,7 +360,7 @@ function f1WinCard(c, es, now) {
     const p = f1Path(c, es, new Set(mine.concat(lead.lu).filter((x) => !(c.pm[x.nm] && c.pm[x.nm].pos === 'CNSTR')).map((x) => sn(x.nm).toLowerCase())));
     body = "<li><span class='pn'><b>" + (p && p.win ? "Win it if: " + esc(p.m.t.join(' and ')) : "No one or two driver moves wins it") + "</b><small>" + (p && p.win ? "your total here becomes " + money(p.m.r.money) : p && p.m ? "closest: " + esc(p.m.t.join(' and ')) + " gets you to " + p.m.r.best.toLocaleString() : '') + "</small></span></li>";
   }
-  return "<div class='lcd'><b>" + esc(c.name || c.id) + (top ? " <span class='mute'>1st " + money(top) + "</span>" : '') + "</b><ul><li><span class='pn'><small>Your best: " + now.best.toLocaleString() + " of " + (c.size || 0).toLocaleString() + (now.best > 1 ? " · " + gap.toFixed(1) + " points behind first · " + (now.best - 1).toLocaleString() + " lineup" + (now.best === 2 ? '' : 's') + " ahead" + (lead.copies > 1 ? " · the leader is entered " + lead.copies + "×" : '') : '') + "</small></span></li>" + body +
+  return "<div class='lcd'><b>" + esc(c.name || c.id) + (prizeAt(c, 1) ? " <span class='mute'>1st " + prizeAt(c, 1) + "</span>" : '') + "</b><ul><li><span class='pn'><small>Your best: " + now.best.toLocaleString() + " of " + (c.size || 0).toLocaleString() + (now.best > 1 ? " · " + gap.toFixed(1) + " points behind first · " + (now.best - 1).toLocaleString() + " lineup" + (now.best === 2 ? '' : 's') + " ahead" + (lead.copies > 1 ? " · the leader is entered " + lead.copies + "×" : '') : '') + "</small></span></li>" + body +
     (now.best > 1 && (only.length || theirs.length) ? "<li><span class='pn'><small><span class='good'>You need:</span> " + (only.map(tag).join(', ') || '–') + "<br><span class='bad'>Leader has instead:</span> " + (theirs.map(tag).join(', ') || '–') + "</small></span></li>" : '') + "</ul></div>";
 }
 let F1WINCACHE = {};
@@ -581,16 +582,113 @@ function sweatAll(list) {   // the instant answer: money now, what to root for a
   const lines = list.slice().sort((a, b) => (b[0].fee || 0) * b[1].length - (a[0].fee || 0) * a[1].length).map(([c, es]) => {
     const aj = ADJ.get(c), paid = (c.lines || {}).paid, best = es.reduce((a, e) => (e[1] < a[1] ? e : a), es[0]), top = es.reduce((a, e) => Math.max(a, e[2]), 0), w = es.reduce((a, e) => a + payFor(c, e[1]), 0), k = paid ? es.filter((e) => e[1] <= paid).length : 0, cl = (c.lines || {}).cash_pts, j = nextJump(c, es), liveTop = aj.live ? aj.es.reduce((a, e) => Math.max(a, e[2]), 0) : null;
     const over = c.fin || (c.pm && Object.values(c.pm).every((m) => m.gs === 'post'));
-    const state = k ? "<span class='good'>● " + (w ? money2(w) : 'Cashing') + "</span>" : over ? "<span class='mute'>● Finished, no cash</span>" : "<span class='bh'>● " + (cl != null ? 'Needs +' + Math.max(0, cl - top).toFixed(1) : 'Not cashing') + "</span>";
-    return "<div class='cl'><div><a class='dk' href='" + DK + c.id + "' target='_blank' rel='noopener noreferrer'>" + esc(c.name || c.id) + "</a><div class='mute sm'>" + (k ? k + ' of ' + es.length + ' cashing · ' : '') + 'best ' + best[1].toLocaleString() + ' of ' + (c.size || '').toLocaleString() + (liveTop != null ? ' · live ' + liveTop.toFixed(1) + ' pts' : '') + (j && !over ? ' · +' + j.pts.toFixed(1) + ' pts → ' + money2(j.pay) : '') + "</div></div><div class='cs'>" + state + "</div></div>";
+    const state = k ? "<span class='good'>● " + (prizeWord(w, tixSum(c, es)) || 'Cashing') + "</span>" : over ? "<span class='mute'>● Finished, no " + (isTix(c) ? 'ticket' : 'cash') + "</span>" : "<span class='bh'>● " + (cl != null ? 'Needs +' + Math.max(0, cl - top).toFixed(1) : 'Not cashing') + "</span>";
+    return "<div class='cl'><div><a class='dk' href='" + DK + c.id + "' target='_blank' rel='noopener noreferrer'>" + esc(c.name || c.id) + "</a><div class='mute sm'>" + (k ? k + ' of ' + es.length + ' cashing · ' : '') + 'best ' + best[1].toLocaleString() + ' of ' + (c.size || '').toLocaleString() + (liveTop != null ? ' · live ' + liveTop.toFixed(1) + ' pts' : '') + (j && !over ? ' · +' + j.pts.toFixed(1) + ' pts → ' + (prizeAt(c, j.place) || money2(j.pay)) : '') + "</div></div><div class='cs'>" + state + "</div></div>";
   }).join('');
   SWG = games;
-  return (FAST && FASTAT ? "<div class='fresh'><b>How it works:</b> your ranks, winnings and pay lines are read off every score in each contest, as of <b>" + new Date(FASTAT * 1000).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) + "</b>. Ties are split the way DraftKings pays them." + (list.some(([c]) => c.fin && !c.ver) ? " Some finished contests have not had a final DraftKings pull, so their winnings are unverified." : list.some(([c]) => c.fin) ? " Finished contests use DraftKings' final standings." : "") + (list.some(([c]) => c.fin && c.tk) ? " Ticket prizes are not counted in winnings." : "") + "</div>" : "") + (anyLive ? "<div class='fresh'><span class='dot'></span>Live: Player points and stat lines update from ESPN every 45 seconds. Ranks and money move when new DraftKings scores arrive (usually every 10 to 20 minutes).</div>" : '') + outlookHTML(list, ADJ) + "<div class='tiles'>" + tile(list.some(([c]) => c.f1) ? 'If it ends in this order' : list.some(([c]) => c.fin && !c.ver) ? 'Winning (some unverified)' : list.length && list.every(([c]) => c.fin) ? 'Won (cash)' : 'Winning at last update', money2(won), 'of ' + money(spent) + ' entered', won >= spent && won > 0 ? 'good' : '') + tile('Entries cashing', cashing + ' / ' + total, itm + ' of ' + list.length + ' contests') + "</div>" +
+  return (FAST && FASTAT ? "<div class='fresh'><b>How it works:</b> your ranks, winnings and pay lines are read off every score in each contest, as of <b>" + new Date(FASTAT * 1000).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) + "</b>. Ties are split the way DraftKings pays them." + (list.some(([c]) => c.fin && !c.ver) ? " Some finished contests have not had a final DraftKings pull, so their winnings are unverified." : list.some(([c]) => c.fin) ? " Finished contests use DraftKings' final standings." : "") + (list.some(([c]) => tixRows(c).length) ? " Tickets are listed beside cash and are not added to dollar totals." : "") + "</div>" : "") + (anyLive ? "<div class='fresh'><span class='dot'></span>Live: Player points and stat lines update from ESPN every 45 seconds. Ranks and money move when new DraftKings scores arrive (usually every 10 to 20 minutes).</div>" : '') + outlookHTML(list, ADJ) + "<div class='tiles'>" + tile(list.some(([c]) => c.f1) ? 'If it ends in this order' : list.some(([c]) => c.fin && !c.ver) ? 'Winning (some unverified)' : list.length && list.every(([c]) => c.fin) ? 'Won (cash)' : 'Winning at last update', money2(won), 'of ' + money(spent) + ' entered', won >= spent && won > 0 ? 'good' : '') + tile('Entries cashing', cashing + ' / ' + total, itm + ' of ' + list.length + ' contests') + "</div>" +
     expoTop(list) + "<div class='card'><b>Root for / against</b>" + roots + "</div>" +
     "<details class='card'><summary><b>More detail</b> <span class='mute sm'>(live games, every contest, lineups)</span></summary>" + (Object.keys(games).length ? "<div class='card'><b>Games</b><div id='swgames'>" + (GAMEHTML || "<div class='lu'>Loading live scores…</div>") + "</div></div>" : '') +
     "<div class='card'><b>Your contests</b>" + lines + "</div></details>";
 }
 let SWG = {}, SWT = 0, GAMEHTML = '', SWLIST = null, SWM = 'lev';
+// ---- Overview (8 Dec 2026, Andrew: "a one stop shop to really analyze your entries/needs in real time and understand how are you trending")
+// Standings, pay lines and each pass's player points only (public DraftKings numbers); no projections.
+function isOver(c) { const v = Object.values(c.pm || {}); return !!c.fin || (v.length > 0 && v.every((m) => m.gs === 'post')); }
+const clock = (t) => new Date(t * 1000).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+function trendSeries(c, toks) {   // [time, this lineup, cash line] for each recorded pass; basketball with pace figures charts expected finish against the expected line
+  if (!c.ph || c.ph.length < 2) return [];
+  const line = new Map(c.ph.map((z) => [z[0], z[1]])), out = [];
+  if (c.pg && c.pg.h) { c.pg.h.t.forEach((t, i) => { if (!line.has(t)) return; const p = paceOf(c, toks, (nm) => (c.pg.h.q[nm] ? c.pg.h.q[nm][i] : c.pg.q[nm])); if (p) out.push([t, p.mu, line.get(t)]); }); return out; }
+  const h = c.tr; if (!h) return [];
+  h.t.forEach((t, i) => { if (!line.has(t)) return; let s = 0;
+    toks.forEach((tk) => { const sl = tk.slice(0, tk.indexOf(' ')), nm = tk.slice(sl.length + 1), q = h.q[nm]; if (q && q[i] != null) s += (sl === 'CPT' ? 1.5 : 1) * q[i]; });
+    out.push([t, Math.round(100 * s) / 100, line.get(t)]); });
+  return out;
+}
+function trendSvg(pts, keys, label) {   // pts: [time, a, b?]; a = gold line, b = dashed white
+  if (pts.length < 2) return '';
+  const two = pts[0].length > 2, all = pts.flatMap((p) => (two ? [p[1], p[2]] : [p[1]]));
+  const lo = two ? Math.min(...all) : 0, hi = Math.max(...all, lo + 1), t0 = pts[0][0], t1 = pts[pts.length - 1][0];
+  const X = (t) => (2 + 296 * (t - t0) / Math.max(1, t1 - t0)).toFixed(1), Y = (y) => (58 - 52 * (y - lo) / (hi - lo)).toFixed(1);
+  const path = (k) => pts.map((p, i) => (i ? 'L' : 'M') + X(p[0]) + ' ' + Y(p[k])).join(' ');
+  return "<svg class='tr-svg' viewBox='0 0 300 64' preserveAspectRatio='none' role='img' aria-label='" + esc(label) + "'>" + (two ? "<path class='ln' d='" + path(2) + "'/>" : "<path class='fill' d='" + path(1) + " L298 60 L2 60 Z'/>") + "<path class='me' d='" + path(1) + "'/></svg>" +
+    "<div class='tr-key'><span>" + clock(t0) + "</span><span><i></i>" + keys[0] + (two ? " &nbsp; <i class='ln'></i>" + keys[1] : '') + "</span><span>" + clock(t1) + "</span></div>";
+}
+function portfolioTrend(list) {   // how many of your entries were cashing (basketball: on pace to cash) at each recorded moment
+  const series = []; let total = 0, left = 0;
+  list.forEach(([c, es]) => { const part = es.slice(0, 150).map((e) => trendSeries(c, e[5].map((i) => META.tok[i]))).filter((s) => s.length > 1); if (part.length) { series.push(...part); total += part.length; } else left += es.length; });
+  if (!total) return null;
+  const T = [...new Set(series.flatMap((s) => s.map((p) => p[0])))].sort((a, b) => a - b).slice(-60);
+  const at = series.map(() => 0);
+  const pts = T.map((t) => { let k = 0; series.forEach((s, j) => { while (at[j] + 1 < s.length && s[at[j] + 1][0] <= t) at[j]++; const p = s[at[j]]; if (p[0] <= t && p[1] >= p[2] && p[2] > 0) k++; }); return [t, k]; });
+  return { pts, total, left, paced: list.some(([c]) => c.pg && c.pg.h && !isOver(c)) };
+}
+function trendBox(list) {
+  const p = portfolioTrend(list);
+  if (!p || p.pts.length < 2) return "<div class='box'><div class='box-h'><span class='box-t'>How you're trending</span></div><div class='box-b'><div class='ov-line'>" + (list.every(([c]) => c.sport === 'soc') ? "No trend chart for soccer yet." : "The chart fills in as new scores arrive.") + "</div></div></div>";
+  const now = p.pts[p.pts.length - 1], back = p.pts.slice().reverse().find((x) => x[0] <= now[0] - 1500) || p.pts[0], d = now[1] - back[1];
+  const say = (d > 0 ? "<span class='good'>▲ Trending up.</span> " : d < 0 ? "<span class='bad'>▼ Trending down.</span> " : "<span class='mute'>● Holding.</span> ") + now[1] + " of " + p.total + (p.paced ? " entries cashing or on pace to, " : " entries cashing, ") + (d === 0 ? "same as" : back[1] + " at") + " " + clock(back[0]) + ".";
+  return "<div class='box'><div class='box-h'><span class='box-t'>How you're trending</span><small>" + (p.paced ? 'entries on track' : 'entries cashing') + "</small></div><div class='box-b'><div class='tr-say'>" + say + "</div>" + trendSvg(p.pts, [p.paced ? 'your entries on track' : 'your entries cashing'], 'Entries cashing over time') + (p.paced ? "<div class='ov-line mute'>College basketball counts entries on pace to cash, so this can differ from the number cashing right now.</div>" : '') + (p.left ? "<div class='ov-line mute'>" + p.left + " entries have no history yet.</div>" : '') + "</div></div>";
+}
+function needsOf(c, e) {   // what one lineup needs: cash, the next pay step, first place
+  const L = c.lines || {}, now = valFor(c, e[1]), out = [];
+  const tc = isTix(c) ? 'To a ticket' : 'To cash';
+  if (L.paid && L.cash_pts != null) out.push(e[1] <= L.paid ? [tc, '✓'] : [tc, '+' + Math.max(0.01, L.cash_pts - e[2]).toFixed(1)]);
+  let step = null; ((c.sw && c.sw.b) || []).forEach((st) => { if (st[2] > now && st[1] > e[2] && (!step || st[1] < step[1])) step = st; });
+  if (step && e[1] <= (L.paid || 0)) out.push(['Next ' + (prizeAt(c, step[0]) || money(step[2])), '+' + (step[1] - e[2] + 0.01).toFixed(1)]);
+  if (L.win_pts != null && !(isTix(c) && L.paid === 1)) out.push(e[1] === 1 ? ['1st', 'You lead'] : ['To 1st', '+' + Math.max(0.01, L.win_pts - e[2]).toFixed(1)]);
+  return out;
+}
+const needsHTML = (n) => (n.length ? "<div class='needs'>" + n.map((x) => "<span><small>" + esc(x[0]) + "</small><b>" + x[1] + "</b></span>").join('') + "</div>" : '');
+const plTag = (c, nm) => { const m = (c.pm && c.pm[nm]) || {}; return esc(nm) + " <span class='mute'>" + esc(m.team || '') + "</span>" + (m.gs === 'in' ? " <span class='live'>●</span>" : ''); };
+function contestBox(c, es) {
+  const L = c.lines || {}, paid = L.paid, over = isOver(c), n = es.length;
+  const best = es.reduce((a, e) => (e[2] > a[2] ? e : a), es[0]), rank = Math.min(...es.map((e) => e[1]));
+  const won = es.reduce((a, e) => a + payFor(c, e[1]), 0), k = paid ? es.filter((e) => e[1] <= paid).length : 0, tx = isTix(c), lineWord = tx ? 'ticket line' : 'cash line';
+  const status = k ? "<span class='good'>● " + (prizeWord(won, tixSum(c, es)) || 'Cashing') + "</span> · " + k + " of " + n + (tx ? " in a ticket spot" : " cashing")
+    : over ? "<span class='mute'>● Finished, no " + (tx ? 'ticket' : 'cash') + "</span>" : "<span class='bh'>● " + (L.cash_pts != null ? "Needs +" + Math.max(0.01, L.cash_pts - best[2]).toFixed(1) + (tx ? " for a ticket" : " to cash") : 'Not cashing') + "</span>";
+  const series = trendSeries(c, best[5].map((i) => META.tok[i]));
+  const chart = trendSvg(series, c.pg && c.pg.h ? ['your expected finish', 'expected ' + lineWord] : ['your best lineup', lineWord], 'Your best lineup against the ' + lineWord + ' over time');
+  const names = visNames(c, best), left = names.filter((nm) => gstat(c, nm) !== 'post'), hid = best[5].length - names.length;
+  const G = contestGames(c, es), rows = [];
+  Object.keys(G).forEach((gk) => { const g = G[gk]; if (g.state === 'post') return; Object.keys(g.pl).forEach((nm) => { const p = g.pl[nm]; rows.push({ nm, you: 100 * p.you / p.ent, fd: p.fw / p.ent }); }); });
+  const fors = rows.filter((r) => r.you - r.fd > 5 && r.you > 0).sort((a, b) => b.you - b.fd - (a.you - a.fd)).slice(0, 3), ags = rows.filter((r) => r.fd - r.you > 5).sort((a, b) => b.fd - b.you - (a.fd - a.you)).slice(0, 3);
+  const root = (cls, t, arr, key) => (arr.length ? "<div class='ov-line " + cls + "'><b>" + t + "</b> " + arr.map((r) => plTag(c, r.nm) + " <span class='mute'>(" + key(r) + ")</span>").join(', ') + "</div>" : '');
+  const lead = (L.lead || [])[0]; let ahead = '';
+  if (!over && lead && lead.lu && rank > 1) { const lp = lead.lu.map((t) => t.slice(t.indexOf(' ') + 1)).filter((nm) => nm !== 'LOCKED' && gstat(c, nm) !== 'post'), mine = new Set(names), diff = lp.filter((nm) => !mine.has(nm));
+    ahead = "<div class='ov-line'><b>1st place</b> (" + lead.p + " pts) " + (diff.length ? "still has, that you don't: " + diff.slice(0, 5).map((nm) => plTag(c, nm)).join(', ') : lp.length ? "has no one left that your best lineup doesn't" : "has no one left to play") + ".</div>"; }
+  return "<div class='box'><div class='box-h'><span class='box-t'>" + esc(c.name || c.id) + "</span><small>" + (c.fee ? money(c.fee) + " × " + n : n + ' free') + "</small></div><div class='box-b'>" +
+    "<div class='ov-status'>" + status + "</div><div class='ov-line mute'>Best rank " + rank.toLocaleString() + " of " + (c.size || L.n || 0).toLocaleString() + " · best " + best[2] + " pts" + (L.cash_pts != null ? " · " + lineWord + " " + L.cash_pts : '') + "</div>" + tixLine(c) +
+    chart + (over ? '' : needsHTML(needsOf(c, best)) + chanceHTML(c, best[5].map((i) => META.tok[i]))) +
+    (over ? '' : "<div class='ov-line'><b>Still to play</b> (best lineup): " + (left.length ? left.map((nm) => plTag(c, nm)).join(', ') : hid ? '' : 'no one') + (hid ? (left.length ? ', ' : '') + hid + " not shown yet" : '') + "</div>") +
+    (over ? '' : root('for', 'Root for', fors, (r) => 'you ' + r.you.toFixed(0) + '%, field ' + r.fd.toFixed(0) + '%') + root('ag', 'Root against', ags, (r) => 'field ' + r.fd.toFixed(0) + '%, you ' + r.you.toFixed(0) + '%')) + ahead +
+    "<a class='ov-more' data-goto='lineups'>Every lineup ›</a> &nbsp; <a class='dk ov-more' href='" + DK + c.id + "' target='_blank' rel='noopener noreferrer'>Open on DraftKings ↗</a></div></div>";
+}
+function overviewHTML(list) {
+  SWLIST = list;
+  const f1l = list.filter(([c]) => c.sport === 'f1' && c.f1 && !c.fin);
+  let won = 0, spent = 0, cashing = 0, total = 0, itm = 0, bestPct = null, anyOpen = false, tn = 0, tv = 0; const P = {}, games = {};
+  list.forEach(([c, es]) => { const paid = (c.lines || {}).paid; let k = 0; const a = liveAdjust(c, es); if (!isOver(c)) anyOpen = true; const ts = tixSum(c, es); tn += ts.n; tv += ts.v;
+    es.forEach((e) => { won += payFor(c, e[1]); if (paid && e[1] <= paid) k++; const size = c.size || (c.lines || {}).n; if (size >= 20) { const p = 100 * e[1] / size; if (bestPct == null || p < bestPct) bestPct = p; } });
+    spent += (c.fee || 0) * es.length; cashing += k; total += es.length; if (k) itm++; rootAdd(P, c, es, a);
+    es.forEach((e) => e[5].forEach((t) => { const tk = META.tok[t], nm = tk.slice(tk.indexOf(' ') + 1), m = c.pm && c.pm[nm]; if (m && m.ge && espnPath(c, m)) games[m.ge] = { path: espnPath(c, m), sport: c.sport, live: m.gs === 'in', done: m.gs === 'post', start: m.start || '' }; })); });
+  SWG = games;
+  const m2 = (v) => (v < 0 ? '−' : '') + money(Math.abs(Math.round(v * 100) / 100));
+  const tile = (k, v, sub, cls) => "<div class='tile'><div class='tk'>" + k + "</div><div class='tv " + (cls || '') + "'>" + v + "</div><div class='ts'>" + sub + "</div></div>";
+  const net = won - spent, open = list.filter(([c]) => !isOver(c)), done = list.filter(([c]) => isOver(c));
+  const bySt = (a) => a.slice().sort((x, y) => (y[0].fee || 0) * y[1].length - (x[0].fee || 0) * x[1].length);
+  const boxes = bySt(open).concat(bySt(done)).map(([c, es]) => contestBox(c, es));
+  let f1 = ''; if (f1l.length) { try { f1 = f1Sweat(f1l); } catch (e) { console.error(e); } }
+  return "<div class='tiles'>" + tile(anyOpen ? 'Winning now' : 'Won', m2(won), (net >= 0 ? '+' : '') + m2(net) + ' on ' + m2(spent) + ' in' + (tn ? "<br><b class='good'>plus " + tixWord({ n: tn, v: tv }) + "</b>" : ''), (net >= 0 && won > 0) || tn ? 'good' : '') +
+    tile('Cashing', cashing + ' / ' + total, itm + ' of ' + list.length + ' contest' + (list.length === 1 ? '' : 's')) +
+    tile('Best spot', bestPct == null ? '–' : 'Top ' + (bestPct < 1 ? bestPct.toFixed(1) : Math.ceil(bestPct)) + '%', 'your highest entry') +
+    tile('Contests live', open.length, done.length + ' finished') + "</div>" +
+    trendBox(list) + f1 + vsSalaryBox(list) +
+    (anyOpen && !f1l.length ? "<div class='box'><div class='box-h'><span class='box-t'>Root for / against</span><small>all your contests</small></div><div class='box-b'>" + rootsBlock(P, 4) + "</div></div>" : '') +
+    boxes.slice(0, 6).join('') + (boxes.length > 6 ? "<details class='card'><summary><b>" + (boxes.length - 6) + " more contests</b></summary>" + boxes.slice(6).join('') + "</details>" : '') +
+    "<details class='card'><summary><b>How to read this</b></summary><div class='lu'><p><b>Winning now</b> is what your entries would be paid if the contest ended at the latest scores. Ties are split the way DraftKings pays them.</p><p><b>Trending</b> compares how many of your entries were cashing about 25 minutes ago with now. In each chart the gold line is your lineup and the dashed line is the score needed to cash. College basketball charts the expected finish of both.</p><p><b>To cash / Next / To 1st</b> are points your best lineup needs at the current lines. The lines move as other lineups score.</p><p><b>Tickets</b> are shown beside cash, at the ticket's face value, and are not added to your dollar total.</p><p><b>Cash / win chance</b> (college basketball) draws the rest of the slate many times from each player's salary, points so far and time left. On past contests, lineups shown near 50% cashed about half the time. It cannot see injuries, foul trouble or a coach benching someone, so read it as a guide.</p></div></details>";
+}
 document.addEventListener('click', (ev) => { const b = ev.target.closest && ev.target.closest('[data-rm]'); if (!b) return; SWM = b.dataset.rm; if (CUR) { const y = window.scrollY; render(CUR[0], CUR[1]); window.scrollTo(0, y); } });
 const LIVE = {};   // ESPN game id -> normalised player name -> live DraftKings points computed from that box score
 function dkHoops(j, lines) {   // DraftKings basketball points per player from an ESPN summary (matched DK exactly on 296 of 297 players, 24 Nov)
@@ -651,7 +749,7 @@ function liveAdjust(c, es) {   // move this contest's entries and payout steps b
   return { es: es2, sw: { b, p: c.sw.p }, live: moved };
 }
 async function loadGames() {
-  const box = document.getElementById('swgames'); if (!box || document.hidden || curView() !== 'sweat') return;
+  const box = document.getElementById('swgames'); if (SAMPLE || !box || document.hidden || !['overview', 'slate'].includes(curView())) return;
   const ids = Object.keys(SWG).sort((a, b) => (SWG[b].live ? 1 : 0) - (SWG[a].live ? 1 : 0) || (SWG[a].done ? 1 : 0) - (SWG[b].done ? 1 : 0) || String(SWG[a].start).localeCompare(SWG[b].start)).slice(0, 20);
   let scored = false;
   const out = await Promise.all(ids.map(async (id) => {
@@ -670,7 +768,7 @@ async function loadGames() {
   GAMEHTML = out.join('') || "<div class='lu'>Live scores are not available right now.</div>";
   SWT = Date.now();
   const b2 = document.getElementById('swgames'); if (b2) b2.innerHTML = GAMEHTML;
-  if (scored && SWLIST) { const v = document.getElementById('v-sweat'); if (v) { const y = window.scrollY; v.innerHTML = sweatHTML(SWLIST); window.scrollTo(0, y); } }
+  if (scored && SWLIST) { const v = document.getElementById('v-overview'); if (v) { const y = window.scrollY; v.innerHTML = overviewHTML(SWLIST); window.scrollTo(0, y); } }
 }
 setInterval(loadGames, 45000);
 function dupPortfolio(by) {   // how copied the user's lineups are, across everything, against each contest's own field
@@ -794,16 +892,17 @@ function lineupCard(c, e, toks, who, dupN) {   // one lineup as a card: rank, po
     let when = gs === 'in' ? (m.gd || 'Live') : gs === 'post' ? 'Final' : m.start ? 'Starts ' + new Date(m.start + 'Z').toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) : 'Not started';
     let sub = null;
     if (c.f1) { const P = c.f1.pos; when = m.pos === 'CNSTR' ? Object.keys(P).filter((n) => c.pm[n] && c.pm[n].team === m.team).map((n) => P[n]).sort((a, b) => a - b).map((x) => 'P' + x).join(' & ') : P[nm] ? 'P' + P[nm] : ''; const w = sl === 'CPT' ? 1.5 : 1, b = Math.round(100 * w * (c.f1.bonus[nm] || 0)) / 100; if (pt != null) sub = 'DK ' + (Math.round(100 * (pt - b)) / 100) + (b ? (b > 0 ? ' +' : ' −') + Math.abs(b) : ''); }
-    rows.push({ k, i: rows.length, h: "<li class='" + (k === 0 ? 'lv' : k === 2 ? 'dn' : 'up') + "'><span class='tg'>" + esc(slotTag(c, sl, nm)) + "</span><span class='pn'><b>" + esc(nm) + "</b><small>" + esc(m.team || '') + (sal ? " · $" + (sal / 1000).toFixed(1) + "K" : '') + " · <span class='" + (k === 0 ? 'live' : '') + "'>" + esc(when) + "</span></small></span><span class='pp'><b>" + (pt == null || (k === 1 && !pt) ? '–' : pt) + "</b><small>" + (sub != null ? sub : c.pg && !c.fin && k !== 2 && c.pg.q[nm] != null ? 'pace ' + Math.round((sl === 'CPT' ? 1.5 : 1) * c.pg.q[nm]) : pt != null && sal && k !== 1 ? (pt / (sal / 1000)).toFixed(1) + "×" : '') + "</small></span></li>" });
+    rows.push({ k, i: rows.length, h: "<li class='" + (k === 0 ? 'lv' : k === 2 ? 'dn' : 'up') + "'><span class='tg'>" + esc(slotTag(c, sl, nm)) + "</span><span class='pn'><b>" + esc(nm) + "</b><small>" + esc(m.team || '') + (sal ? " · $" + (sal / 1000).toFixed(1) + "K" : '') + " · <span class='" + (k === 0 ? 'live' : '') + "'>" + esc(when) + "</span></small></span><span class='pp'><b>" + (pt == null || (k === 1 && !pt) ? '–' : pt) + "</b><small>" + (sub != null ? sub : c.pg && c.sport === 'cbb' && sal ? paceVs(c, nm, sl, sal, pt, k) : pt != null && sal && k !== 1 ? (pt / (sal / 1000)).toFixed(1) + "×" : '') + "</small></span></li>" });
   });
   if (!c.f1) rows.sort((x, y) => x.k - y.k || x.i - y.i);
   const need = !inm && L.cash_pts != null && L.cash_pts > e[2] ? L.cash_pts - e[2] : null;
-  const pill = pay ? "<span class='pl win'>" + money(pay) + "</span>" : inm ? "<span class='pl win'>In the money</span>" : need != null ? "<span class='pl out'>" + need.toFixed(1) + " pts to cash</span>" : "";
+  const tk1 = tixFor(c, e[1]), pill = pay || tk1 ? "<span class='pl win'>" + prizeWord(pay, tk1) + "</span>" : inm ? "<span class='pl win'>In the money</span>" : need != null ? "<span class='pl out'>" + need.toFixed(1) + (isTix(c) ? " pts to a ticket" : " pts to cash") + "</span>" : "";
   const left = c.sal && salOk ? 50000 - spent : null;
   const facts = [];
   if (c.f1) facts.push('real score if it ends in this order');
   if (nLive && !c.f1) facts.push("<span class='live'>" + nLive + " live</span>"); if (!c.f1 && nUp + hid.length) facts.push((nUp + hid.length) + " to start"); if (!c.f1 && nDone) facts.push(nDone + " done");
   if (c.sal && salOk && spent) facts.push((e[2] / (spent / 1000)).toFixed(2) + " pts per $1K");
+  if (tk1 && tk1.name) facts.push("ticket: " + esc(tk1.name));
   return "<div class='lcd'><div class='lh'><div class='rk'><b>" + e[1].toLocaleString() + "</b><small>of " + (size ? size.toLocaleString() : '–') + "</small></div><div class='wh'><b>" + esc(who) + (dupN > 1 ? " ×" + dupN : '') + "</b>" + pill + "</div><div class='tot'><b>" + e[2] + "</b><small>pts</small></div></div>" +
     "<div class='lf'>" + facts.join(' · ') + "</div>" + f1SimLine(c, toks) + proLine(c, e, toks) + "<ul>" + rows.map((r) => r.h).join('') + (hid.length ? "<li class='hid'><span class='tg'>?</span><span class='pn'><b>" + hid.length + " player" + (hid.length > 1 ? 's' : '') + " not shown yet</b><small>" + esc(hid.join(', ')) + " · DraftKings reveals each when his game starts</small></span><span class='pp'><b>" + (left != null ? "$" + (left / 1000).toFixed(1) + "K" : '') + "</b><small>" + (left != null ? 'left' : '') + "</small></span></li>" : '') + "</ul></div>";
 }
@@ -812,8 +911,8 @@ function paceOf(c, toks, qOf, rOf) {   // expected finish of one lineup: each pl
   toks.forEach((tk) => { const sl = tk.split(' ')[0], nm = tk.slice(sl.length + 1), w = sl === 'CPT' ? 1.5 : 1; n++;
     if (nm === 'LOCKED') { hid++; return; }
     const sal = slotSal(c, tk); if (sal != null) used += sal;
-    const q = qOf(nm); if (q == null) { ok = false; return; } const r = rOf ? rOf(nm) || 0 : 0; mu += w * q; v += w * w * 77.44 * r; left += r; });
-  if (hid) { const each = Math.max(3000, (50000 - used) / hid); mu += hid * Math.max(1, -6.69 + 0.00446 * each); v += 77.44 * hid; left += hid; }
+    const q = qOf(nm); if (q == null) { ok = false; return; } const r = rOf ? rOf(nm) || 0 : 0; mu += w * q; v += w * w * cbbVar(r, sal || 5000); left += r; });
+  if (hid) { const each = Math.max(3000, (50000 - used) / hid); mu += hid * 1.06 * cbbSal(each); v += hid * cbbVar(1, each); left += hid; }
   return ok ? { mu, sd: Math.sqrt(v), left: n ? left / n : 0 } : null;
 }
 function paceChart(c, toks) {   // how the expected finish has moved against the expected cash line
@@ -827,6 +926,27 @@ function paceChart(c, toks) {   // how the expected finish has moved against the
   const tm = (t) => new Date(t * 1000).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
   return "<svg class='spk' viewBox='0 0 240 48' preserveAspectRatio='none' role='img' aria-label='Expected finish against expected cash line over time'><path d='" + path(2) + "' class='cl'/><path d='" + path(1) + "' class='me'/></svg><div class='lk'><span><i class='me'></i>your expected finish</span><span><i class='cl'></i>cash line</span><span>" + tm(t0) + " – " + tm(t1) + "</span></div>";
 }
+// each player against what his salary usually returns (an $8K player is expected near 28, a $4K player near 10)
+function paceVs(c, nm, sl, sal, pt, k) {
+  const w = sl === 'CPT' ? 1.5 : 1, exp = w * cbbSal(sal / w), q = c.pg.q[nm] != null ? w * c.pg.q[nm] : null;
+  const v = k === 1 ? null : k === 0 && !c.fin ? q : pt;
+  const cls = v == null ? '' : v >= exp + 3 ? 'good' : v <= exp - 3 ? 'bad' : '';
+  return k === 0 && !c.fin && q != null ? "<span class='" + cls + "'>pace " + Math.round(q) + "</span> · exp " + Math.round(exp) : "<span class='" + cls + "'>exp " + Math.round(exp) + "</span>";
+}
+function vsSalaryBox(list) {
+  const P = {};
+  list.forEach(([c, es]) => { if (c.sport !== 'cbb' || c.gt !== 'classic' || !c.pg || !c.sal || isOver(c)) return;
+    es.forEach((e) => e[5].forEach((t) => { const tk = META.tok[t], nm = tk.slice(tk.indexOf(' ') + 1); if (nm === 'LOCKED' || !c.sal[nm] || c.pg.q[nm] == null) return;
+      const x = P[nm] || (P[nm] = { nm, sal: c.sal[nm], q: c.pg.q[nm], r: c.pg.r[nm] || 0, pts: c.pg.p && c.pg.p[nm] != null ? c.pg.p[nm] : null, team: ((c.pm || {})[nm] || {}).team || '', gs: ((c.pm || {})[nm] || {}).gs, n: 0 }); x.n++; })); });
+  const rows = Object.values(P).map((x) => Object.assign(x, { exp: cbbSal(x.sal), on: x.r < 0.999 })).sort((a, b) => (b.on - a.on) || (a.on ? (b.q - b.exp) - (a.q - a.exp) : b.sal - a.sal));
+  if (!rows.length) return '';
+  const tr = (x) => { const d = x.q - x.exp, cls = !x.on ? 'mute' : d >= 3 ? 'good' : d <= -3 ? 'bad' : '';
+    return "<tr><td>" + esc(x.nm) + " <span class='mute'>" + esc(x.team) + "</span>" + (x.gs === 'in' ? " <span class='live'>●</span>" : '') + "</td><td class='n'>$" + (x.sal / 1000).toFixed(1) + "K</td><td class='n'>" + Math.round(x.exp) + "</td><td class='n'>" + (x.on && x.pts != null ? x.pts : '–') + "</td><td class='n " + cls + "'>" + (x.on ? Math.round(x.q) : '–') + "</td><td class='n " + cls + "'>" + (x.on ? (d >= 0 ? '+' : '−') + Math.abs(Math.round(d)) : '–') + "</td></tr>"; };
+  const head = "<thead><tr><th>Player</th><th class='n'>Salary</th><th class='n'>Exp</th><th class='n'>Now</th><th class='n'>Pace</th><th class='n'>+/−</th></tr></thead>", tbl = (a) => "<table class='st basic'>" + head + "<tbody>" + a.map(tr).join('') + "</tbody></table>";
+  return "<div class='box'><div class='box-h'><span class='box-t'>Pace vs salary</span><small>your college basketball players</small></div><div class='box-b'>" + tbl(rows.slice(0, 12)) + (rows.length > 12 ? "<details><summary>" + (rows.length - 12) + " more players</summary>" + tbl(rows.slice(12)) + "</details>" : '') +
+    "<div class='ov-line mute'><b>Exp</b> is what that salary usually returns. <b>Pace</b> is the expected final: points now plus what is likely in the time left.</div></div></div>";
+}
+function chanceHTML(c, toks) { const h = chancesOf(c, toks); if (!h) return ''; return "<div class='needs'>" + (h.cash != null ? "<span><small>" + (isTix(c) ? 'Ticket chance' : 'Cash chance') + "</small><b>" + pctCash(h.cash) + "</b></span>" : '') + "<span><small>Win chance</small><b>" + pctWin(h.win) + "</b></span></div>"; }
 function proLine(c, e, toks) {
   const g = c.pg; if (!g || c.fin) return '';
   const p = paceOf(c, toks, (nm) => g.q[nm], (nm) => g.r[nm]); if (!p || p.left <= 0.001) return '';
@@ -836,13 +956,13 @@ function proLine(c, e, toks) {
   const top = Math.max(p.mu + spread, cash || 0, e[2]) * 1.04, pc = (v) => Math.max(0, Math.min(100, 100 * v / top)).toFixed(1) + '%';
   return "<div class='pro " + cls + "'><div class='pr1'><span><small>On pace for</small><b>" + p.mu.toFixed(0) + "</b></span>" + (cash != null ? "<span><small>Cash line pace</small><b>" + cash.toFixed(0) + "</b></span><span class='wd'>" + word + "<small>" + (gap >= 0 ? '+' : '') + gap.toFixed(0) + " pts</small></span>" : '') + "</div>" +
     "<div class='trk' title='Solid: points now. Shaded: likely finishing range. Line: cash pace.'><i class='now' style='width:" + pc(e[2]) + "'></i><i class='rng' style='left:" + pc(Math.max(e[2], p.mu - spread)) + ";width:calc(" + pc(p.mu + spread) + " - " + pc(Math.max(e[2], p.mu - spread)) + ")'></i>" + (cash != null ? "<i class='mk' style='left:" + pc(cash) + "'></i>" : '') + "</div>" +
-    "<small>Likely finish " + Math.max(e[2], p.mu - spread).toFixed(0) + "–" + (p.mu + spread).toFixed(0) + " · " + Math.round(100 * p.left) + "% of player time left</small>" + paceChart(c, toks) + "</div>";
+    chanceHTML(c, toks) + "<small>Likely finish " + Math.max(e[2], p.mu - spread).toFixed(0) + "–" + (p.mu + spread).toFixed(0) + " · " + Math.round(100 * p.left) + "% of player time left</small>" + paceChart(c, toks) + "</div>";
 }
 function dataRow(c, e, toks, who, dupN, extra) {   // a sortable / filterable table row that SHOWS as a card (the value cells are hidden and only drive sorting)
   const L = c.lines || {}, paid = L.paid, pay = payFor(c, e[1]), inm = paid && e[1] <= paid, pp = pace(c, e, toks), names = toks.map((t) => t.slice(t.indexOf(' ') + 1));
   const ss = salStatsT(c, toks, e[2]), strip = entryStrip(c, e, toks), stt = statusOf(c, e, inm, pp), tl = FOOT.has(c.sport) ? tlOf(c, toks) : null, ml = tl ? Math.round(tl.left) : minLeft(c, e[3]);
   const v = (x) => "<td class='v' data-v='" + (x == null ? '' : x) + "'></td>";
-  return "<tr data-q='" + esc((who + ' ' + names.join(' ')).toLowerCase()) + "' data-live='" + (strip.live ? 'yes' : 'no') + "' data-itm='" + (inm ? 'yes' : 'no') + "'" + (extra || '') + ">" + v(e[1]) + "<td class='v' data-v=\"" + esc(who) + "\"></td>" + v(e[2]) + v(ss && ss.ppk != null ? ss.ppk : null) + (tl ? v(tl.pct) : '') + v(stt[0]) + v(pay) + v(ss ? ss.vis : null) + v(ml) + v(pp ? pp.own : null) + v(strip.live) + "<td class='cd'>" + lineupCard(c, e, toks, who, dupN) + "</td></tr>";
+  return "<tr data-q='" + esc((who + ' ' + names.join(' ')).toLowerCase()) + "' data-live='" + (strip.live ? 'yes' : 'no') + "' data-itm='" + (inm ? 'yes' : 'no') + "'" + (extra || '') + ">" + v(e[1]) + "<td class='v' data-v=\"" + esc(who) + "\"></td>" + v(e[2]) + v(ss && ss.ppk != null ? ss.ppk : null) + (tl ? v(tl.pct) : '') + v(stt[0]) + v(pay) + v(ss ? ss.vis : null) + v(ml) + v(pp ? pp.own : null) + v(strip.live) + "<td class='cd'>" + lineupCard(c, e, toks, who, dupN).replace('<ul>', (isOver(c) ? '' : needsHTML(needsOf(c, e))) + '<ul>') + "</td></tr>";
 }
 function groupRows(list, keyf) {   // identical lineups of the same user collapse into one row with a count
   const n = {}, seen = {}; list.forEach((x) => { const k = keyf(x); n[k] = (n[k] || 0) + 1; });
@@ -1026,8 +1146,8 @@ function showdownHTML(c, es) {   // showdown-only views (4 Dec 2026): captain vs
     return "<tr><td class='n' data-v='" + e[1] + "'>" + e[1].toLocaleString() + "</td><td class='n'>" + r1(e[2]) + "</td><td>" + (cap === 'LOCKED' || !cap ? "<span class='mute'>hidden</span>" : esc(cap) + ' · ' + stt(cap)) + "</td><td class='n'>" + left + "</td><td>" + say(gap) + "</td><td>" + say(gap1) + "</td></tr>"; });
   const t5 = "<div class='lu'>Cash line now <b>" + (cash == null ? '–' : r1(cash)) + "</b> pts · top 1% line <b>" + (t1p == null ? '–' : r1(t1p)) + "</b> pts. \"Per player\" counts each player left once and your captain 1.5 times, so it is the average each of them still has to score. The lines keep moving as other lineups score.</div>" +
     "<div class='tb' data-key='sdw" + c.id + "'><table class='st'><thead><tr><th class='n'>Rank</th><th class='n'>Pts</th><th>Captain</th><th class='n'>Players left</th><th>To reach the cash line</th><th>To reach the top 1%</th></tr></thead><tbody>" + rows5.join('') + "</tbody></table></div>";
-  return "<details class='card xc sdv' open><summary><b>Showdown view</b> <span class='mute'>captain and flex, for this contest</span></summary>" + hidNote +
-    "<details open><summary><b>What it takes to cash or win</b></summary>" + t5 + "</details>" +
+  return "<details class='card xc sdv'><summary><b>Showdown view</b> <span class='mute'>captain and flex, for this contest</span></summary>" + hidNote +
+    "<details><summary><b>What it takes to cash or win</b></summary>" + t5 + "</details>" +
     "<details><summary><b>Players: captain and flex side by side</b></summary><div class='lu'>The same player is a different bet as captain (1.5 times the points, 1.5 times the salary) than as a flex. Shares are of your entries and of the whole contest.</div>" + t1 + "</details>" +
     "<details><summary><b>Captain leverage</b></summary>" + head2 + t2 + "</details>" +
     "<details><summary><b>Who to sweat</b> <span class='mute'>captain counts 1.5 times</span></summary>" + t3 + "</details>" +
@@ -1044,6 +1164,60 @@ function payFor(c, rank) {   // DraftKings splits ties: k entries at one rank sh
   let s = 0; for (const b of L.pay) { const n = Math.min(b[1], rank + k - 1) - Math.max(b[0], rank) + 1; if (n > 0) s += n * (b[2] || 0); }
   return Math.floor(100 * s / k + 1e-6) / 100;
 }
+// ---- ticket prizes: a pay row is [from, to, cash] or [from, to, cash, ticket face value, ticket name]. Tickets are shown apart from cash, never added to it.
+const tixRows = (c) => ((c.lines || {}).pay || []).filter((b) => b[3] > 0 || b[4]);
+const isTix = (c) => tixRows(c).length > 0 && ((c.lines || {}).pay || []).every((b) => !(b[2] > 0));   // a satellite: every prize is a ticket
+function tixFor(c, rank) {   // tickets one entry would get at this rank (a tie across the cut splits them)
+  const rows = tixRows(c); if (!rows.length) return null;
+  const k = (c.ties && c.ties[rank]) || 1; let n = 0, v = 0, name = '';
+  rows.forEach((b) => { const m = Math.min(b[1], rank + k - 1) - Math.max(b[0], rank) + 1; if (m > 0) { n += m; v += m * (b[3] || 0); name = name || b[4] || ''; } });
+  return n ? { n: n / k, v: v / k, name } : null;
+}
+const valFor = (c, rank) => payFor(c, rank) + ((tixFor(c, rank) || {}).v || 0);   // cash plus ticket face value, for "is the next step worth more"
+function tixSum(c, es) { let n = 0, v = 0, name = ''; es.forEach((e) => { const t = tixFor(c, e[1]); if (t) { n += t.n; v += t.v; name = name || t.name; } }); return { n, v, name }; }
+const tixWord = (t) => (!t || !t.n ? '' : (Math.abs(t.n - Math.round(t.n)) < 0.01 ? Math.round(t.n) : t.n.toFixed(1)) + " ticket" + (t.n > 1.01 ? 's' : '') + (t.v ? " (" + money(Math.round(t.v * 100) / 100) + ")" : ''));
+const prizeWord = (cash, t) => [cash ? money(Math.round(cash * 100) / 100) : '', tixWord(t)].filter(Boolean).join(' + ');
+function prizeAt(c, place) { const b = ((c.lines || {}).pay || []).find((z) => place >= z[0] && place <= z[1]); if (!b) return ''; return [b[2] > 0 ? money(b[2]) : '', b[3] > 0 || b[4] ? "ticket" + (b[3] ? " (" + money(b[3]) + ")" : '') : ''].filter(Boolean).join(' + '); }
+const tixLine = (c) => { const r = tixRows(c); if (!r.length) return ''; const to = Math.max(...r.map((b) => b[1])), from = Math.min(...r.map((b) => b[0])); return "<div class='ov-line'><b>Ticket prize</b> " + (from === 1 && to === 1 ? "to 1st" : from === 1 ? "to the top " + to.toLocaleString() : "to places " + from.toLocaleString() + "–" + to.toLocaleString()) + ": " + esc(r[0][4] || 'ticket') + (r[0][3] ? " <span class='mute'>(worth " + money(r[0][3]) + ")</span>" : '') + "</div>"; };
+
+// ---- college basketball cash and win chances (8 Dec 2026): DraftKings salary and points plus the ESPN clock only. Replayed on 170 finished contests before showing.
+const cbbSal = (sal) => Math.max(1, -9.28 + 0.00472 * sal);
+const cbbVar = (r, sal) => 4.63 * r * cbbSal(sal) + 21.57 * r;
+function normCdf(z) { const t = 1 / (1 + 0.2316419 * Math.abs(z)), d = 0.3989423 * Math.exp(-z * z / 2), q = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return z > 0 ? 1 - q : q; }
+function seeded(str) { let a = 2166136261; for (let i = 0; i < str.length; i++) a = Math.imul(a ^ str.charCodeAt(i), 16777619); return () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), a | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+const gaussOf = (rand) => () => Math.sqrt(-2 * Math.log(rand() || 1e-12)) * Math.cos(6.283185307 * rand());
+const SIMS = new Map(), SIMN = 1000;
+function simOf(c) {   // the rest of the slate drawn 1,000 times; a player gets the same draw in every lineup that has him
+  const key = c.id + '|' + c.pg.v; let S = SIMS.get(key); if (S) return S;
+  const D = {};
+  const draw = (nm) => { if (D[nm] !== undefined) return D[nm]; const q = c.pg.q[nm]; if (q == null) return (D[nm] = null);
+    const r = c.pg.r[nm] || 0, sal = (c.sal && c.sal[nm]) || 5000, floor = c.pg.p && c.pg.p[nm] != null ? c.pg.p[nm] : 0, a = new Float64Array(SIMN), g = gaussOf(seeded(nm + '|' + c.pg.v)), sd = Math.sqrt(cbbVar(r, sal));
+    for (let i = 0; i < SIMN; i++) a[i] = r > 0 ? Math.max(floor, q + sd * g()) : q; return (D[nm] = a); };
+  const total = (toks) => { const t = new Float64Array(SIMN); let used = 0, hid = 0;
+    for (const tk of toks) { const nm = tk.slice(tk.indexOf(' ') + 1); if (nm === 'LOCKED') { hid++; continue; } const a = draw(nm); if (!a) return null; used += (c.sal && c.sal[nm]) || 0; for (let i = 0; i < SIMN; i++) t[i] += a[i]; }
+    if (hid) { const each = Math.max(3000, (50000 - used) / hid), m = hid * 1.06 * cbbSal(each), sd = Math.sqrt(hid * cbbVar(1, each)), g = gaussOf(seeded(toks.join(',') + '|' + c.pg.v)); for (let i = 0; i < SIMN; i++) t[i] += m + sd * g(); }
+    return t; };
+  const lead = ((c.lines || {}).lead || []).filter((l) => l.lu && l.lu.length).map((l) => ({ k: l.lu.join(','), t: total(l.lu) })).filter((l) => l.t);
+  const top = new Float64Array(SIMN).fill(-1e9); lead.forEach((l) => { for (let i = 0; i < SIMN; i++) if (l.t[i] > top[i]) top[i] = l.t[i]; });
+  S = { total, lead, top }; if (SIMS.size > 60) SIMS.clear(); SIMS.set(key, S); return S;
+}
+function chancesOf(c, toks) {   // { cash, win } for one lineup, or null when we have not proven the number for this kind of contest or this early
+  if (c.sport !== 'cbb' || c.gt !== 'classic' || !c.pg || !c.pg.r || !c.sal || isOver(c)) return null;
+  const p = paceOf(c, toks, (nm) => c.pg.q[nm], (nm) => c.pg.r[nm]); if (!p || p.left <= 0.001 || p.left > 0.8) return null;
+  const L = c.lines || {}, size = c.size || L.n || 0, paid = L.paid, S = simOf(c); if (!S.lead.length) return null;
+  const mine = S.total(toks); if (!mine) return null;
+  let w = 0; for (let i = 0; i < SIMN; i++) if (mine[i] >= S.top[i] - 1e-9) w++;
+  let cash = null;
+  if (paid && size && S.lead.length >= size) {   // the whole field is on the page: count who finishes ahead
+    const own = S.lead.findIndex((l) => l.k === toks.join(',')); let hit = 0;
+    for (let i = 0; i < SIMN; i++) { let ahead = 0; for (let j = 0; j < S.lead.length; j++) if (j !== own && S.lead[j].t[i] > mine[i]) ahead++; if (ahead < paid) hit++; }
+    cash = hit / SIMN;
+  } else if (paid === 1) cash = w / SIMN;
+  else if (paid && c.pj != null) cash = normCdf((p.mu - c.pj + 3.54 * p.left) / (0.866 * p.sd + 0.5));
+  return { cash, win: w / SIMN };
+}
+const pctCash = (x) => (x < 0.05 ? 'under 5%' : x > 0.95 ? 'over 95%' : Math.round(20 * x) * 5 + '%');
+const pctWin = (x) => (x < 0.01 ? 'under 1%' : x > 0.95 ? 'over 95%' : x < 0.1 ? Math.round(100 * x) + '%' : Math.round(20 * x) * 5 + '%');
 function keyOf(c, tok) { const i = tok.indexOf(" "); return c.gt === "showdown" ? tok.replace(/^UTIL /, 'FLEX ') : tok.slice(i + 1); }
 
 function render(user, row) {
@@ -1099,7 +1273,7 @@ function render(user, row) {
       const chipsJson = JSON.stringify([{ k: 'act', label: 'Status', opts: [['active', 'Live + upcoming'], ['done', 'Finished'], ['', 'All']] }, { k: 'lev', label: 'Leverage', opts: [['', 'Leverage: all'], ['over', 'Over (you > field)'], ['under', 'Under'], ['zero', 'Zero (you have none)']] }, { k: 'team', label: 'Team', opts: 'auto' }, { k: 'pos', label: 'Pos', opts: 'auto' }]).replace(/'/g, '&#39;');
       const expTbl = (key) => "<div class='tb' data-key='" + key + "' data-page='20' data-step='25' data-more='1' data-ph='Filter player or team' data-def='{&quot;act&quot;:&quot;active&quot;}' data-chips='" + chipsJson + "'><table class='st'><thead><tr><th data-s='t'>Player</th><th data-s='t'>Team</th><th data-s='t' class='opt'>Pos</th><th class='n' data-s='n'>You</th><th class='n' data-s='n'>Field</th><th class='n' data-s='n'>Diff</th><th class='n opt' data-s='n'>Salary</th><th class='n opt' data-s='n'>Pts</th><th class='n' data-s='n'>Pts/$1K</th><th data-s='n' class='opt'>Game</th></tr></thead><tbody>" + exh + "</tbody></table>" + exnote + "</div>";
       BR.push(basicRow(c, es, n)); XR.push("<details class='card xc'><summary><b>" + esc(c.name || c.id) + "</b> <a class='dk' href='" + DK + c.id + "' target='_blank' rel='noopener noreferrer'>DK ↗</a> <span class='mute'>" + (c.fee ? money(c.fee) + ' entry' : 'free') + " · " + n + " of yours</span></summary>" + expTbl('expv' + c.id) + "<div class='k' style='margin-top:12px'><b>Duplicate lineups</b></div>" + profileHTML(c, es).replace("data-key='prof", "data-key='profv").replace("data-key='cmb", "data-key='cmbv") + "</details>");
-      h += '<div class="card cc">' + simpleHTML(c, es, n) + (c.gt === 'showdown' ? showdownHTML(c, es) : '') + '<details class="dt"' + (es.some((e) => entryStrip(c, e).live) ? ' open' : '') + '><summary>Details</summary><a class="dk" href="' + DK + c.id + '" target="_blank" rel="noopener noreferrer">DK ↗</a><div class="k"><span class="chip">' + (c.fee != null ? money(c.fee) + " entry" : "") + '</span><span class="chip">' + (c.size || L.n || "").toLocaleString() + ' entries</span><span class="chip">' + n + ' yours</span>' + (c.prize ? '<span class="chip">' + money(c.prize) + ' prizes</span>' : "") + (L.paid ? '<span class="chip">pays ' + L.paid.toLocaleString() + (L.cash_pts != null ? " · cash line now " + L.cash_pts + " pts" : "") + "</span>" : "") + (L.top10_pts != null ? '<span class="chip">top 10% line now ' + L.top10_pts + ' pts</span>' : "") + (paceNote(c) ? '<span class="chip">' + paceNote(c) + '</span>' : "") + gcChips(c) + "</div>" +
+      h += '<div class="card cc"><b>' + esc(c.name || c.id) + '</b>' + (isOver(c) ? '' : needsHTML(needsOf(c, es.reduce((a, e) => (e[2] > a[2] ? e : a), es[0])))) + (c.gt === 'showdown' ? showdownHTML(c, es) : '') + '<details class="dt"' + (Object.keys(by).length < 4 || es.some((e) => entryStrip(c, e).live) ? ' open' : '') + '><summary>Your ' + n + ' lineup' + (n === 1 ? '' : 's') + '</summary><a class="dk" href="' + DK + c.id + '" target="_blank" rel="noopener noreferrer">DK ↗</a><div class="k"><span class="chip">' + (c.fee != null ? money(c.fee) + " entry" : "") + '</span><span class="chip">' + (c.size || L.n || "").toLocaleString() + ' entries</span><span class="chip">' + n + ' yours</span>' + (c.prize ? '<span class="chip">' + money(c.prize) + ' prizes</span>' : "") + (L.paid ? '<span class="chip">pays ' + L.paid.toLocaleString() + (L.cash_pts != null ? " · " + (isTix(c) ? "ticket" : "cash") + " line now " + L.cash_pts + " pts" : "") + "</span>" : "") + (tixRows(c).length ? '<span class="chip">prize: ' + esc(tixRows(c)[0][4] || 'ticket') + '</span>' : "") + (L.top10_pts != null ? '<span class="chip">top 10% line now ' + L.top10_pts + ' pts</span>' : "") + (paceNote(c) ? '<span class="chip">' + paceNote(c) + '</span>' : "") + gcChips(c) + "</div>" +
         sumLine + groupHTML + "<div class='tb' data-key='ent" + c.id + "' data-page='25' data-more='1' data-ph='Filter entries (player or captain)'" + (es.some((e) => entryStrip(c, e).live) ? " data-def='{&quot;live&quot;:&quot;yes&quot;}'" : '') + " data-chips='" + JSON.stringify([{ k: 'live', label: 'Live now', opts: es.some((e) => entryStrip(c, e).live) ? [['yes', 'Live now (a player is playing)'], ['', 'All entries']] : [['', 'All entries'], ['yes', 'Live now (a player is playing)']] }, { k: 'itm', label: 'Money', opts: [['', 'All entries'], ['yes', 'In the money'], ['no', 'Out of the money']] }, { k: 'core', label: 'Stack', opts: 'auto' }]).replace(/'/g, '&#39;') + "'><table class='st cards'>" + FH(c, false) + "<tbody>" + rows + "</tbody></table></div><div class='lu'>" + (c.sport === 'f1' ? "Each line shows the real score: DraftKings points plus the after-race bonuses, and the driver's place." : "Live players are listed first on each card." + (c.sport === 'cbb' ? " In college basketball, pace is an estimate of the finish from salary, points so far and the game clock (not a Golden Ticket projection). Tested on recent games it misses a lineup by about 14 points at halftime and 9 late." : "")) + "</div>" +
         "<details><summary>Exposure vs field (incl. field favourites you have 0 of)</summary>" + expTbl('exp' + c.id) + "</details>" +
         "<details><summary>Duplicate lineups</summary>" + profileHTML(c, es) + "</details>" +
@@ -1110,6 +1284,7 @@ function render(user, row) {
   const mine = new Set(Object.keys(by).map((ci) => META.contests[ci] && META.contests[ci].id));
   const mysp = new Set(Object.keys(by).map((ci) => META.contests[ci] && META.contests[ci].sport));
   const asp = {}; META.contests.filter((c) => !c.dead).forEach((c) => { (asp[c.sport] = asp[c.sport] || []).push(c); });
+  const lineupsHTML = h; h = '';
   h += '<details class="card"><summary><b>Full rooting guide</b> <span class="mute">every game, every contest</span></summary>' + rootingHTML(by) + '</details>';
   h += '<details class="card"><summary><b>All contests</b> <span class="mute">every contest we track, with winning and top 1% scores</span></summary>';
   Object.keys(asp).sort((a, b) => (mysp.has(b) ? 1 : 0) - (mysp.has(a) ? 1 : 0) || a.localeCompare(b)).forEach((sp) => {
@@ -1127,19 +1302,21 @@ function render(user, row) {
     "<div class='card'><table class='st basic'><thead><tr><th>Contest</th><th class='n'>Your entries</th><th class='n'>Best rank</th><th>Where you stand</th><th class='n'>Best score</th><th class='n'>Score needed to cash</th><th class='n'>Paid so far</th><th>Updated</th></tr></thead><tbody>" + BR.map((x) => x.html).join('') + "</tbody></table></div>" +
     "<details class='card'><summary><b>How to read this</b></summary><div class='lu'><p><b>Where you stand</b>: <i>In the money</i> means your best entry is currently high enough to be paid. <i>Needs +X to cash</i> is how many more points your best entry needs to reach the cash line right now. The line moves as other lineups score.</p><p><b>Score needed to cash</b>: the lowest score that is being paid right now.</p><p><b>Paid so far</b>: what your entries would win if the contest ended now. It changes until the last game is over.</p><p>Use the <b>Exposure</b> tab to see which players you own compared with everyone else, and the <b>Live</b> tab for every lineup and who is playing right now.</p></div></details>";
   const expo = "<div class='fresh'>Who you own compared with the whole contest, and how many other people have your lineup. Tap a contest to open it.</div>" + XR.join('');
-  const sweat = sweatHTML(Object.keys(by).map((ci) => [META.contests[ci], by[ci]]).filter((x) => x[0]));
-  out.innerHTML = '<div class="card"><b>' + esc(disp) + '</b><div class="k" id="tot"></div></div>' +
-    "<div class='seg' role='tablist'><button type='button' data-v='sweat'>Sweat</button><button type='button' data-v='basic'>My contests</button><button type='button' data-v='exposure'>Exposure</button><button type='button' data-v='live'>Live</button></div>" +
-    "<div id='v-sweat' class='vw' hidden>" + sweat + "</div><div id='v-basic' class='vw' hidden>" + basic + "</div><div id='v-exposure' class='vw' hidden>" + expo + "</div><div id='v-live' class='vw' hidden>" + h + "</div>";
+  const list = Object.keys(by).map((ci) => [META.contests[ci], by[ci]]).filter((x) => x[0]);
+  const over = overviewHTML(list);
+  const games = Object.keys(SWG).length && !SAMPLE ? "<div class='box'><div class='box-h'><span class='box-t'>Games</span></div><div class='box-b'><div id='swgames'>" + (GAMEHTML || "<div class='lu'>Loading live scores…</div>") + "</div></div></div>" : '';
+  const sortbar = "<div class='fresh'>Order entries by <select id='sortby'><option value='rank'>current rank</option><option value='ppk'>points per $1K spent</option><option value='proj'>projected finish</option></select> · tap a lineup for salary details</div>";
+  out.innerHTML = "<div class='fresh'><b style='color:#fff'>" + esc(disp) + "</b> · " + list.reduce((a, x) => a + x[1].length, 0) + " entries" + (SAMPLE ? " · <b class='bh'>sample: Monday Dec 7, 10:21 PM</b>" : '') + "</div>" +
+    "<div class='seg' role='tablist'><button type='button' data-v='overview'>Overview</button><button type='button' data-v='lineups'>Lineups</button><button type='button' data-v='exposure'>Exposure</button><button type='button' data-v='slate'>Slate</button></div>" +
+    "<div id='v-overview' class='vw' hidden>" + over + "</div><div id='v-lineups' class='vw' hidden>" + sortbar + lineupsHTML + "</div><div id='v-exposure' class='vw' hidden>" + expoTop(list) + expo + "</div><div id='v-slate' class='vw' hidden>" + games + h + "</div>";
+  const so = $('sortby'); so.value = SORTBY; so.onchange = () => { SORTBY = so.value; const y = window.scrollY; render(CUR[0], CUR[1]); window.scrollTo(0, y); };
   CUR = [user, row]; tbAll(); showView(curView()); loadGames();
-  $("tot").innerHTML = '<span class="chip">' + tot + ' live entries</span><span class="chip">' + itm + ' in the money</span><span class="chip">est. winnings ' + money(win) + '</span>';
 }
 
-function curView() { const v = (location.hash || '').replace('#', ''); return ['sweat', 'basic', 'exposure', 'live'].includes(v) ? v : 'sweat'; }
+function curView() { const v = (location.hash || '').replace('#', ''); return ['overview', 'lineups', 'exposure', 'slate'].includes(v) ? v : 'overview'; }
 function showView(v) {
   document.querySelectorAll('.vw').forEach((d) => { d.hidden = d.id !== 'v-' + v; });
   document.querySelectorAll('.seg button').forEach((b) => b.classList.toggle('on', b.dataset.v === v));
-  const sb = $('sortbox'); if (sb) sb.hidden = v !== 'live';
 }
 document.addEventListener('click', (ev) => { const g = ev.target.closest && ev.target.closest('[data-goto]'); if (g) { ev.preventDefault(); const t = document.querySelector(".seg button[data-v='" + g.dataset.goto + "']"); if (t) { t.click(); window.scrollTo(0, 0); } } });
 document.addEventListener('click', (ev) => { const b = ev.target.closest && ev.target.closest('.seg button'); if (b) { history.replaceState(null, '', location.pathname + location.search + '#' + b.dataset.v); showView(b.dataset.v); loadGames(); } });
@@ -1226,7 +1403,7 @@ async function applyFast(row) {
     try {
       const s = await gtsFetch('s/' + c.id + '.json'); if (!groups[s.g]) groups[s.g] = gtsFetch('g/' + s.g + '.json'); const g = await groups[s.g];
       if (g.v !== s.v) return;   // the two files are from different moments: keep the published numbers
-      c.pg = g.q ? g : null; c.pj = s.pj; c.ph = s.ph; c.psim = null; if (s.sm && s.lu && s.lc && s.nm) { try { c.psim = f1SimMap(s); } catch (e) { console.error(e); } }
+      c.pg = g.q ? g : null; if (c.pg && s.p) c.pg = Object.assign({}, g, { p: Object.assign({}, g.p, s.p) }); c.tr = !g.q && g.h ? g.h : null; c.pj = s.pj; c.ph = s.ph; c.psim = null; if (s.sm && s.lu && s.lc && s.nm) { try { c.psim = f1SimMap(s); } catch (e) { console.error(e); } }
       let F = decodeField(s); const sd = c.gt === 'showdown'; let bonus = null; c.f1 = null;
       if (c.sport === 'f1' && s.lu && !g.bx && !c.ver) { c.lapsTotal = g.laps; c.lapDK = g.lap; c.feed = g.feed || null; c.dkNow = Object.assign({}, g.p, s.p || {}); const lf = await f1Feed(); c.f1full = f1FeedLive(lf) ? lf : null; let o = await f1Order(); if (c.f1full) o = { st: c.f1full.status === 'Started' || c.f1full.status === 'Aborted' ? 'in' : 'post', lap: c.f1full.lap, order: c.f1full.order }; const fb = f1Bonus(c, o); if (fb) { bonus = fb.B; F = f1Field(s, g.p, bonus); c.f1 = { full: !!c.f1full, at: c.f1full ? c.f1full.t : null, order: o && o.order && o.order.length >= 15 ? o : { st: 'in', order: c.feed.order }, pos: fb.pos, bonus, s, base: g.p, rem: fb.rem, lead: fb.lead, fl: fb.fl, ret: fb.ret }; } }
       const score = (toks) => { let t = 0; for (const tk of toks) { const sl = tk.split(' ')[0], nm = tk.slice(sl.length + 1); if (nm === 'LOCKED') continue; let v = s.p && s.p[nm] != null ? s.p[nm] : g.p[nm]; if (v == null) { const o = c.own && c.own[sd ? 'FLEX ' + nm : nm]; v = o ? o[1] : null; } if (v == null) return null; if (bonus) v += bonus[nm] || 0; t += v * (sd && sl === 'CPT' ? 1.5 : 1); } return Math.round(100 * t); };
@@ -1271,7 +1448,7 @@ async function lookup(user) {
 }
 // ---- freshness stamp + auto refresh (poll meta.json every 60 s while the tab is visible; reload only the looked-up user's files when the build changed)
 function sportOn(sp) { const h = ((META && META.health) || {})[sp]; return !!(h && h.live && h.live_n > 0 && (META.contests || []).some((c) => c && !c.dead && !c.fin && c.sport === sp)); }
-function banner() {   // stale-data warning from the loops' heartbeat: only for sports that are live right now. 8 Dec: say what is old and why, one line per sport.
+function banner() { if (SAMPLE) { $('banner').hidden = true; return; }   // stale-data warning from the loops' heartbeat: only for sports that are live right now. 8 Dec: say what is old and why, one line per sport.
   const b = $("banner"); const H = (META && META.health) || {}; let worst = 0; const msg = [];
   Object.keys(H).forEach((sp) => { const h = H[sp]; if (!sportOn(sp)) return;   // 29 Nov: no warnings for a sport that is over or has nothing live
     const pa = h.pull ? Math.round((Date.now() - new Date(h.pull)) / 60000) : null, ta = h.tick ? (Date.now() - new Date(h.tick)) / 60000 : 999;
@@ -1285,7 +1462,7 @@ function banner() {   // stale-data warning from the loops' heartbeat: only for 
   b.hidden = !worst; b.className = worst === 2 ? 'red' : 'amber'; b.textContent = msg.join(' ');
 }
 function stamp() {
-  if (!META) return; banner(); const b = new Date(META.built), age = (Date.now() - b) / 60000, chk = LASTCHECK ? Math.round((Date.now() - LASTCHECK) / 1000) : null;
+  if (!META) return; banner(); if (SAMPLE) { $('fresh').innerHTML = 'Saved copy of Monday night, for review. Nothing updates.'; return; } const b = new Date(META.built), age = (Date.now() - b) / 60000, chk = LASTCHECK ? Math.round((Date.now() - LASTCHECK) / 1000) : null;
   const on = Object.keys(META.health || {}).some(sportOn), cls = !on || age < 12 ? '' : age < 25 ? 'amber' : 'red';
   $("fresh").innerHTML = "<span class='dot " + cls + "'></span>Data from " + b.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit', second: '2-digit' }) + " (" + (age < 1 ? 'under a minute' : Math.round(age) + ' min') + " ago)" + (chk != null ? " · checked " + chk + "s ago" : "");
 }
@@ -1352,7 +1529,6 @@ function tbInit(box) {
 }
 function tbAll() { document.querySelectorAll('.tb').forEach(tbInit); }
 document.addEventListener("change", (ev) => { if (ev.target && ev.target.id === 'rgg') { RG_GROUP = ev.target.value; if (CUR) render(CUR[0], CUR[1]); } });
-$("sortby").addEventListener("change", (ev) => { SORTBY = ev.target.value; if (CUR) render(CUR[0], CUR[1]); });
 $("f").addEventListener("submit", (ev) => { ev.preventDefault(); const u = $("u").value; history.replaceState(null, "", "?u=" + encodeURIComponent(u.trim()) + (FAST ? "&fast=1" : "") + location.hash); lookup(u); });
 const q = new URLSearchParams(location.search).get("u"); if (q) { $("u").value = q; lookup(q); }
 </script>
