@@ -545,6 +545,25 @@ function outlookHTML2(list, ADJ) {
   return html ? "<div class='card'><b>My outlook</b><div class='lu'>Estimates from a quick simulation of the rest of tonight, using each lineup's pace and time left. Ranges show how sure we are; they tighten as games finish.</div>" + html + "</div>" : '';
 }
 
+function expoTop(list) {   // 8 Dec: the Sweat view leads with exposure: where you are furthest over / under the field, with current points (finished games count too)
+  const P = {}; let slots = 0, hidden = 0;
+  list.forEach(([c, es]) => {
+    if (!c.pm || !c.own) return;
+    const w = (c.fee || 0) * es.length || es.length * 0.01, mine = {};
+    es.forEach((e) => { const seen = {}; e[5].forEach((t) => { const tk = META.tok[t], nm = tk.slice(tk.indexOf(' ') + 1); slots++; if (nm === 'LOCKED') hidden++; else seen[nm] = 1; }); Object.keys(seen).forEach((nm) => { mine[nm] = (mine[nm] || 0) + 1; }); });
+    Object.keys(c.pm).forEach((nm) => { const m = c.pm[nm]; if (m.gs !== 'in' && m.gs !== 'post') return;   // field % only exists once a game starts
+      const fd = personField(c, nm), me = 100 * (mine[nm] || 0) / es.length; if (!me && fd < 5) return;
+      const k = c.sport + '|' + nm, x = P[k] || (P[k] = { nm, m, me: 0, fd: 0, st: 0, pts: null });
+      x.me += w * me; x.fd += w * fd; x.st += w;
+      const g = m.ge && LIVE[m.ge], lv = g ? g[normName(nm)] : null, pts = lv != null ? lv : personPts(c, nm); if (pts != null && (x.pts == null || lv != null)) x.pts = pts; });
+  });
+  const arr = Object.values(P).map((x) => ({ nm: x.nm, m: x.m, pts: x.pts, me: x.me / x.st, fd: x.fd / x.st, d: (x.me - x.fd) / x.st }));
+  const over = arr.filter((x) => x.d > 5).sort((a, b) => b.d - a.d).slice(0, 5), under = arr.filter((x) => x.d < -5).sort((a, b) => a.d - b.d).slice(0, 5);
+  if (!over.length && !under.length) return '';
+  const row = (x) => "<div class='rp'><b>" + esc(x.nm) + "</b> <span class='mute'>" + esc(x.m.team || '') + (x.m.gs === 'in' ? " · <span class='live'>live</span>" : x.m.gs === 'post' ? ' · final' : ' · to play') + "</span>" + (x.pts != null && x.m.gs !== 'pre' ? " <span class='pt'>" + (Math.round(100 * x.pts) / 100) + " pts</span>" : '') + "<small>you " + x.me.toFixed(0) + "% · field " + x.fd.toFixed(0) + "% · <b class='" + (x.d > 0 ? 'good' : 'bad') + "'>" + sg(x.d) + "</b></small><span class='bar'><i style='width:" + Math.min(100, x.me).toFixed(0) + "%'></i></span></div>";
+  return "<div class='card' id='expotop'><b>Your exposure vs the field</b><div class='roots'><div class='for'><h4>You have more</h4>" + (over.map(row).join('') || "<div class='mute'>–</div>") + "</div><div class='ag'><h4>You have less</h4>" + (under.map(row).join('') || "<div class='mute'>–</div>") + "</div></div>" +
+    "<div class='lu'>" + (slots && hidden / slots > 0.15 ? "<b>" + Math.round(100 * hidden / slots) + "% of your lineup slots are still hidden</b> (games not started), so your share reads low for now. " : '') + "Weighted by entry money across your contests. <a href='#exposure' data-goto='exposure'>See every player</a></div></div>";
+}
 function sweatAll(list) {   // the instant answer: money now, what to root for and against in dollars, the games, one line per contest
   let won = 0, spent = 0, cashing = 0, total = 0, itm = 0, anyLive = false; const P = {}, games = {}, ADJ = new Map();
   SWLIST = list;
@@ -567,7 +586,7 @@ function sweatAll(list) {   // the instant answer: money now, what to root for a
   }).join('');
   SWG = games;
   return (FAST && FASTAT ? "<div class='fresh'><b>How it works:</b> your ranks, winnings and pay lines are read off every score in each contest, as of <b>" + new Date(FASTAT * 1000).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) + "</b>. Ties are split the way DraftKings pays them." + (list.some(([c]) => c.fin && !c.ver) ? " Some finished contests have not had a final DraftKings pull, so their winnings are unverified." : list.some(([c]) => c.fin) ? " Finished contests use DraftKings' final standings." : "") + (list.some(([c]) => c.fin && c.tk) ? " Ticket prizes are not counted in winnings." : "") + "</div>" : "") + (anyLive ? "<div class='fresh'><span class='dot'></span>Live: Player points and stat lines update from ESPN every 45 seconds. Ranks and money move when new DraftKings scores arrive (usually every 10 to 20 minutes).</div>" : '') + outlookHTML(list, ADJ) + "<div class='tiles'>" + tile(list.some(([c]) => c.f1) ? 'If it ends in this order' : list.some(([c]) => c.fin && !c.ver) ? 'Winning (some unverified)' : list.length && list.every(([c]) => c.fin) ? 'Won (cash)' : 'Winning at last update', money2(won), 'of ' + money(spent) + ' entered', won >= spent && won > 0 ? 'good' : '') + tile('Entries cashing', cashing + ' / ' + total, itm + ' of ' + list.length + ' contests') + "</div>" +
-    "<div class='card'><b>Root for / against</b>" + roots + "</div>" +
+    expoTop(list) + "<div class='card'><b>Root for / against</b>" + roots + "</div>" +
     "<details class='card'><summary><b>More detail</b> <span class='mute sm'>(live games, every contest, lineups)</span></summary>" + (Object.keys(games).length ? "<div class='card'><b>Games</b><div id='swgames'>" + (GAMEHTML || "<div class='lu'>Loading live scores…</div>") + "</div></div>" : '') +
     "<div class='card'><b>Your contests</b>" + lines + "</div></details>";
 }
@@ -1122,6 +1141,7 @@ function showView(v) {
   document.querySelectorAll('.seg button').forEach((b) => b.classList.toggle('on', b.dataset.v === v));
   const sb = $('sortbox'); if (sb) sb.hidden = v !== 'live';
 }
+document.addEventListener('click', (ev) => { const g = ev.target.closest && ev.target.closest('[data-goto]'); if (g) { ev.preventDefault(); const t = document.querySelector(".seg button[data-v='" + g.dataset.goto + "']"); if (t) { t.click(); window.scrollTo(0, 0); } } });
 document.addEventListener('click', (ev) => { const b = ev.target.closest && ev.target.closest('.seg button'); if (b) { history.replaceState(null, '', location.pathname + location.search + '#' + b.dataset.v); showView(b.dataset.v); loadGames(); } });
 window.addEventListener('hashchange', () => showView(curView()));
 // ---- browser-side standings (preview: ?fast=1). The laptop publishes one player-score list per draft group and each contest's sorted field scores;
@@ -1251,16 +1271,18 @@ async function lookup(user) {
 }
 // ---- freshness stamp + auto refresh (poll meta.json every 60 s while the tab is visible; reload only the looked-up user's files when the build changed)
 function sportOn(sp) { const h = ((META && META.health) || {})[sp]; return !!(h && h.live && h.live_n > 0 && (META.contests || []).some((c) => c && !c.dead && !c.fin && c.sport === sp)); }
-function banner() {   // stale-data warning from the loops' heartbeat: only for sports that are live right now
-  const b = $("banner"); const H = (META && META.health) || {}; let worst = 0, msg = '';
+function banner() {   // stale-data warning from the loops' heartbeat: only for sports that are live right now. 8 Dec: say what is old and why, one line per sport.
+  const b = $("banner"); const H = (META && META.health) || {}; let worst = 0; const msg = [];
   Object.keys(H).forEach((sp) => { const h = H[sp]; if (!sportOn(sp)) return;   // 29 Nov: no warnings for a sport that is over or has nothing live
-    const hasPull = !!h.pull, pa = hasPull ? (Date.now() - new Date(h.pull)) / 60000 : null, ta = h.tick ? (Date.now() - new Date(h.tick)) / 60000 : 999;
-    const at = hasPull ? new Date(h.pull).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) : '';
-    // red only when the loop itself has gone quiet (its heartbeat is over 30 min old); amber when the last good update is over 20 min old or pulls keep failing. A tick can run long while it waits its turn.
-    const lvl = ta > (sp === 'soc' ? 75 : 50) ? 2 : (hasPull && pa > (sp === 'soc' ? 48 : 20)) || h.fail >= 3 ? 1 : 0;
-    if (h.behind >= 3 && h.live_n && h.behind / h.live_n > 0.1 && worst < 1) { worst = 1; msg = (SPORT[sp] || sp) + ': ' + h.behind + ' of ' + h.live_n + ' live contests are behind (oldest ' + h.worst + ' min). Refreshing.'; }
-    if (lvl > worst) { worst = lvl; msg = (SPORT[sp] || sp) + (lvl === 2 ? ': updates have stopped' + (hasPull ? '. Showing data from ' + at + '.' : '.') : ': updates are delayed. Showing data from ' + at + ' (' + Math.round(pa) + ' min ago).'); } });
-  b.hidden = !worst; b.className = worst === 2 ? 'red' : 'amber'; b.textContent = msg;
+    const pa = h.pull ? Math.round((Date.now() - new Date(h.pull)) / 60000) : null, ta = h.tick ? (Date.now() - new Date(h.tick)) / 60000 : 999;
+    const late = pa != null && pa > (sp === 'soc' ? 48 : sp === 'nba' || sp === 'nhl' ? 30 : 20);   // each sport's own pull spacing
+    const stopped = ta > (sp === 'soc' ? 75 : 50), failing = h.fail >= 3, name = SPORT[sp] || sp.toUpperCase();   // a tick can run long while it waits its turn
+    const behind = h.behind >= 3 && h.live_n && h.behind / h.live_n > 0.1;
+    if (!stopped && !failing && !late && !behind) return;
+    const why = stopped ? 'updates have stopped' : failing ? 'DraftKings pulls are failing' : 'pulls delayed';
+    const what = !stopped && !failing && !late ? ': ' + h.behind + ' of ' + h.live_n + ' contests have scores up to ' + h.worst + ' min old' : pa != null ? ' scores ' + pa + ' min old' : ' scores are old';
+    msg.push(name + what + ', ' + why + '.'); worst = Math.max(worst, stopped ? 2 : 1); });
+  b.hidden = !worst; b.className = worst === 2 ? 'red' : 'amber'; b.textContent = msg.join(' ');
 }
 function stamp() {
   if (!META) return; banner(); const b = new Date(META.built), age = (Date.now() - b) / 60000, chk = LASTCHECK ? Math.round((Date.now() - LASTCHECK) / 1000) : null;
