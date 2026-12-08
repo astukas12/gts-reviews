@@ -1,0 +1,73 @@
+/* gts_web_theme.css -- the Golden Ticket Sims app look for standalone web pages (8 Dec 2026).
+   Values from SimApp/www/gts_theme.css and app.R (notes: _ops/customer_losses/fieldmodel/APP_THEME.md). One shared file so these pages
+   can move into the sim app as tabs. Load it AFTER a page's own styles. */
+:root{
+  --gts-gold:#FFE500;--gts-gold-dark:#D4B000;--gts-gold-light:#FFF4B3;--gts-black:#000;
+  --gts-gray-900:#121212;--gts-gray-850:#1a1a1a;--gts-gray-800:#1e1e1e;--gts-gray-700:#2d2d2d;--gts-gray-600:#404040;
+  --gts-gray-400:#999;--gts-gray-200:#ccc;--gts-success:#4caf50;--gts-warning:#ff9800;--gts-error:#f44336;
+  --gts-radius-sm:4px;--gts-radius-md:8px;--gts-shadow-sm:0 2px 4px rgba(0,0,0,.3);
+  --gts-font:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+}
+body{font-family:var(--gts-font);font-size:14px;line-height:1.5;background:var(--gts-gray-900);color:#fff;-webkit-font-smoothing:antialiased}
+
+/* header: black bar, logo as the brand, gold rule */
+header.gts-top{display:flex;align-items:center;gap:14px;background:var(--gts-black);border-bottom:2px solid var(--gts-gold);margin:0 calc(50% - 50vw);padding:12px max(14px,calc(50vw - 550px))}
+header.gts-top img{width:64px;height:auto;border-radius:var(--gts-radius-sm);flex:none}
+header.gts-top h1{margin:0;font-size:20px;font-weight:600;color:#fff;line-height:1.25}
+header.gts-top .sub{color:var(--gts-gray-200);font-size:13px}
+
+/* inputs and buttons */
+input,select{background:var(--gts-gray-800)!important;border:1px solid var(--gts-gray-600)!important;border-radius:var(--gts-radius-sm)!important;color:#fff}
+input:focus,select:focus{border-color:var(--gts-gold)!important;outline:0;box-shadow:0 0 0 2px rgba(255,229,0,.2)}
+form button,.gts-btn{background:var(--gts-gold);color:#000;border:2px solid var(--gts-gold);border-radius:var(--gts-radius-sm);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.5px}
+form button:hover,.gts-btn:hover{background:var(--gts-gold-dark);border-color:var(--gts-gold-dark)}
+
+/* tabs, as the app's nav tabs */
+.seg{display:flex;gap:4px;margin:14px 0 12px;border-bottom:1px solid var(--gts-gray-600)}
+.seg button{flex:1;background:var(--gts-gray-700);color:var(--gts-gray-200);border:1px solid var(--gts-gray-600);border-bottom:0;border-radius:var(--gts-radius-sm) var(--gts-radius-sm) 0 0;padding:10px 4px;min-height:0;font-size:13.5px;font-weight:600}
+.seg button:hover{color:var(--gts-gold);border-color:var(--gts-gold);background:var(--gts-gray-600)}
+.seg button.on{background:var(--gts-gray-800);color:var(--gts-gold);border-color:var(--gts-gold)}
+
+/* boxes */
+.box{background:var(--gts-gray-800);border:1px solid var(--gts-gray-600);border-radius:var(--gts-radius-md);box-shadow:var(--gts-shadow-sm);margin:0 0 14px;overflow:hidden}
+.box-h{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--gts-gray-700);border-bottom:2px solid var(--gts-gold);padding:10px 14px}
+.box-t{color:var(--gts-gold);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;line-height:1.35;min-width:0}
+.box-h small{color:var(--gts-gray-400);font-size:11.5px;font-weight:500;white-space:nowrap}
+.box-b{padding:12px 14px}
+.card{background:var(--gts-gray-800);border:1px solid var(--gts-gray-600);border-radius:var(--gts-radius-md);box-shadow:var(--gts-shadow-sm)}
+.card>b:first-child{display:block;margin:-13px -13px 10px;padding:10px 14px;background:var(--gts-gray-700);border-bottom:2px solid var(--gts-gold);color:var(--gts-gold);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+details.card>summary{color:var(--gts-gold)}
+.lcd{background:var(--gts-gray-850);border:1px solid var(--gts-gray-600);border-radius:var(--gts-radius-md)}
+.tile{background:var(--gts-gray-800);border:1px solid var(--gts-gray-600);border-top:2px solid var(--gts-gold);border-radius:var(--gts-radius-md)}
+.tk{text-transform:uppercase;font-size:11px;font-weight:600;letter-spacing:.5px;color:var(--gts-gray-400)}
+.sport{color:var(--gts-gold)}
+
+/* tables: gold uppercase heads on a raised row, striped, gold hover */
+table th{background:var(--gts-gray-700);color:var(--gts-gold);border-bottom:2px solid var(--gts-gold)!important;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+table.st:not(.cards) tbody tr:nth-child(even)>td{background:var(--gts-gray-850)}
+table.st:not(.cards) tbody tr:hover>td{background:rgba(255,229,0,.15)}
+table.st.cards thead th{background:var(--gts-gray-700);border:1px solid var(--gts-gray-600)!important;border-radius:16px}
+.chip{background:var(--gts-gray-700)}
+a.dk{color:var(--gts-gold)}
+
+/* small charts */
+.tr-svg{display:block;width:100%;height:64px}
+.tr-svg path{fill:none;stroke-width:2.2;vector-effect:non-scaling-stroke}
+.tr-svg .me{stroke:var(--gts-gold)}.tr-svg .ln{stroke:#fff;stroke-width:1.5;stroke-dasharray:4 3;opacity:.65}
+.tr-svg .fill{fill:rgba(255,229,0,.12);stroke:none}
+.tr-key{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:var(--gts-gray-400);margin-top:3px}
+.tr-key i{display:inline-block;width:14px;height:2px;vertical-align:middle;margin-right:4px;background:var(--gts-gold)}
+.tr-key i.ln{background:#fff;opacity:.65}
+.tr-say{font-size:15px;font-weight:600;margin-bottom:6px}
+
+.needs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.needs span{background:var(--gts-gray-850);border:1px solid var(--gts-gray-600);border-radius:6px;padding:4px 10px;text-align:center;min-width:76px}
+.needs b{display:block;color:var(--gts-gold);font-size:15px;line-height:1.25}
+.needs small{display:block;color:var(--gts-gray-400);font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.ov-line{font-size:13px;margin:6px 0;color:var(--gts-gray-200)}.ov-line b{color:#fff}
+.ov-line.for b:first-child{color:var(--gts-success)}.ov-line.ag b:first-child{color:var(--gts-error)}
+.ov-more{display:inline-block;margin-top:6px;color:var(--gts-gold);font-size:12.5px;font-weight:600;cursor:pointer}
+.ov-status{font-size:16px;font-weight:600;margin-bottom:6px}
+
+#out a{color:var(--gts-gold)}
+html,body{overflow-x:clip}
