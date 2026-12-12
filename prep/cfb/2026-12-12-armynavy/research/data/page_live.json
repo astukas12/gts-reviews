@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "as_of": {
+      "slate_id": "2026-12-12-navy-army",
+      "window": "ARMYNAVY",
+      "sheet_file": "2026-12-12_CFB_ARMYNAVY.xlsx",
+      "sheet_md5": "8a56be4fd25d1dfc7b823f94b8cf5de5",
+      "sheet_modified": "2026-12-12 13:30 ET",
+      "lines_source": "Pinnacle 2026-12-12",
+      "lines_file": "market_2026-12-12_z1030_ARMYNAVY.rds",
+      "lines_pulled_at": "2026-12-12 10:30 ET",
+      "newer_market_pull_than_sheet": false,
+      "newest_market_file": "market_2026-12-12_z1030_ARMYNAVY.rds",
+      "props_file": "pinnacle_props_2026-12-12_z1322_ARMYNAVY.rds",
+      "props_pulled_at": "2026-12-12 13:22 ET",
+      "props_rows": 8,
+      "availability_file": "2026-12-12_CFB_ARMYNAVY_outs.csv",
+      "availability_pulled_at": "2026-12-12 13:30 ET",
+      "built_at": "2026-12-12 13:31 ET",
+      "footer": "Lines as of 2026-12-12 10:30 ET"
+    },
+    "rule": "Built by R/research_page_sync.R from the sheet workbook, the market and props files the build read, and the build's OUT list. No second source."
+  },
+  "games": [
+    {
+      "away": "NAVY",
+      "home": "ARMY",
+      "fav": "NAVY",
+      "dog": "ARMY",
+      "spread": 3,
+      "total": 39,
+      "label": "NAVY -3.0",
+      "implied": {
+        "NAVY": 21,
+        "ARMY": 18
+      },
+      "market_source": "Pinnacle 2026-12-12",
+      "fav_pass_yds": 96,
+      "dog_pass_yds": 63
+    }
+  ],
+  "teams": {
+    "NAVY": {
+      "props": {
+        "status": "posted",
+        "pull_time": "2026-12-12 13:22 ET",
+        "lines": [
+          {
+            "player": "Jackson Gutierrez",
+            "market": "Rushing Yards",
+            "line": 132.5,
+            "price": -116,
+            "price_under": -114,
+            "p_over": 0.502
+          },
+          {
+            "player": "Jackson Gutierrez",
+            "market": "Passing Yards",
+            "line": 90.5,
+            "price": -118,
+            "price_under": -112,
+            "p_over": 0.506
+          },
+          {
+            "player": "Jackson Gutierrez",
+            "market": "Touchdown Passes",
+            "line": 0.5,
+            "price": 104,
+            "price_under": -138,
+            "p_over": 0.458
+          },
+          {
+            "player": "Michael Barrow",
+            "market": "Rushing Yards",
+            "line": 34.5,
+            "price": -160,
+            "price_under": 120,
+            "p_over": 0.575
+          },
+          {
+            "player": "Vic Listorti",
+            "market": "Rushing Yards",
+            "line": 27.5,
+            "price": -114,
+            "price_under": -114,
+            "p_over": 0.5
+          }
+        ],
+        "source": "pinnacle_props_2026-12-12_z1322_ARMYNAVY.rds"
+      }
+    },
+    "ARMY": {
+      "props": {
+        "status": "posted",
+        "pull_time": "2026-12-12 13:22 ET",
+        "lines": [
+          {
+            "player": "Bryson Luter",
+            "market": "Rushing Yards",
+            "line": 28.5,
+            "price": -114,
+            "price_under": -114,
+            "p_over": 0.5
+          },
+          {
+            "player": "Cale Hellums",
+            "market": "Rushing Yards",
+            "line": 84.5,
+            "price": -114,
+            "price_under": -114,
+            "p_over": 0.5
+          },
+          {
+            "player": "Godspower Nwawuihe",
+            "market": "Rushing Yards",
+            "line": 66.5,
+            "price": -114,
+            "price_under": -114,
+            "p_over": 0.5
+          }
+        ],
+        "source": "pinnacle_props_2026-12-12_z1322_ARMYNAVY.rds"
+      }
+    }
+  },
+  "availability": {
+    "outs": [
+      {
+        "team": "ARMY",
+        "player": "Brady Mott",
+        "source": "DK status OUT (11 Dec)"
+      },
+      {
+        "team": "ARMY",
+        "player": "Josh Milhollin",
+        "source": "DK status OUT (11 Dec)"
+      },
+      {
+        "team": "NAVY",
+        "player": "Truman Brasfield",
+        "source": "Navy game notes 7 Dec: out for the Army game"
+      }
+    ],
+    "source": "2026-12-12_CFB_ARMYNAVY_outs.csv"
+  }
+}
