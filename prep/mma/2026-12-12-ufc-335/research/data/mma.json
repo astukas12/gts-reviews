@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-12 07:26 local",
+  "generated": "2026-12-12 14:38 local",
   "card": "card_wc.csv",
   "odds_file": "pinn_odds.csv",
   "sources": [
@@ -19,11 +19,11 @@
   "internal_only": true,
   "as_of": {
    "sheet_file": "UFC_Simulation_Input_12-12.xlsx",
-   "sheet_md5": "d989053e8bcae14a7a74d1fd8d694e5b",
-   "sheet_modified": "2026-12-12 07:25",
-   "sheet_built": "2026-12-12 07:24",
+   "sheet_md5": "9365ed328e73cb2b3e7879d4417fc71a",
+   "sheet_modified": "2026-12-12 14:04",
+   "sheet_built": "2026-12-12 14:04",
    "base_data": "base_data.json",
-   "built_at": "2026-12-12 07:26",
+   "built_at": "2026-12-12 14:38",
    "odds_books": [
     "Pinnacle"
    ],
@@ -3517,8 +3517,8 @@
    "event_date": "December 12, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Charles Oliveira": 0.5763,
-    "Diego Lopes": 0.4237
+    "Charles Oliveira": 0.5798,
+    "Diego Lopes": 0.4202
    }
   },
   {
@@ -3535,8 +3535,8 @@
    "event_date": "December 12, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Alex Pereira": 0.3891,
-    "Sergei Pavlovich": 0.6109
+    "Alex Pereira": 0.4,
+    "Sergei Pavlovich": 0.6
    }
   },
   {
@@ -3571,8 +3571,8 @@
    "event_date": "December 12, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "King Green": 0.6689,
-    "Jared Gordon": 0.3311
+    "King Green": 0.67,
+    "Jared Gordon": 0.33
    }
   },
   {
@@ -3589,8 +3589,8 @@
    "event_date": "December 12, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Damian Pinas": 0.8902,
-    "Chris Ewert": 0.1098
+    "Damian Pinas": 0.8729,
+    "Chris Ewert": 0.1271
    }
   },
   {
@@ -3607,8 +3607,8 @@
    "event_date": "December 12, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Kyler Phillips": 0.2907,
-    "Ethyn Ewing": 0.7093
+    "Kyler Phillips": 0.304,
+    "Ethyn Ewing": 0.696
    }
   },
   {
@@ -3625,8 +3625,8 @@
    "event_date": "December 12, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Chase Hooper": 0.3788,
-    "Chris Padilla": 0.6212
+    "Chase Hooper": 0.3937,
+    "Chris Padilla": 0.6063
    }
   },
   {
@@ -3643,8 +3643,8 @@
    "event_date": "December 12, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Chris Gutierrez": 0.2415,
-    "Cody Haddon": 0.7585
+    "Chris Gutierrez": 0.2288,
+    "Cody Haddon": 0.7712
    }
   },
   {
@@ -3661,8 +3661,8 @@
    "event_date": "December 12, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Quentin Pasley": 0.7475,
-    "Junior Tafa": 0.2525
+    "Quentin Pasley": 0.763,
+    "Junior Tafa": 0.237
    }
   },
   {
@@ -3679,8 +3679,8 @@
    "event_date": "December 12, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Jacqueline Cavalcanti": 0.4016,
-    "Michelle Montague": 0.5984
+    "Jacqueline Cavalcanti": 0.4049,
+    "Michelle Montague": 0.5951
    }
   },
   {
@@ -3697,8 +3697,8 @@
    "event_date": "December 12, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Malcolm Wellmaker": 0.5885,
-    "John Yannis": 0.4115
+    "Malcolm Wellmaker": 0.6,
+    "John Yannis": 0.4
    }
   },
   {
@@ -3715,8 +3715,8 @@
    "event_date": "December 12, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Angela Hill": 0.2817,
-    "Shanelle Dyer": 0.7183
+    "Angela Hill": 0.2786,
+    "Shanelle Dyer": 0.7214
    }
   },
   {
@@ -3733,8 +3733,8 @@
    "event_date": "December 12, 2026",
    "odds_source": "Pinnacle (moneyline de-vigged; round prices derived, de-vigged across the bout)",
    "win_prob": {
-    "Roque Conceicao": 0.6622,
-    "Nilson Rojas": 0.3378
+    "Roque Conceicao": 0.6564,
+    "Nilson Rojas": 0.3436
    }
   }
  ],
@@ -4030,16 +4030,16 @@
    },
    "flags": [],
    "odds": {
-    "ml_american": -136.0,
-    "win_prob": 0.5763,
+    "ml_american": -138.0,
+    "win_prob": 0.5798,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1423,
-     "R2": 0.1061,
-     "R3": 0.0671,
-     "R4": 0.0406,
-     "R5": 0.0387,
-     "Decision": 0.1814
+     "R1": 0.1431,
+     "R2": 0.1067,
+     "R3": 0.065,
+     "R4": 0.0433,
+     "R5": 0.0368,
+     "Decision": 0.1849
     },
     "rounds": 5,
     "source": "sheet Fights tab"
@@ -4398,10 +4398,10 @@
     }
    },
    "method_odds": {
-    "ko": 0.181,
-    "sub": 0.1964,
-    "decision": 0.1846,
-    "win": 0.5621
+    "ko": 0.1871,
+    "sub": 0.1951,
+    "decision": 0.1834,
+    "win": 0.5656
    }
   },
   "Diego Lopes": {
@@ -4697,16 +4697,16 @@
     "notebook: division change: last fought at Featherweight"
    ],
    "odds": {
-    "ml_american": 136.0,
-    "win_prob": 0.4237,
+    "ml_american": 138.0,
+    "win_prob": 0.4202,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1123,
-     "R2": 0.0839,
-     "R3": 0.0531,
-     "R4": 0.0321,
-     "R5": 0.0306,
-     "Decision": 0.1118
+     "R1": 0.1115,
+     "R2": 0.0832,
+     "R3": 0.0507,
+     "R4": 0.0338,
+     "R5": 0.0287,
+     "Decision": 0.1123
     },
     "rounds": 5,
     "source": "sheet Fights tab"
@@ -5053,10 +5053,10 @@
     }
    },
    "method_odds": {
-    "ko": 0.2164,
-    "sub": 0.1108,
-    "decision": 0.1108,
-    "win": 0.4379
+    "ko": 0.2144,
+    "sub": 0.11,
+    "decision": 0.11,
+    "win": 0.4344
    }
   },
   "Alex Pereira": {
@@ -5352,16 +5352,16 @@
     "notebook: coming off a KO/TKO loss"
    ],
    "odds": {
-    "ml_american": 157.0,
-    "win_prob": 0.3891,
+    "ml_american": 150.0,
+    "win_prob": 0.4,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1471,
-     "R2": 0.0906,
-     "R3": 0.035,
-     "R4": 0.0205,
-     "R5": 0.0151,
-     "Decision": 0.0808
+     "R1": 0.1481,
+     "R2": 0.0934,
+     "R3": 0.0388,
+     "R4": 0.021,
+     "R5": 0.015,
+     "Decision": 0.0836
     },
     "rounds": 5,
     "source": "sheet Fights tab"
@@ -5720,10 +5720,10 @@
     }
    },
    "method_odds": {
-    "ko": 0.2579,
-    "sub": 0.0409,
-    "decision": 0.0945,
-    "win": 0.3933
+    "ko": 0.2601,
+    "sub": 0.0413,
+    "decision": 0.0953,
+    "win": 0.3967
    }
   },
   "Sergei Pavlovich": {
@@ -6020,16 +6020,16 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -157.0,
-    "win_prob": 0.6109,
+    "ml_american": -150.0,
+    "win_prob": 0.6,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.2474,
-     "R2": 0.1524,
-     "R3": 0.0589,
-     "R4": 0.0344,
-     "R5": 0.0254,
-     "Decision": 0.0923
+     "R1": 0.238,
+     "R2": 0.1502,
+     "R3": 0.0624,
+     "R4": 0.0338,
+     "R5": 0.0242,
+     "Decision": 0.0914
     },
     "rounds": 5,
     "source": "sheet Fights tab"
@@ -6376,10 +6376,10 @@
     }
    },
    "method_odds": {
-    "ko": 0.461,
-    "sub": 0.0409,
-    "decision": 0.1048,
-    "win": 0.6067
+    "ko": 0.4564,
+    "sub": 0.0413,
+    "decision": 0.1057,
+    "win": 0.6033
    }
   },
   "Brandon Moreno": {
@@ -6633,10 +6633,10 @@
     "win_prob": 0.6805,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0749,
-     "R2": 0.0535,
-     "R3": 0.0442,
-     "Decision": 0.5079
+     "R1": 0.0764,
+     "R2": 0.0541,
+     "R3": 0.0434,
+     "Decision": 0.5066
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -6965,10 +6965,10 @@
     }
    },
    "method_odds": {
-    "ko": 0.1158,
-    "sub": 0.0881,
-    "decision": 0.4618,
-    "win": 0.6657
+    "ko": 0.1161,
+    "sub": 0.0883,
+    "decision": 0.4603,
+    "win": 0.6648
    }
   },
   "Charles Johnson": {
@@ -7224,10 +7224,10 @@
     "win_prob": 0.3195,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0447,
-     "R2": 0.0319,
-     "R3": 0.0263,
-     "Decision": 0.2166
+     "R1": 0.0443,
+     "R2": 0.0314,
+     "R3": 0.0252,
+     "Decision": 0.2187
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -7592,10 +7592,10 @@
     }
    },
    "method_odds": {
-    "ko": 0.0838,
-    "sub": 0.0444,
-    "decision": 0.2061,
-    "win": 0.3343
+    "ko": 0.0841,
+    "sub": 0.0446,
+    "decision": 0.2066,
+    "win": 0.3352
    }
   },
   "King Green": {
@@ -7848,14 +7848,14 @@
     "notebook: coming off a KO/TKO loss"
    ],
    "odds": {
-    "ml_american": -202.0,
-    "win_prob": 0.6689,
+    "ml_american": -203.0,
+    "win_prob": 0.67,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1729,
-     "R2": 0.1321,
-     "R3": 0.093,
-     "Decision": 0.2709
+     "R1": 0.1742,
+     "R2": 0.1329,
+     "R3": 0.0913,
+     "Decision": 0.2716
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -8475,14 +8475,14 @@
     "notebook: division change: last fought at Lightweight"
    ],
    "odds": {
-    "ml_american": 202.0,
-    "win_prob": 0.3311,
+    "ml_american": 203.0,
+    "win_prob": 0.33,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0814,
-     "R2": 0.0623,
-     "R3": 0.0438,
-     "Decision": 0.1436
+     "R1": 0.0818,
+     "R2": 0.0624,
+     "R3": 0.0429,
+     "Decision": 0.143
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -9051,14 +9051,14 @@
     "notebook: grapple override set: Low"
    ],
    "odds": {
-    "ml_american": -811.0,
-    "win_prob": 0.8902,
+    "ml_american": -687.0,
+    "win_prob": 0.8729,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.5988,
-     "R2": 0.1658,
-     "R3": 0.0439,
-     "Decision": 0.0818
+     "R1": 0.5868,
+     "R2": 0.163,
+     "R3": 0.0421,
+     "Decision": 0.0811
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -9199,10 +9199,10 @@
     }
    },
    "method_odds": {
-    "ko": 0.673,
-    "sub": 0.0989,
-    "decision": 0.0719,
-    "win": 0.8438
+    "ko": 0.6709,
+    "sub": 0.0995,
+    "decision": 0.0724,
+    "win": 0.8428
    }
   },
   "Chris Ewert": {
@@ -9393,14 +9393,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": 811.0,
-    "win_prob": 0.1098,
+    "ml_american": 687.0,
+    "win_prob": 0.1271,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.056,
-     "R2": 0.0155,
-     "R3": 0.0041,
-     "Decision": 0.0342
+     "R1": 0.0648,
+     "R2": 0.018,
+     "R3": 0.0047,
+     "Decision": 0.0396
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -9436,10 +9436,10 @@
     }
    },
    "method_odds": {
-    "ko": 0.0767,
-    "sub": 0.0411,
-    "decision": 0.0383,
-    "win": 0.1562
+    "ko": 0.0772,
+    "sub": 0.0414,
+    "decision": 0.0386,
+    "win": 0.1572
    }
   },
   "Kyler Phillips": {
@@ -9689,14 +9689,14 @@
    },
    "flags": [],
    "odds": {
-    "ml_american": 244.0,
-    "win_prob": 0.2907,
+    "ml_american": 229.0,
+    "win_prob": 0.304,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0505,
-     "R2": 0.038,
-     "R3": 0.0206,
-     "Decision": 0.1816
+     "R1": 0.0533,
+     "R2": 0.0399,
+     "R3": 0.0209,
+     "Decision": 0.1899
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -10285,14 +10285,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -244.0,
-    "win_prob": 0.7093,
+    "ml_american": -229.0,
+    "win_prob": 0.696,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1292,
-     "R2": 0.0972,
-     "R3": 0.0527,
-     "Decision": 0.4302
+     "R1": 0.128,
+     "R2": 0.0958,
+     "R3": 0.0502,
+     "Decision": 0.4221
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -10654,14 +10654,14 @@
    },
    "flags": [],
    "odds": {
-    "ml_american": 164.0,
-    "win_prob": 0.3788,
+    "ml_american": 154.0,
+    "win_prob": 0.3937,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1254,
-     "R2": 0.074,
-     "R3": 0.0436,
-     "Decision": 0.1358
+     "R1": 0.1303,
+     "R2": 0.0769,
+     "R3": 0.0443,
+     "Decision": 0.1422
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -11274,14 +11274,14 @@
    },
    "flags": [],
    "odds": {
-    "ml_american": -164.0,
-    "win_prob": 0.6212,
+    "ml_american": -154.0,
+    "win_prob": 0.6063,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.2072,
-     "R2": 0.1224,
-     "R3": 0.0722,
-     "Decision": 0.2195
+     "R1": 0.2023,
+     "R2": 0.1195,
+     "R3": 0.0688,
+     "Decision": 0.2157
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -11738,14 +11738,14 @@
     "notebook: decision-win median at division percentile 24 (outside the middle half, 25-75)"
    ],
    "odds": {
-    "ml_american": 314.0,
-    "win_prob": 0.2415,
+    "ml_american": 337.0,
+    "win_prob": 0.2288,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0421,
-     "R2": 0.0342,
-     "R3": 0.0198,
-     "Decision": 0.1455
+     "R1": 0.0398,
+     "R2": 0.0319,
+     "R3": 0.018,
+     "Decision": 0.1392
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -12239,57 +12239,57 @@
      {
       "outcome": "QuickWin_R1",
       "side": "win",
-      "p5": 1.9,
-      "p10": 4.0,
-      "p25": 10.1,
-      "p50": 12.2,
-      "p75": 14.3,
-      "p90": 16.4,
-      "p95": 21.3
+      "p5": 2.0,
+      "p10": 4.2,
+      "p25": 10.8,
+      "p50": 13.1,
+      "p75": 15.3,
+      "p90": 17.6,
+      "p95": 22.8
      },
      {
       "outcome": "R1",
       "side": "win",
-      "p5": 5.4,
-      "p10": 7.8,
-      "p25": 13.8,
-      "p50": 18.8,
-      "p75": 25.1,
-      "p90": 33.0,
-      "p95": 37.9
+      "p5": 5.7,
+      "p10": 8.3,
+      "p25": 14.8,
+      "p50": 20.2,
+      "p75": 26.9,
+      "p90": 35.3,
+      "p95": 40.5
      },
      {
       "outcome": "R2",
       "side": "win",
-      "p5": 18.1,
-      "p10": 21.6,
-      "p25": 27.7,
-      "p50": 37.4,
-      "p75": 46.7,
-      "p90": 58.4,
-      "p95": 64.8
+      "p5": 19.4,
+      "p10": 23.1,
+      "p25": 29.6,
+      "p50": 40.0,
+      "p75": 49.9,
+      "p90": 62.5,
+      "p95": 69.4
      },
      {
       "outcome": "R3",
       "side": "win",
-      "p5": 27.3,
-      "p10": 31.8,
-      "p25": 43.0,
-      "p50": 54.6,
-      "p75": 69.1,
-      "p90": 84.0,
-      "p95": 92.3
+      "p5": 29.2,
+      "p10": 34.0,
+      "p25": 46.0,
+      "p50": 58.4,
+      "p75": 73.9,
+      "p90": 89.8,
+      "p95": 98.8
      },
      {
       "outcome": "Decision_R3",
       "side": "win",
-      "p5": 28.5,
-      "p10": 33.6,
-      "p25": 42.0,
-      "p50": 53.7,
-      "p75": 67.6,
-      "p90": 81.6,
-      "p95": 90.5
+      "p5": 30.5,
+      "p10": 36.0,
+      "p25": 45.0,
+      "p50": 57.5,
+      "p75": 72.3,
+      "p90": 87.3,
+      "p95": 96.9
      }
     ],
     "ufc_fights_used": 2.0,
@@ -12328,14 +12328,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -314.0,
-    "win_prob": 0.7585,
+    "ml_american": -337.0,
+    "win_prob": 0.7712,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1425,
-     "R2": 0.1156,
-     "R3": 0.0668,
-     "Decision": 0.4336
+     "R1": 0.1473,
+     "R2": 0.118,
+     "R3": 0.0666,
+     "Decision": 0.4393
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -12381,11 +12381,11 @@
      "takedowns": 2,
      "control_sec": 330,
      "expected": {
-      "p5": 18.1,
-      "p25": 27.7,
-      "p50": 37.4,
-      "p75": 46.7,
-      "p95": 64.8
+      "p5": 19.4,
+      "p25": 29.6,
+      "p50": 40.0,
+      "p75": 49.9,
+      "p95": 69.4
      },
      "division_range": {
       "p5": 16.64,
@@ -12413,11 +12413,11 @@
      "takedowns": 2,
      "control_sec": 91,
      "expected": {
-      "p5": 28.5,
-      "p25": 42.0,
-      "p50": 53.7,
-      "p75": 67.6,
-      "p95": 90.5
+      "p5": 30.5,
+      "p25": 45.0,
+      "p50": 57.5,
+      "p75": 72.3,
+      "p95": 96.9
      },
      "division_range": {
       "p5": 25.23,
@@ -12638,14 +12638,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -296.0,
-    "win_prob": 0.7475,
+    "ml_american": -322.0,
+    "win_prob": 0.763,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.4485,
-     "R2": 0.1833,
-     "R3": 0.032,
-     "Decision": 0.0836
+     "R1": 0.4564,
+     "R2": 0.1887,
+     "R3": 0.0314,
+     "Decision": 0.0866
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -12934,14 +12934,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": 296.0,
-    "win_prob": 0.2525,
+    "ml_american": 322.0,
+    "win_prob": 0.237,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1356,
-     "R2": 0.0555,
-     "R3": 0.0097,
-     "Decision": 0.0517
+     "R1": 0.1267,
+     "R2": 0.0524,
+     "R3": 0.0087,
+     "Decision": 0.0491
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -13525,14 +13525,14 @@
     "notebook: decision-win median at division percentile 15 (outside the middle half, 25-75)"
    ],
    "odds": {
-    "ml_american": 149.0,
-    "win_prob": 0.4016,
+    "ml_american": 147.0,
+    "win_prob": 0.4049,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0377,
-     "R2": 0.0305,
-     "R3": 0.0239,
-     "Decision": 0.3095
+     "R1": 0.0382,
+     "R2": 0.031,
+     "R3": 0.0232,
+     "Decision": 0.3125
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -13943,13 +13943,13 @@
      {
       "outcome": "Decision_R3",
       "side": "win",
-      "p5": 26.0,
-      "p10": 30.7,
-      "p25": 38.4,
-      "p50": 49.1,
-      "p75": 61.8,
-      "p90": 74.7,
-      "p95": 82.8
+      "p5": 28.7,
+      "p10": 33.8,
+      "p25": 42.2,
+      "p50": 54.0,
+      "p75": 68.0,
+      "p90": 82.1,
+      "p95": 91.1
      }
     ],
     "ufc_fights_used": 2.0,
@@ -13988,14 +13988,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -149.0,
-    "win_prob": 0.5984,
+    "ml_american": -147.0,
+    "win_prob": 0.5951,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1089,
-     "R2": 0.0883,
-     "R3": 0.0691,
-     "Decision": 0.3321
+     "R1": 0.1091,
+     "R2": 0.0885,
+     "R3": 0.0662,
+     "Decision": 0.3313
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -14041,11 +14041,11 @@
      "takedowns": 2,
      "control_sec": 614,
      "expected": {
-      "p5": 26.0,
-      "p25": 38.4,
-      "p50": 49.1,
-      "p75": 61.8,
-      "p95": 82.8
+      "p5": 28.7,
+      "p25": 42.2,
+      "p50": 54.0,
+      "p75": 68.0,
+      "p95": 91.1
      },
      "division_range": {
       "p5": 29.64,
@@ -14073,11 +14073,11 @@
      "takedowns": 5,
      "control_sec": 643,
      "expected": {
-      "p5": 26.0,
-      "p25": 38.4,
-      "p50": 49.1,
-      "p75": 61.8,
-      "p95": 82.8
+      "p5": 28.7,
+      "p25": 42.2,
+      "p50": 54.0,
+      "p75": 68.0,
+      "p95": 91.1
      },
      "division_range": {
       "p5": 29.64,
@@ -14357,14 +14357,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -143.0,
-    "win_prob": 0.5885,
+    "ml_american": -150.0,
+    "win_prob": 0.6,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1645,
-     "R2": 0.1195,
-     "R3": 0.0692,
-     "Decision": 0.2353
+     "R1": 0.1681,
+     "R2": 0.1191,
+     "R3": 0.07,
+     "Decision": 0.2428
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -14805,14 +14805,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": 143.0,
-    "win_prob": 0.4115,
+    "ml_american": 150.0,
+    "win_prob": 0.4,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1001,
-     "R2": 0.0727,
-     "R3": 0.0421,
-     "Decision": 0.1966
+     "R1": 0.0994,
+     "R2": 0.0704,
+     "R3": 0.0413,
+     "Decision": 0.1889
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -15110,13 +15110,13 @@
      {
       "outcome": "Decision_R3",
       "side": "win",
-      "p5": 24.6,
-      "p10": 29.1,
-      "p25": 36.4,
-      "p50": 46.5,
-      "p75": 58.6,
-      "p90": 70.7,
-      "p95": 78.5
+      "p5": 27.6,
+      "p10": 32.6,
+      "p25": 40.7,
+      "p50": 52.1,
+      "p75": 65.6,
+      "p90": 79.2,
+      "p95": 87.9
      },
      {
       "outcome": "QuickWin_R1",
@@ -15206,14 +15206,14 @@
    },
    "flags": [],
    "odds": {
-    "ml_american": 255.0,
-    "win_prob": 0.2817,
+    "ml_american": 259.0,
+    "win_prob": 0.2786,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0268,
-     "R2": 0.021,
-     "R3": 0.0144,
-     "Decision": 0.2195
+     "R1": 0.0274,
+     "R2": 0.0215,
+     "R3": 0.0151,
+     "Decision": 0.2145
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -15259,11 +15259,11 @@
      "takedowns": 1,
      "control_sec": 126,
      "expected": {
-      "p5": 24.6,
-      "p25": 36.4,
-      "p50": 46.5,
-      "p75": 58.6,
-      "p95": 78.5
+      "p5": 27.6,
+      "p25": 40.7,
+      "p50": 52.1,
+      "p75": 65.6,
+      "p95": 87.9
      },
      "division_range": {
       "p5": 30.57,
@@ -15355,11 +15355,11 @@
      "takedowns": 2,
      "control_sec": 271,
      "expected": {
-      "p5": 24.6,
-      "p25": 36.4,
-      "p50": 46.5,
-      "p75": 58.6,
-      "p95": 78.5
+      "p5": 27.6,
+      "p25": 40.7,
+      "p50": 52.1,
+      "p75": 65.6,
+      "p95": 87.9
      },
      "division_range": {
       "p5": 30.57,
@@ -15451,11 +15451,11 @@
      "takedowns": 5,
      "control_sec": 483,
      "expected": {
-      "p5": 24.6,
-      "p25": 36.4,
-      "p50": 46.5,
-      "p75": 58.6,
-      "p95": 78.5
+      "p5": 27.6,
+      "p25": 40.7,
+      "p50": 52.1,
+      "p75": 65.6,
+      "p95": 87.9
      },
      "division_range": {
       "p5": 30.57,
@@ -15509,11 +15509,11 @@
      "takedowns": 0,
      "control_sec": 0,
      "expected": {
-      "p5": 24.6,
-      "p25": 36.4,
-      "p50": 46.5,
-      "p75": 58.6,
-      "p95": 78.5
+      "p5": 27.6,
+      "p25": 40.7,
+      "p50": 52.1,
+      "p75": 65.6,
+      "p95": 87.9
      },
      "division_range": {
       "p5": 30.57,
@@ -15541,11 +15541,11 @@
      "takedowns": 1,
      "control_sec": 36,
      "expected": {
-      "p5": 24.6,
-      "p25": 36.4,
-      "p50": 46.5,
-      "p75": 58.6,
-      "p95": 78.5
+      "p5": 27.6,
+      "p25": 40.7,
+      "p50": 52.1,
+      "p75": 65.6,
+      "p95": 87.9
      },
      "division_range": {
       "p5": 28.86,
@@ -15796,14 +15796,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -255.0,
-    "win_prob": 0.7183,
+    "ml_american": -259.0,
+    "win_prob": 0.7214,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0959,
-     "R2": 0.0754,
-     "R3": 0.0516,
-     "Decision": 0.4955
+     "R1": 0.0948,
+     "R2": 0.0746,
+     "R3": 0.0524,
+     "Decision": 0.4996
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -16114,14 +16114,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": -196.0,
-    "win_prob": 0.6622,
+    "ml_american": -191.0,
+    "win_prob": 0.6564,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.1854,
-     "R2": 0.1583,
-     "R3": 0.067,
-     "Decision": 0.2515
+     "R1": 0.1857,
+     "R2": 0.1585,
+     "R3": 0.0672,
+     "Decision": 0.2449
     },
     "rounds": 3,
     "source": "sheet Fights tab"
@@ -16379,14 +16379,14 @@
     "notebook: no grapple override yet: research pedigree before the build"
    ],
    "odds": {
-    "ml_american": 196.0,
-    "win_prob": 0.3378,
+    "ml_american": 191.0,
+    "win_prob": 0.3436,
     "outcome_odds": {},
     "outcome_prob": {
-     "R1": 0.0938,
-     "R2": 0.0801,
-     "R3": 0.0339,
-     "Decision": 0.13
+     "R1": 0.0933,
+     "R2": 0.0798,
+     "R3": 0.0338,
+     "Decision": 0.1368
     },
     "rounds": 3,
     "source": "sheet Fights tab"
