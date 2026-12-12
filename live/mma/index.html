@@ -1,4 +1,5 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>UFC Live Sweat</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
@@ -80,7 +81,7 @@ select,input{font-size:13.5px}
   <span class="pill">Pre-lock odds · updates after every fight</span>
  </header>
  <div class="bar">
-  <div role="group" aria-label="View" style="display:flex;gap:6px"><button class="vbtn" data-v="field" aria-pressed="true">Browse a contest</button><button class="vbtn" data-v="all" aria-pressed="false">My contests</button><button class="vbtn" data-v="one" aria-pressed="false">My entries in one contest</button><button class="vbtn" data-v="tbl" aria-pressed="false">Standings</button><button class="vbtn" data-v="expo" aria-pressed="false">Exposure</button><button class="vbtn" data-v="combo" aria-pressed="false">Combos</button><button class="vbtn" data-v="dupe" aria-pressed="false">Dupes</button></div>
+  <div role="group" aria-label="View" style="display:flex;flex-wrap:wrap;gap:6px"><button class="vbtn" data-v="field" aria-pressed="true">Browse a contest</button><button class="vbtn" data-v="all" aria-pressed="false">My contests</button><button class="vbtn" data-v="one" aria-pressed="false">My entries in one contest</button><button class="vbtn" data-v="tbl" aria-pressed="false">Standings</button><button class="vbtn" data-v="expo" aria-pressed="false">Exposure</button><button class="vbtn" data-v="combo" aria-pressed="false">Combos</button><button class="vbtn" data-v="dupe" aria-pressed="false">Dupes</button></div>
   <div><label for="user">DK username</label><input id="user" list="ulist" autocomplete="off" style="font:inherit;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;width:220px"><datalist id="ulist"></datalist></div>
   <div id="fpick" hidden style="display:flex;gap:10px;flex-wrap:wrap"><div><label for="fcontest">Contest</label><select id="fcontest"></select></div><div><label for="fsort">Rank by</label><select id="fsort"><option value="ev">Expected payout</option><option value="score">Current score</option></select></div></div>
   <div id="pick" hidden style="display:flex;gap:10px;flex-wrap:wrap"><div><label for="contest">Contest</label><select id="contest"></select></div><div><label for="entry">Chart entry</label><select id="entry"></select></div></div>
