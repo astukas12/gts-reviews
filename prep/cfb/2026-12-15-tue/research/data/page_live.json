@@ -4,8 +4,8 @@
       "slate_id": "2026-12-15-tue",
       "window": "TUE",
       "sheet_file": "2026-12-15_CFB_TUE.xlsx",
-      "sheet_md5": "0c3ac7948fdcfe4d2196c7cd01a5ed67",
-      "sheet_modified": "2026-12-15 14:31 ET",
+      "sheet_md5": "cde39ac09960e1a2e2060c76619dad7f",
+      "sheet_modified": "2026-12-15 14:56 ET",
       "lines_source": "Pinnacle 2026-12-15",
       "lines_file": "market_2026-12-15_1431_TUE.rds",
       "lines_pulled_at": "2026-12-15 14:30 ET",
@@ -15,8 +15,8 @@
       "props_pulled_at": "2026-12-14 12:57 ET",
       "props_rows": 0,
       "availability_file": "2026-12-15_CFB_TUE_outs.csv",
-      "availability_pulled_at": "2026-12-15 14:31 ET",
-      "built_at": "2026-12-15 14:33 ET",
+      "availability_pulled_at": "2026-12-15 14:56 ET",
+      "built_at": "2026-12-15 14:57 ET",
       "footer": "Lines as of 2026-12-15 14:30 ET"
     },
     "rule": "Built by R/research_page_sync.R from the sheet workbook, the market and props files the build read, and the build's OUT list. No second source."
