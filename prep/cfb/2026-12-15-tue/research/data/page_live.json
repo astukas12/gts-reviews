@@ -4,20 +4,20 @@
       "slate_id": "2026-12-15-tue",
       "window": "TUE",
       "sheet_file": "2026-12-15_CFB_TUE.xlsx",
-      "sheet_md5": "cde39ac09960e1a2e2060c76619dad7f",
-      "sheet_modified": "2026-12-15 14:56 ET",
+      "sheet_md5": "3cf438dae5cef7c1ee8521217c4937cc",
+      "sheet_modified": "2026-12-15 16:41 ET",
       "lines_source": "Pinnacle 2026-12-15",
-      "lines_file": "market_2026-12-15_1431_TUE.rds",
-      "lines_pulled_at": "2026-12-15 14:30 ET",
+      "lines_file": "market_2026-12-15_1605_TUE.rds",
+      "lines_pulled_at": "2026-12-15 16:06 ET",
       "newer_market_pull_than_sheet": false,
-      "newest_market_file": "market_2026-12-15_1431_TUE.rds",
-      "props_file": "pinnacle_props_2026-12-15_1257_TUE.rds",
-      "props_pulled_at": "2026-12-14 12:57 ET",
+      "newest_market_file": "market_2026-12-15_1605_TUE.rds",
+      "props_file": "pinnacle_props_2026-12-15_1605_TUE.rds",
+      "props_pulled_at": "2026-12-15 16:06 ET",
       "props_rows": 0,
       "availability_file": "2026-12-15_CFB_TUE_outs.csv",
-      "availability_pulled_at": "2026-12-15 14:56 ET",
-      "built_at": "2026-12-15 14:57 ET",
-      "footer": "Lines as of 2026-12-15 14:30 ET"
+      "availability_pulled_at": "2026-12-15 16:41 ET",
+      "built_at": "2026-12-15 16:41 ET",
+      "footer": "Lines as of 2026-12-15 16:06 ET"
     },
     "rule": "Built by R/research_page_sync.R from the sheet workbook, the market and props files the build read, and the build's OUT list. No second source."
   },
@@ -59,33 +59,33 @@
     "KENNS": {
       "props": {
         "status": "none posted",
-        "pull_time": "2026-12-14 12:57 ET",
+        "pull_time": "2026-12-15 16:06 ET",
         "lines": null,
-        "source": "pinnacle_props_2026-12-15_1257_TUE.rds"
+        "source": "pinnacle_props_2026-12-15_1605_TUE.rds"
       }
     },
     "BUFF": {
       "props": {
         "status": "none posted",
-        "pull_time": "2026-12-14 12:57 ET",
+        "pull_time": "2026-12-15 16:06 ET",
         "lines": null,
-        "source": "pinnacle_props_2026-12-15_1257_TUE.rds"
+        "source": "pinnacle_props_2026-12-15_1605_TUE.rds"
       }
     },
     "TLSA": {
       "props": {
         "status": "none posted",
-        "pull_time": "2026-12-14 12:57 ET",
+        "pull_time": "2026-12-15 16:06 ET",
         "lines": null,
-        "source": "pinnacle_props_2026-12-15_1257_TUE.rds"
+        "source": "pinnacle_props_2026-12-15_1605_TUE.rds"
       }
     },
     "UNT": {
       "props": {
         "status": "none posted",
-        "pull_time": "2026-12-14 12:57 ET",
+        "pull_time": "2026-12-15 16:06 ET",
         "lines": null,
-        "source": "pinnacle_props_2026-12-15_1257_TUE.rds"
+        "source": "pinnacle_props_2026-12-15_1605_TUE.rds"
       }
     }
   },
@@ -94,6 +94,11 @@
       {
         "team": "UNT",
         "player": "Chaston Ditta",
+        "source": "DK status OUT (13 Dec)"
+      },
+      {
+        "team": "TLSA",
+        "player": "Baylor Hayes",
         "source": "DK status OUT (13 Dec)"
       },
       {
@@ -110,11 +115,6 @@
         "team": "UNT",
         "player": "Brec Long",
         "source": "DK status OUT (13 Dec)"
-      },
-      {
-        "team": "TLSA",
-        "player": "Baylor Hayes",
-        "source": "bowl status: Confirmed"
       },
       {
         "team": "KENNS",
