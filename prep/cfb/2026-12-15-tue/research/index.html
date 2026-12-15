@@ -175,6 +175,19 @@ details.data>summary small{display:block;text-transform:none;letter-spacing:0;fo
 .tab{background:var(--panel);min-width:150px}
 @media(min-width:1000px){.sec3 .nts{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.nt{break-inside:avoid}}
 @media(max-width:560px){.lines{grid-template-columns:1fr 1fr}.lines .stat:last-child{grid-column:1/-1}}
+
+.nb{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:6px}
+.nb>li{border-left:3px solid var(--tc);padding:2px 0 2px 10px;font-size:14px;line-height:1.4}
+.nb .src{display:block;font-size:11px;color:var(--mute);margin-top:1px}
+details.mo>summary{display:inline;cursor:pointer;color:var(--gold);font-size:12px;font-weight:600;margin-left:6px;list-style:none}
+details.mo>summary::-webkit-details-marker{display:none}
+details.mo[open]>summary{display:block;margin:4px 0}
+details.mo{display:inline;font-size:13px;color:var(--mute)}
+.blk>p,.blk>.leg+.leg,.tag{display:none}
+.blk>p{display:none}
+.gfx{margin-top:6px}.gfx .blk{margin-bottom:16px}
+.sec3.team .gfx{display:block}
+.tb{max-width:640px}.pt{max-width:760px}
 </style>
 
 <div class="hero"><div class="hin"><img src="mark.png" alt="Golden Ticket Sims" width="76" height="76"><div><div class="hb">Golden Ticket Sims</div><h1>Bowl Research · Tue 15 Dec 2026</h1><div class="asof" id="asof"></div><div class="hs">For each team: Situation, Offense, Roles, vs ETR and lines, Open items. The data behind every call sits under it.</div></div></div></div>
@@ -282,25 +295,25 @@ function dataView(t){
  (R.official_starters_not_in_our_list||[]).forEach(x=>{est+=`<div class="flag">School chart has ${x.name} (${x.group} #${x.official_rank}), but he has little or no charted usage in our data.</div>`});
  const ab=AB[t[1]]||t[1],LV=D.live||{},lt=(LV.teams||{})[ab],av=R.availability,flags=((av.dk_status_live&&av.dk_status_live.length?av.dk_status_live:av.dk_status_flags)||[]).slice(),pr=(lt&&lt.props)||R.props,news=av.news_items||[];((LV.availability||{}).outs||[]).filter(o=>o.team===ab&&!flags.some(f=>(f.name||f.player)===o.player)).forEach(o=>flags.push({name:o.player,pos:'',status:'OUT'}));
  const mg=(()=>{const o=Object.values(missBy);return o})();
- return `<section class="team">
- <div class="blk"><h3>Results and team stats<span class="tag">feeds team total, pass rate</span></h3><p>How ${t[0]} has played in 2026: score, yards split by run and pass, and who threw. QB changes and splits are inferred from pass attempts.</p>
+ const B={};
+ B.results=` <div class="blk"><h3>Results and team stats<span class="tag">feeds team total, pass rate</span></h3><p>How ${t[0]} has played in 2026: score, yards split by run and pass, and who threw. QB changes and splits are inferred from pass attempts.</p>
  <div class="leg"><span><s style="background:${tc}"></s>Rush yards and carries</span><span><s style="background:var(--gold)"></s>Pass yards and completions/attempts</span></div>${rows}
- <div class="facts" style="margin-top:10px"><ul><li><b>Pass rate:</b> ${Math.round(avgPR*100)}% over the season, ${Math.round(last3*100)}% in the last 3.</li></ul></div></div>
- <div class="blk"><h3>Backfield usage by week<span class="tag">feeds carry_usage</span></h3><p>Share of the team's carries each game, with routes run under it. Bright bars are the last 3 games, dashed line is the season average. <span style="color:var(--warn);font-weight:700">✕</span> means he missed the game. A dot under the week marks a QB split <span style="color:var(--gold)">●</span> or change <span style="color:var(--bad)">●</span>.${(R.amf_weeks_without_file||[]).length?` Route data is not published yet for week ${R.amf_weeks_without_file.join(' and ')}.`:''}</p>${R.top_backs.map(p=>role(p,'carries')).join('')}
+ <div class="facts" style="margin-top:10px"><ul><li><b>Pass rate:</b> ${Math.round(avgPR*100)}% over the season, ${Math.round(last3*100)}% in the last 3.</li></ul></div></div>`;
+ B.backfield=` <div class="blk"><h3>Backfield usage by week<span class="tag">feeds carry_usage</span></h3><p>Share of the team's carries each game, with routes run under it. Bright bars are the last 3 games, dashed line is the season average. <span style="color:var(--warn);font-weight:700">✕</span> means he missed the game. A dot under the week marks a QB split <span style="color:var(--gold)">●</span> or change <span style="color:var(--bad)">●</span>.${(R.amf_weeks_without_file||[]).length?` Route data is not published yet for week ${R.amf_weeks_without_file.join(' and ')}.`:''}</p>${R.top_backs.map(p=>role(p,'carries')).join('')}
  ${glB('Goal line carries (inside the 5)',R.goal_line.rush_season,R.goal_line.rush_last4)}${glB('Short yardage carries (3rd down, 2 or less to go)',R.short_yardage.season,R.short_yardage.last4)}
- <div class="leg"><span><s style="background:${tc}"></s>Season</span><span><s style="background:var(--gold)"></s>Last 4 games</span></div></div>
- <div class="blk"><h3>Target share by week<span class="tag">feeds band shares</span></h3><p>Share of the team's targets each game, with routes run under it.</p>${R.top_receivers.map(p=>role(p,'targets')).join('')}
- ${glB('Goal line targets',R.goal_line.target_season,R.goal_line.target_last4)}</div>
- <div class="blk"><h3>Quarterbacks by game<span class="tag">feeds QB share and pass volume</span></h3><p>Every QB who threw, game by game. Gold rows are the starter, others came in as a split or change.</p><div style="overflow-x:auto"><table class="tb"><thead><tr><th>Wk</th><th>QB</th><th>C/A</th><th>Yds</th><th>TD</th><th>INT</th><th>Runs</th></tr></thead><tbody>${(R.qb_by_game||[]).map(g=>g.qbs.filter(x=>x.att>=1).map(x=>`<tr class="${x.passer===g.starter_inferred?'st':''}"><td>${g.wk}</td><td>${lastn(x.passer)}</td><td>${x.comp}/${x.att}</td><td>${x.yds}</td><td>${x.td}</td><td>${x.int}</td><td>${x.rush_att}</td></tr>`).join('')).join('')}</tbody></table></div></div>
- <div class="blk"><h3>What kind of receiving<span class="tag">feeds depth columns</span></h3><p>Share of each player's targets at each depth past the line, in yards. Darker cells are where the work is. Backs and tight ends included.</p><div class="chips" style="margin-bottom:10px">${fb}</div>${heat||'<div class="empty">No players at this position with enough targets.</div>'}</div>
- <div class="blk"><h3>Depth chart and roles<span class="tag">decides who is in the sheet</span></h3>${dch}${est}</div>
- ${((R.n5||{}).team_notes||[]).length?`<div class="blk"><h3>From the team's game notes</h3><p>Role, injury and context items from the school's own notes.</p>${R.n5.team_notes.map(n=>`<div class="card"><div class="meta"><b>${n.type.toUpperCase()}</b> · ${n.date}</div><div style="font-size:14px;margin-top:4px">${n.text}</div><div class="meta" style="margin-top:4px;font-size:11px">${n.source}</div></div>`).join('')}${((R.n5||{}).qb_changes||[]).length?`<div class="sub2">QB changes</div>${R.n5.qb_changes.map(q=>`<div class="card meta">${q.games}: ${q.from} to ${q.to}. Reason: ${String(q.reason).replace(/^unknown.*/,'not stated in the notes')}</div>`).join('')}`:''}</div>`:`<div class="blk"><h3>From the team's game notes</h3><div class="empty">No current game notes on file for ${t[0]} yet.</div></div>`}
- <div class="blk"><h3>Injury news and availability</h3>${flags.length?`<div class="chips">${flags.map(x=>`<span class="chip">${x.name||x.player||x} ${x.pos||''}${badge(x.status)}</span>`).join('')}</div>`:'<div class="empty">No DraftKings status flags on skill players.</div>'}
+ <div class="leg"><span><s style="background:${tc}"></s>Season</span><span><s style="background:var(--gold)"></s>Last 4 games</span></div></div>`;
+ B.targets=` <div class="blk"><h3>Target share by week<span class="tag">feeds band shares</span></h3><p>Share of the team's targets each game, with routes run under it.</p>${R.top_receivers.map(p=>role(p,'targets')).join('')}
+ ${glB('Goal line targets',R.goal_line.target_season,R.goal_line.target_last4)}</div>`;
+ B.qbs=` <div class="blk"><h3>Quarterbacks by game<span class="tag">feeds QB share and pass volume</span></h3><p>Every QB who threw, game by game. Gold rows are the starter, others came in as a split or change.</p><div style="overflow-x:auto"><table class="tb"><thead><tr><th>Wk</th><th>QB</th><th>C/A</th><th>Yds</th><th>TD</th><th>INT</th><th>Runs</th></tr></thead><tbody>${(R.qb_by_game||[]).map(g=>g.qbs.filter(x=>x.att>=1).map(x=>`<tr class="${x.passer===g.starter_inferred?'st':''}"><td>${g.wk}</td><td>${lastn(x.passer)}</td><td>${x.comp}/${x.att}</td><td>${x.yds}</td><td>${x.td}</td><td>${x.int}</td><td>${x.rush_att}</td></tr>`).join('')).join('')}</tbody></table></div></div>`;
+ B.receiving=` <div class="blk"><h3>What kind of receiving<span class="tag">feeds depth columns</span></h3><p>Share of each player's targets at each depth past the line, in yards. Darker cells are where the work is. Backs and tight ends included.</p><div class="chips" style="margin-bottom:10px">${fb}</div>${heat||'<div class="empty">No players at this position with enough targets.</div>'}</div>`;
+ B.depth=` <div class="blk"><h3>Depth chart and roles<span class="tag">decides who is in the sheet</span></h3>${dch}${est}</div>`;
+ B.notes=` ${((R.n5||{}).team_notes||[]).length?`<div class="blk"><h3>From the team's game notes</h3><p>Role, injury and context items from the school's own notes.</p>${R.n5.team_notes.map(n=>`<div class="card"><div class="meta"><b>${n.type.toUpperCase()}</b> · ${n.date}</div><div style="font-size:14px;margin-top:4px">${n.text}</div><div class="meta" style="margin-top:4px;font-size:11px">${n.source}</div></div>`).join('')}${((R.n5||{}).qb_changes||[]).length?`<div class="sub2">QB changes</div>${R.n5.qb_changes.map(q=>`<div class="card meta">${q.games}: ${q.from} to ${q.to}. Reason: ${String(q.reason).replace(/^unknown.*/,'not stated in the notes')}</div>`).join('')}`:''}</div>`:`<div class="blk"><h3>From the team's game notes</h3><div class="empty">No current game notes on file for ${t[0]} yet.</div></div>`}`;
+ B.injury=` <div class="blk"><h3>Injury news and availability</h3>${flags.length?`<div class="chips">${flags.map(x=>`<span class="chip">${x.name||x.player||x} ${x.pos||''}${badge(x.status)}</span>`).join('')}</div>`:'<div class="empty">No DraftKings status flags on skill players.</div>'}
  ${news.map(n=>`<div class="card" style="margin-top:8px"><div class="meta"><b>${n.date}</b> · ${n.source}</div><div style="font-size:14px;margin-top:4px">${n.item}</div></div>`).join('')}
- <div class="card meta" style="margin-top:8px">${av.conference_report||t[8]}</div>${news.length?'':`<div class="meta" style="margin-top:6px">${av.news_null_reason||'No dated injury news found.'}</div>`}
- ${mg.length?`<div class="sub2">Missed games this season</div><div class="card meta">${mg.map(m=>`<div><b>${m.player}</b>: week ${m.missed_weeks.join(', ')} · ${m.reason==='unknown'?'reason not on file':m.reason}${m.detail?' · '+m.detail:''}</div>`).join('')}</div>`:''}</div>
- <div class="blk"><h3>Props<span class="tag">anchors the sim</span></h3>${pr.lines&&pr.lines.length?`<div class="sub2">Pulled ${pr.pull_time||''} · ${pr.source||''}</div><div style="overflow-x:auto"><table class="pt"><thead><tr><th>Player</th><th>Market</th><th>Line</th><th>Over</th><th>Under</th></tr></thead><tbody>${pr.lines.map(l=>`<tr><td>${l.player}</td><td>${l.market}</td><td><b>${l.line}</b></td><td>${l.price??''}</td><td>${l.price_under??''}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">No player props are posted for this game yet (checked ${pr.pull_time}). When lines post, the sim lines up with them first and ETR is the fallback.</div>`}</div>
- </section>`}
+ <div class="card meta" style="margin-top:8px">${av.conference_report||t[8]}</div>
+ ${mg.length?`<div class="sub2">Missed games this season</div><div class="card meta">${mg.map(m=>`<div><b>${m.player}</b>: week ${m.missed_weeks.join(', ')} · ${m.reason==='unknown'?'reason not on file':m.reason}${m.detail?' · '+m.detail:''}</div>`).join('')}</div>`:''}</div>`;
+ B.props=` <div class="blk"><h3>Props<span class="tag">anchors the sim</span></h3>${pr.lines&&pr.lines.length?`<div class="sub2">Pulled ${pr.pull_time||''} · ${pr.source||''}</div><div style="overflow-x:auto"><table class="pt"><thead><tr><th>Player</th><th>Market</th><th>Line</th><th>Over</th><th>Under</th></tr></thead><tbody>${pr.lines.map(l=>`<tr><td>${l.player}</td><td>${l.market}</td><td><b>${l.line}</b></td><td>${l.price??''}</td><td>${l.price_under??''}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">No player props are posted for this game yet (checked ${pr.pull_time}). When lines post, the sim lines up with them first and ETR is the fallback.</div>`}</div>`;
+ return B}
 
 let RF='All',CUR=[0,0];
 function applyLive(){const L=D.live;if(!L)return;
@@ -331,12 +344,18 @@ function show(gi,ti){CUR=[gi,ti];
  const qh=q.length?`<div class="oq"><h3>Open questions</h3><ul>${q.map(z=>`<li>${z[2]} ${z[0]}: ${lab[z[1]]}</li>`).join('')}</ul></div>`:'';
  document.documentElement.style.setProperty('--tc',t[3]);
  const abx=AB[t[1]]||t[1],R0=D.teams[abx]||{},NT=((R0.n5||{}).team_notes)||[];
- const noteHtml=n=>`<div class="nt">${n.text}<span class="src">${n.source}${n.date?' · '+n.date:''}</span></div>`;
+ const shortT=x=>{x=String(x);const m=x.match(/^.{20,150}?[.;:](?=\s|$)/);return m?m[0]:(x.length>150?x.slice(0,147)+'...':x)};
+ const noteLi=n=>{const sh=shortT(n.text),more=n.text.length>sh.length+3;return `<li>${sh}${more?`<details class="mo"><summary>more</summary>${n.text}<span class="src">${n.source}</span></details>`:`<span class="src">${n.source}</span>`}</li>`};
  const open=q.filter(z=>z[2]===t[1]).map(z=>`<div class="nt">${z[0]}: ${lab[z[1]]} (DraftKings status). Modelled as set on the sheet.</div>`).join('');
- const sec=name=>{let h=NT.filter(n=>(n.section||'Roles')===name).map(noteHtml).join('');
-  if(name==='vs ETR and lines')h=`<div class="nt">Market for this game: <b>${g.sp}</b>, total <b>${g.tot}</b>, implied ${a[1]} ${a[10]} and ${b[1]} ${b[10]}.<span class="src">Pinnacle, the sheet's line source (as-of stamp at the top)</span></div>`+h;
-  if(name==='Open items')h+=open;
-  return `<section class="sec3" id="${sid(name)}"><h3>${name}</h3>${h?`<div class="nts">${h}</div>`:'<div class="empty2">Nothing to add yet.</div>'}</section>`};
+ const DV=dataView(t),BL=typeof DV==='string'?{results:DV}:DV;
+ const EXTRA={'Situation':(BL.injury||'')+(BL.qbs||''),'Offense':BL.results||'','Roles':(BL.backfield||'')+(BL.targets||'')+(BL.receiving||'')+(BL.depth||''),'vs ETR and lines':BL.props||'','Open items':''};
+ const sec=name=>{let ns=NT.filter(n=>(n.section||'Roles')===name);
+  let lines=name==='vs ETR and lines'?`<li>Market: <b>${g.sp}</b>, total <b>${g.tot}</b>, implied ${a[1]} ${a[10]}, ${b[1]} ${b[10]}.<span class="src">Pinnacle (as-of stamp at the top)</span></li>`:'';
+  let li=ns.slice(0,3).map(noteLi).join(''),rest=ns.slice(3);
+  if(rest.length)li+=`<li><details class="mo"><summary>${rest.length} more note${rest.length>1?'s':''}</summary><ul class="nb">${rest.map(noteLi).join('')}</ul></details></li>`;
+  if(name==='Open items')li+=q.filter(z=>z[2]===t[1]).map(z=>`<li>${z[0]}: ${lab[z[1]]} (DraftKings). Modelled as set on the sheet.</li>`).join('');
+  const body=lines+li;
+  return `<section class="sec3 team" id="${sid(name)}"><h3>${name}</h3>${body?`<ul class="nb">${body}</ul>`:'<div class="empty2">Nothing to add yet.</div>'}<div class="gfx">${EXTRA[name]}</div></section>`};
  const th=lift(t[3]);document.documentElement.style.setProperty('--tc',th);
  $('#game').innerHTML=`<div class="event">${g.ev}</div><div class="match">${a[0]} at ${b[0]}</div><div class="venue">${g.ve?g.ve+' · ':''}${g.ko}</div>
  <div class="lines"><div class="stat"><span>Favorite</span><b>${g.sp}</b></div><div class="stat"><span>Total</span><b>${g.tot}</b></div><div class="stat"><span>Implied</span><b>${a[1]} ${a[10]} · ${b[1]} ${b[10]}</b></div></div>
@@ -344,8 +363,7 @@ function show(gi,ti){CUR=[gi,ti];
  <div class="seg" role="tablist">${g.T.map((x,i)=>`<button role="tab" aria-selected="${i===ti}" data-t="${i}" style="--tc:${lift(x[3])}">${lg(x)}${x[0]}</button>`).join('')}</div>
  <div class="thead">${lg(t).replace('tlogo','tlogo')}<div><b>${t[0]}</b><span>${t[2]}</span></div></div>
  <nav class="snav">${SECS.map(x=>`<a href="#${sid(x)}" onclick="document.getElementById('${sid(x)}').scrollIntoView({behavior:'smooth',block:'start'});return false">${x}</a>`).join('')}</nav>
- ${SECS.map(sec).join('')}
- <details class="data"><summary>Data behind the sim<small>Results, usage by week, routes, depth charts, injuries, props</small></summary>${dataView(t)}</details>`;
+ ${SECS.map(sec).join('')}`;
  document.querySelectorAll('.fb').forEach(b=>b.onclick=()=>{RF=b.dataset.f;show(gi,ti)});document.querySelectorAll('.seg button[data-t]').forEach(b=>b.onclick=()=>{show(gi,+b.dataset.t)});
  document.querySelectorAll('.tab').forEach((b,i)=>b.setAttribute('aria-selected',i===gi));
  try{history.replaceState(null,'','#'+g.id)}catch(e){}
