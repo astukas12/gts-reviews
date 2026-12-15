@@ -4,7 +4,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700&display=swap">
 <style>
-/* GTS 2027 theme (gts.css tokens): black ground, one gold, Saira everywhere, school color per team. Naming: Title, then per team Situation / Offense / Roles / vs ETR and lines / Open items, then Data. */
+/* GTS 2027 theme (gts.css tokens): black ground, one gold, Saira everywhere, school color per team. Naming: Title, then per team Situation / Offense / Roles / Lines and props / Open items, then Data. */
 :root{--bg:#0B0B0C;--panel:#16161A;--panel2:#1F1F25;--fg:#F4F1E8;--mute:#A29E93;--line:#2B2B31;--gold:#E6B53C;--goldfg:#0B0B0C;--good:#4CC38A;--warn:#E6B53C;--bad:#F0616D;--tc:#E6B53C;
 --disp:'Saira',system-ui,sans-serif;--body:'Saira',system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box}
@@ -190,7 +190,7 @@ details.mo{display:inline;font-size:13px;color:var(--mute)}
 .tb{max-width:640px}.pt{max-width:760px}
 </style>
 
-<div class="hero"><div class="hin"><img src="mark.png" alt="Golden Ticket Sims" width="76" height="76"><div><div class="hb">Golden Ticket Sims</div><h1>Bowl Research · Tue 15 Dec 2026</h1><div class="asof" id="asof"></div><div class="hs">For each team: Situation, Offense, Roles, vs ETR and lines, Open items. The data behind every call sits under it.</div></div></div></div>
+<div class="hero"><div class="hin"><img src="mark.png" alt="Golden Ticket Sims" width="76" height="76"><div><div class="hb">Golden Ticket Sims</div><h1>Bowl Research · Tue 15 Dec 2026</h1><div class="asof" id="asof"></div><div class="hs">For each team: Situation, Offense, Roles, Lines and props, Open items. The data behind every call sits under it.</div></div></div></div>
 <div class="wrap">
 <nav class="tabs" id="tabs" role="tablist" aria-label="Games"></nav>
 <main id="game" class="game"></main>
@@ -211,7 +211,7 @@ T:[["Buffalo","BUFF","9-4","#005BBB",[["Central Michigan","vs",40,21],["Akron","
 
 function lum(h){const n=parseInt(h.slice(1),16),f=v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)};return .2126*f(n>>16&255)+.7152*f(n>>8&255)+.0722*f(n&255)}
 function lift(h){return lum(h)>=.16?h:'color-mix(in srgb, '+h+' 55%, #ffffff)'}
-const SECS=['Situation','Offense','Roles','vs ETR and lines','Open items'];
+const SECS=['Situation','Offense','Roles','Lines and props','Open items'];
 const sid=x=>x.toLowerCase().replace(/[^a-z]+/g,'-');
 const lg=t=>t[11]?`<img class="tlogo" src="${t[11]}" alt="" onerror="this.style.display='none'">`:'';
 let D=null;
@@ -312,7 +312,7 @@ function dataView(t){
  ${news.map(n=>`<div class="card" style="margin-top:8px"><div class="meta"><b>${n.date}</b> · ${n.source}</div><div style="font-size:14px;margin-top:4px">${n.item}</div></div>`).join('')}
  <div class="card meta" style="margin-top:8px">${av.conference_report||t[8]}</div>
  ${mg.length?`<div class="sub2">Missed games this season</div><div class="card meta">${mg.map(m=>`<div><b>${m.player}</b>: week ${m.missed_weeks.join(', ')} · ${m.reason==='unknown'?'reason not on file':m.reason}${m.detail?' · '+m.detail:''}</div>`).join('')}</div>`:''}</div>`;
- B.props=` <div class="blk"><h3>Props<span class="tag">anchors the sim</span></h3>${pr.lines&&pr.lines.length?`<div class="sub2">Pulled ${pr.pull_time||''} · ${pr.source||''}</div><div style="overflow-x:auto"><table class="pt"><thead><tr><th>Player</th><th>Market</th><th>Line</th><th>Over</th><th>Under</th></tr></thead><tbody>${pr.lines.map(l=>`<tr><td>${l.player}</td><td>${l.market}</td><td><b>${l.line}</b></td><td>${l.price??''}</td><td>${l.price_under??''}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">No player props are posted for this game yet (checked ${pr.pull_time}). When lines post, the sim lines up with them first and ETR is the fallback.</div>`}</div>`;
+ B.props=` <div class="blk"><h3>Props<span class="tag">anchors the sim</span></h3>${pr.lines&&pr.lines.length?`<div class="sub2">Pulled ${pr.pull_time||''} · ${pr.source||''}</div><div style="overflow-x:auto"><table class="pt"><thead><tr><th>Player</th><th>Market</th><th>Line</th><th>Over</th><th>Under</th></tr></thead><tbody>${pr.lines.map(l=>`<tr><td>${l.player}</td><td>${l.market}</td><td><b>${l.line}</b></td><td>${l.price??''}</td><td>${l.price_under??''}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">No player props are posted for this game yet (checked ${pr.pull_time}). When lines post, the sim lines up with them first.</div>`}</div>`;
  return B}
 
 let RF='All',CUR=[0,0];
@@ -348,9 +348,9 @@ function show(gi,ti){CUR=[gi,ti];
  const noteLi=n=>{const sh=shortT(n.text),more=n.text.length>sh.length+3;return `<li>${sh}${more?`<details class="mo"><summary>more</summary>${n.text}<span class="src">${n.source}</span></details>`:`<span class="src">${n.source}</span>`}</li>`};
  const open=q.filter(z=>z[2]===t[1]).map(z=>`<div class="nt">${z[0]}: ${lab[z[1]]} (DraftKings status). Modelled as set on the sheet.</div>`).join('');
  const DV=dataView(t),BL=typeof DV==='string'?{results:DV}:DV;
- const EXTRA={'Situation':(BL.injury||'')+(BL.qbs||''),'Offense':BL.results||'','Roles':(BL.backfield||'')+(BL.targets||'')+(BL.receiving||'')+(BL.depth||''),'vs ETR and lines':BL.props||'','Open items':''};
+ const EXTRA={'Situation':(BL.injury||'')+(BL.qbs||''),'Offense':BL.results||'','Roles':(BL.backfield||'')+(BL.targets||'')+(BL.receiving||'')+(BL.depth||''),'Lines and props':BL.props||'','Open items':''};
  const sec=name=>{let ns=NT.filter(n=>(n.section||'Roles')===name);
-  let lines=name==='vs ETR and lines'?`<li>Market: <b>${g.sp}</b>, total <b>${g.tot}</b>, implied ${a[1]} ${a[10]}, ${b[1]} ${b[10]}.<span class="src">Pinnacle (as-of stamp at the top)</span></li>`:'';
+  let lines=name==='Lines and props'?`<li>Market: <b>${g.sp}</b>, total <b>${g.tot}</b>, implied ${a[1]} ${a[10]}, ${b[1]} ${b[10]}.<span class="src">Pinnacle (as-of stamp at the top)</span></li>`:'';
   let li=ns.slice(0,3).map(noteLi).join(''),rest=ns.slice(3);
   if(rest.length)li+=`<li><details class="mo"><summary>${rest.length} more note${rest.length>1?'s':''}</summary><ul class="nb">${rest.map(noteLi).join('')}</ul></details></li>`;
   if(name==='Open items')li+=q.filter(z=>z[2]===t[1]).map(z=>`<li>${z[0]}: ${lab[z[1]]} (DraftKings). Modelled as set on the sheet.</li>`).join('');
