@@ -26,7 +26,7 @@
    "showdown": false,
    "picks": [
     {
-     "label": "Our top pick",
+     "label": "Different build",
      "players": [
       {
        "name": "Landon Varnes",
@@ -88,7 +88,7 @@
      "salary": 50000
     },
     {
-     "label": "Different build",
+     "label": "Our top pick",
      "players": [
       {
        "name": "Dexter Williams II",
@@ -525,7 +525,7 @@
      "salary": 50000
     },
     {
-     "p": 0.075,
+     "p": 0.076,
      "players": [
       {
        "name": "James Tyre",
@@ -582,68 +582,6 @@
        "pos": "QB",
        "slot": "S-FLEX",
        "sal": 6000
-      }
-     ],
-     "salary": 50000
-    },
-    {
-     "p": 0.062,
-     "players": [
-      {
-       "name": "Landon Varnes",
-       "team": "KENNS",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 6600
-      },
-      {
-       "name": "Jahiem White",
-       "team": "UNT",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 7200
-      },
-      {
-       "name": "Boogie Woods III",
-       "team": "KENNS",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 6800
-      },
-      {
-       "name": "Oran Singleton Jr.",
-       "team": "TLSA",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 8200
-      },
-      {
-       "name": "Dylan Gary",
-       "team": "KENNS",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5000
-      },
-      {
-       "name": "Davis Bryson",
-       "team": "KENNS",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3400
-      },
-      {
-       "name": "Chance Morrow",
-       "team": "BUFF",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5300
-      },
-      {
-       "name": "James Tyre",
-       "team": "UNT",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 7500
       }
      ],
      "salary": 50000
@@ -711,7 +649,69 @@
      "salary": 49800
     },
     {
-     "p": 0.044,
+     "p": 0.059,
+     "players": [
+      {
+       "name": "Landon Varnes",
+       "team": "KENNS",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6600
+      },
+      {
+       "name": "Jahiem White",
+       "team": "UNT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Boogie Woods III",
+       "team": "KENNS",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Oran Singleton Jr.",
+       "team": "TLSA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 8200
+      },
+      {
+       "name": "Dylan Gary",
+       "team": "KENNS",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Davis Bryson",
+       "team": "KENNS",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3400
+      },
+      {
+       "name": "Chance Morrow",
+       "team": "BUFF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5300
+      },
+      {
+       "name": "James Tyre",
+       "team": "UNT",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7500
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.043,
      "players": [
       {
        "name": "Dexter Williams II",
@@ -835,6 +835,68 @@
      "salary": 49400
     },
     {
+     "p": 0.033,
+     "players": [
+      {
+       "name": "Dexter Williams II",
+       "team": "TLSA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6500
+      },
+      {
+       "name": "Boogie Woods III",
+       "team": "KENNS",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Damari Alston",
+       "team": "TLSA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5900
+      },
+      {
+       "name": "Oran Singleton Jr.",
+       "team": "TLSA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 8200
+      },
+      {
+       "name": "Dylan Gary",
+       "team": "KENNS",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Davis Bryson",
+       "team": "KENNS",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3400
+      },
+      {
+       "name": "Chance Morrow",
+       "team": "BUFF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5300
+      },
+      {
+       "name": "James Tyre",
+       "team": "UNT",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7500
+      }
+     ],
+     "salary": 48600
+    },
+    {
      "p": 0.029,
      "players": [
       {
@@ -895,68 +957,6 @@
       }
      ],
      "salary": 49300
-    },
-    {
-     "p": 0.029,
-     "players": [
-      {
-       "name": "Dexter Williams II",
-       "team": "TLSA",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 6500
-      },
-      {
-       "name": "Boogie Woods III",
-       "team": "KENNS",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 6800
-      },
-      {
-       "name": "Damari Alston",
-       "team": "TLSA",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 5900
-      },
-      {
-       "name": "Oran Singleton Jr.",
-       "team": "TLSA",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 8200
-      },
-      {
-       "name": "Dylan Gary",
-       "team": "KENNS",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5000
-      },
-      {
-       "name": "Davis Bryson",
-       "team": "KENNS",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3400
-      },
-      {
-       "name": "Chance Morrow",
-       "team": "BUFF",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5300
-      },
-      {
-       "name": "James Tyre",
-       "team": "UNT",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 7500
-      }
-     ],
-     "salary": 48600
     },
     {
      "p": 0.027,
@@ -1924,7 +1924,7 @@
    "picks": [
     {
      "label": "Our top pick",
-     "p3": 0.605,
+     "p3": 0.593,
      "players": [
       {
        "name": "James Tyre",
@@ -1973,7 +1973,7 @@
     },
     {
      "label": "Different build",
-     "p3": 0.59,
+     "p3": 0.58,
      "players": [
       {
        "name": "James Tyre",
@@ -2022,7 +2022,7 @@
     },
     {
      "label": "Chance Morrow captain",
-     "p3": 0.552,
+     "p3": 0.542,
      "players": [
       {
        "name": "Chance Morrow",
@@ -2071,7 +2071,7 @@
     },
     {
      "label": "Jahiem White captain",
-     "p3": 0.524,
+     "p3": 0.494,
      "players": [
       {
        "name": "Jahiem White",
@@ -2119,15 +2119,15 @@
      "salary": 49900
     },
     {
-     "label": "Jason Wright captain",
-     "p3": 0.477,
+     "label": "Jaylen Andrews captain",
+     "p3": 0.458,
      "players": [
       {
-       "name": "Jason Wright",
+       "name": "Jaylen Andrews",
        "team": "BUFF",
-       "pos": "QB",
+       "pos": "WR",
        "slot": "CPT",
-       "sal": 13200
+       "sal": 5400
       },
       {
        "name": "James Tyre",
@@ -2144,6 +2144,13 @@
        "sal": 9800
       },
       {
+       "name": "Jason Wright",
+       "team": "BUFF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
        "name": "Chance Morrow",
        "team": "BUFF",
        "pos": "WR",
@@ -2151,21 +2158,14 @@
        "sal": 7600
       },
       {
-       "name": "Max Reese",
-       "team": "UNT",
-       "pos": "WR",
+       "name": "Terrance Shelton Jr.",
+       "team": "BUFF",
+       "pos": "RB",
        "slot": "FLEX",
-       "sal": 5600
-      },
-      {
-       "name": "Dalton Carnes",
-       "team": "UNT",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 2800
+       "sal": 7000
       }
      ],
-     "salary": 49400
+     "salary": 49000
     }
    ],
    "note": "",
@@ -2315,7 +2315,7 @@
      "salary": 49600
     },
     {
-     "p": 0.021,
+     "p": 0.022,
      "players": [
       {
        "name": "James Tyre",
@@ -2459,54 +2459,6 @@
      "salary": 49400
     },
     {
-     "p": 0.016,
-     "players": [
-      {
-       "name": "James Tyre",
-       "team": "UNT",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 15600
-      },
-      {
-       "name": "Jahiem White",
-       "team": "UNT",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 9800
-      },
-      {
-       "name": "Jason Wright",
-       "team": "BUFF",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Chance Morrow",
-       "team": "BUFF",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 7600
-      },
-      {
-       "name": "Dominic De Freitas",
-       "team": "UNT",
-       "pos": "K",
-       "slot": "FLEX",
-       "sal": 5200
-      },
-      {
-       "name": "Dalton Carnes",
-       "team": "UNT",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 2800
-      }
-     ],
-     "salary": 49800
-    },
-    {
      "p": 0.015,
      "players": [
       {
@@ -2553,6 +2505,54 @@
       }
      ],
      "salary": 49600
+    },
+    {
+     "p": 0.015,
+     "players": [
+      {
+       "name": "James Tyre",
+       "team": "UNT",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Jahiem White",
+       "team": "UNT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Jason Wright",
+       "team": "BUFF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Chance Morrow",
+       "team": "BUFF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Dominic De Freitas",
+       "team": "UNT",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5200
+      },
+      {
+       "name": "Dalton Carnes",
+       "team": "UNT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2800
+      }
+     ],
+     "salary": 49800
     },
     {
      "p": 0.013,
@@ -2668,54 +2668,6 @@
        "sal": 9800
       },
       {
-       "name": "Jason Wright",
-       "team": "BUFF",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Chance Morrow",
-       "team": "BUFF",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 7600
-      },
-      {
-       "name": "Jaylen Andrews",
-       "team": "BUFF",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      },
-      {
-       "name": "Dalton Carnes",
-       "team": "UNT",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 2800
-      }
-     ],
-     "salary": 48200
-    },
-    {
-     "p": 0.01,
-     "players": [
-      {
-       "name": "James Tyre",
-       "team": "UNT",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 15600
-      },
-      {
-       "name": "Jahiem White",
-       "team": "UNT",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 9800
-      },
-      {
        "name": "Messiah Burch",
        "team": "BUFF",
        "pos": "RB",
@@ -2745,6 +2697,54 @@
       }
      ],
      "salary": 49800
+    },
+    {
+     "p": 0.01,
+     "players": [
+      {
+       "name": "Dwayne Early Jr.",
+       "team": "BUFF",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 3300
+      },
+      {
+       "name": "James Tyre",
+       "team": "UNT",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Jahiem White",
+       "team": "UNT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Messiah Burch",
+       "team": "BUFF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Jason Wright",
+       "team": "BUFF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Chance Morrow",
+       "team": "BUFF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      }
+     ],
+     "salary": 49300
     }
    ]
   }
