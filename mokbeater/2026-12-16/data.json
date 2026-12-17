@@ -1,5 +1,5 @@
 {
- "asof": "7:02 PM ET, 16 Dec 2026",
+ "asof": "7:14 PM ET, 16 Dec 2026",
  "teams": {
   "KENNS": {
    "color": "#FDBB30",
@@ -27,56 +27,7 @@
    "picks": [
     {
      "label": "Our top pick",
-     "p3": 0.422,
-     "players": [
-      {
-       "name": "Bryson Donelson",
-       "team": "FRES",
-       "pos": "RB",
-       "slot": "CPT",
-       "sal": 12300
-      },
-      {
-       "name": "Bishop Davenport",
-       "team": "SALA",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 10400
-      },
-      {
-       "name": "Khristian Martin",
-       "team": "FRES",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Rayshon Luke",
-       "team": "FRES",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 7800
-      },
-      {
-       "name": "Brendan Jenkins",
-       "team": "SALA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Jake Appleget",
-       "team": "FRES",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3400
-      }
-     ],
-     "salary": 49500
-    },
-    {
-     "label": "Different build",
-     "p3": 0.417,
+     "p3": 0.406,
      "players": [
       {
        "name": "Bryson Donelson",
@@ -124,8 +75,57 @@
      "salary": 48500
     },
     {
+     "label": "Different build",
+     "p3": 0.402,
+     "players": [
+      {
+       "name": "Bryson Donelson",
+       "team": "FRES",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12300
+      },
+      {
+       "name": "Bishop Davenport",
+       "team": "SALA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Khristian Martin",
+       "team": "FRES",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Rayshon Luke",
+       "team": "FRES",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Brendan Jenkins",
+       "team": "SALA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6800
+      },
+      {
+       "name": "Jake Appleget",
+       "team": "FRES",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49500
+    },
+    {
      "label": "Khristian Martin captain",
-     "p3": 0.406,
+     "p3": 0.392,
      "players": [
       {
        "name": "Khristian Martin",
@@ -174,7 +174,7 @@
     },
     {
      "label": "Josiah Freeman captain",
-     "p3": 0.401,
+     "p3": 0.391,
      "players": [
       {
        "name": "Josiah Freeman",
@@ -223,7 +223,7 @@
     },
     {
      "label": "Rayshon Luke captain",
-     "p3": 0.394,
+     "p3": 0.376,
      "players": [
       {
        "name": "Rayshon Luke",
@@ -254,21 +254,21 @@
        "sal": 8200
       },
       {
-       "name": "Brendan Jenkins",
-       "team": "SALA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Trae'von Dunbar",
+       "name": "PJ Martin",
        "team": "SALA",
        "pos": "RB",
        "slot": "FLEX",
-       "sal": 5800
+       "sal": 7600
+      },
+      {
+       "name": "Jake Appleget",
+       "team": "FRES",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
       }
      ],
-     "salary": 49900
+     "salary": 48300
     }
    ],
    "note": "",
@@ -322,7 +322,55 @@
      "salary": 49900
     },
     {
-     "p": 0.022,
+     "p": 0.019,
+     "players": [
+      {
+       "name": "Bishop Davenport",
+       "team": "SALA",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Khristian Martin",
+       "team": "FRES",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Josiah Freeman",
+       "team": "FRES",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Bryson Donelson",
+       "team": "FRES",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Rayshon Luke",
+       "team": "FRES",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Keynan Cotton",
+       "team": "FRES",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.018,
      "players": [
       {
        "name": "Josiah Freeman",
@@ -370,14 +418,14 @@
      "salary": 49900
     },
     {
-     "p": 0.021,
+     "p": 0.018,
      "players": [
       {
-       "name": "Brendan Jenkins",
-       "team": "SALA",
+       "name": "Josiah Freeman",
+       "team": "FRES",
        "pos": "WR",
        "slot": "CPT",
-       "sal": 10200
+       "sal": 12900
       },
       {
        "name": "Bishop Davenport",
@@ -387,20 +435,6 @@
        "sal": 10400
       },
       {
-       "name": "Khristian Martin",
-       "team": "FRES",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Josiah Freeman",
-       "team": "FRES",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8600
-      },
-      {
        "name": "Bryson Donelson",
        "team": "FRES",
        "pos": "RB",
@@ -408,45 +442,11 @@
        "sal": 8200
       },
       {
-       "name": "Jake Appleget",
-       "team": "FRES",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3400
-      }
-     ],
-     "salary": 49600
-    },
-    {
-     "p": 0.02,
-     "players": [
-      {
-       "name": "Khristian Martin",
-       "team": "FRES",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 13200
-      },
-      {
-       "name": "Bishop Davenport",
-       "team": "SALA",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 10400
-      },
-      {
-       "name": "Josiah Freeman",
-       "team": "FRES",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8600
-      },
-      {
-       "name": "Bryson Donelson",
+       "name": "Rayshon Luke",
        "team": "FRES",
        "pos": "RB",
        "slot": "FLEX",
-       "sal": 8200
+       "sal": 7800
       },
       {
        "name": "Brendan Jenkins",
@@ -456,17 +456,17 @@
        "sal": 6800
       },
       {
-       "name": "Trae Stevenson",
-       "team": "SALA",
+       "name": "Jake Appleget",
+       "team": "FRES",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 2800
+       "sal": 3400
       }
      ],
-     "salary": 50000
+     "salary": 49500
     },
     {
-     "p": 0.02,
+     "p": 0.016,
      "players": [
       {
        "name": "Josiah Freeman",
@@ -514,14 +514,14 @@
      "salary": 49500
     },
     {
-     "p": 0.017,
+     "p": 0.016,
      "players": [
       {
-       "name": "Bryson Donelson",
+       "name": "Khristian Martin",
        "team": "FRES",
-       "pos": "RB",
+       "pos": "QB",
        "slot": "CPT",
-       "sal": 12300
+       "sal": 13200
       },
       {
        "name": "Bishop Davenport",
@@ -531,18 +531,18 @@
        "sal": 10400
       },
       {
-       "name": "Khristian Martin",
-       "team": "FRES",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
        "name": "Josiah Freeman",
        "team": "FRES",
        "pos": "WR",
        "slot": "FLEX",
        "sal": 8600
+      },
+      {
+       "name": "Bryson Donelson",
+       "team": "FRES",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
       },
       {
        "name": "Brendan Jenkins",
@@ -559,10 +559,10 @@
        "sal": 2800
       }
      ],
-     "salary": 49700
+     "salary": 50000
     },
     {
-     "p": 0.017,
+     "p": 0.015,
      "players": [
       {
        "name": "Rayshon Luke",
@@ -613,6 +613,54 @@
      "p": 0.014,
      "players": [
       {
+       "name": "Brendan Jenkins",
+       "team": "SALA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 10200
+      },
+      {
+       "name": "Bishop Davenport",
+       "team": "SALA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Khristian Martin",
+       "team": "FRES",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Josiah Freeman",
+       "team": "FRES",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Bryson Donelson",
+       "team": "FRES",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Jake Appleget",
+       "team": "FRES",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.014,
+     "players": [
+      {
        "name": "Bishop Davenport",
        "team": "SALA",
        "pos": "QB",
@@ -641,18 +689,18 @@
        "sal": 8200
       },
       {
-       "name": "Rayshon Luke",
-       "team": "FRES",
-       "pos": "RB",
+       "name": "Brendan Jenkins",
+       "team": "SALA",
+       "pos": "WR",
        "slot": "FLEX",
-       "sal": 7800
+       "sal": 6800
       },
       {
-       "name": "Keynan Cotton",
+       "name": "Harold Duvall",
        "team": "FRES",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 1000
+       "sal": 2000
       }
      ],
      "salary": 50000
@@ -661,18 +709,18 @@
      "p": 0.014,
      "players": [
       {
+       "name": "Khristian Martin",
+       "team": "FRES",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
        "name": "Josiah Freeman",
        "team": "FRES",
        "pos": "WR",
-       "slot": "CPT",
-       "sal": 12900
-      },
-      {
-       "name": "Bishop Davenport",
-       "team": "SALA",
-       "pos": "QB",
        "slot": "FLEX",
-       "sal": 10400
+       "sal": 8600
       },
       {
        "name": "Bryson Donelson",
@@ -696,14 +744,14 @@
        "sal": 6800
       },
       {
-       "name": "Jake Appleget",
+       "name": "Manaki Watanabe",
        "team": "FRES",
-       "pos": "WR",
+       "pos": "K",
        "slot": "FLEX",
-       "sal": 3400
+       "sal": 5000
       }
      ],
-     "salary": 49500
+     "salary": 49600
     },
     {
      "p": 0.013,
@@ -754,55 +802,7 @@
      "salary": 49800
     },
     {
-     "p": 0.012,
-     "players": [
-      {
-       "name": "Bishop Davenport",
-       "team": "SALA",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 15600
-      },
-      {
-       "name": "Khristian Martin",
-       "team": "FRES",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Josiah Freeman",
-       "team": "FRES",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8600
-      },
-      {
-       "name": "Bryson Donelson",
-       "team": "FRES",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 8200
-      },
-      {
-       "name": "Brendan Jenkins",
-       "team": "SALA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Harold Duvall",
-       "team": "FRES",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 2000
-      }
-     ],
-     "salary": 50000
-    },
-    {
-     "p": 0.011,
+     "p": 0.013,
      "players": [
       {
        "name": "Bryson Donelson",
@@ -812,11 +812,11 @@
        "sal": 12300
       },
       {
-       "name": "Bishop Davenport",
-       "team": "SALA",
+       "name": "Khristian Martin",
+       "team": "FRES",
        "pos": "QB",
        "slot": "FLEX",
-       "sal": 10400
+       "sal": 8800
       },
       {
        "name": "Josiah Freeman",
@@ -840,11 +840,11 @@
        "sal": 6800
       },
       {
-       "name": "Jake Appleget",
+       "name": "Manaki Watanabe",
        "team": "FRES",
-       "pos": "WR",
+       "pos": "K",
        "slot": "FLEX",
-       "sal": 3400
+       "sal": 5000
       }
      ],
      "salary": 49300
