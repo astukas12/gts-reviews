@@ -4,8 +4,8 @@
       "slate_id": "2026-12-18-fri",
       "window": "FRI",
       "sheet_file": "2026-12-18_CFB_FRI.xlsx",
-      "sheet_md5": "3dccec95259ddc2394c713be32f8c63e",
-      "sheet_modified": "2026-12-18 10:27 ET",
+      "sheet_md5": "a4028270e269e322dd2bb835050f036b",
+      "sheet_modified": "2026-12-18 10:46 ET",
       "lines_source": "Pinnacle 2026-12-18",
       "lines_file": "market_2026-12-18_0933_FRI.rds",
       "lines_pulled_at": "2026-12-18 09:33 ET",
@@ -15,8 +15,8 @@
       "props_pulled_at": "2026-12-18 09:33 ET",
       "props_rows": 0,
       "availability_file": "2026-12-18_CFB_FRI_outs.csv",
-      "availability_pulled_at": "2026-12-18 10:27 ET",
-      "built_at": "2026-12-18 10:29 ET",
+      "availability_pulled_at": "2026-12-18 10:46 ET",
+      "built_at": "2026-12-18 10:47 ET",
       "footer": "Lines as of 2026-12-18 09:33 ET"
     },
     "rule": "Built by R/research_page_sync.R from the sheet workbook, the market and props files the build read, and the build's OUT list. No second source."
@@ -227,6 +227,16 @@
         "team": "BYU",
         "player": "Will Zundel",
         "source": "bowl status: Confirmed"
+      },
+      {
+        "team": "FAU",
+        "player": "Dominique Henry",
+        "source": "crunch OUT 18 Dec 10:36 ET"
+      },
+      {
+        "team": "FAU",
+        "player": "Easton Messer",
+        "source": "crunch OUT 18 Dec 10:46 ET"
       }
     ],
     "source": "2026-12-18_CFB_FRI_outs.csv"
