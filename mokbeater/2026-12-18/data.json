@@ -1,0 +1,1088 @@
+{
+ "asof": "10:55 AM ET, 18 Dec 2026",
+ "teams": {
+  "KENNS": {
+   "color": "#FDBB30",
+   "name": "Kennesaw State"
+  },
+  "TLSA": {
+   "color": "#003595",
+   "name": "Tulsa"
+  },
+  "BUFF": {
+   "color": "#005BBB",
+   "name": "Buffalo"
+  },
+  "UNT": {
+   "color": "#068F33",
+   "name": "North Texas"
+  }
+ },
+ "slates": [
+  {
+   "key": "classic",
+   "title": "Classic",
+   "sub": "Fri 18 Dec: UConn at FAU, Cincinnati at Alabama, Indiana at BYU, 8 players, first lock 11:00 AM ET",
+   "showdown": false,
+   "picks": [
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Cyncir Bowers",
+       "team": "UCONN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7300
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Branden Hoch",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4900
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cyncir Bowers",
+       "team": "UCONN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7300
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Dominique Henry",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4900
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Our top pick",
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Cyncir Bowers",
+       "team": "UCONN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7300
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "JV Gibson",
+       "team": "CINCY",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4400
+      },
+      {
+       "name": "Ryder Treadway",
+       "team": "UCONN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3900
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Dominique Henry",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "JV Gibson",
+       "team": "CINCY",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Lotzeir Brooks",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Ryder Treadway",
+       "team": "UCONN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3900
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 50000
+    }
+   ],
+   "note": "When two of our picks are close, we list first the one with more Indiana or BYU players, because they play at 8 PM and you can still swap them after the first game. Lineups are in DraftKings entry order (QB, RB, RB, WR, WR, WR, FLEX, S-FLEX), with the 8 PM players in FLEX and S-FLEX when the roster allows.",
+   "guesses": [
+    {
+     "p": 0.18,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Cyncir Bowers",
+       "team": "UCONN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7300
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Dominique Henry",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Ky Wilson",
+       "team": "UCONN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.115,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Cyncir Bowers",
+       "team": "UCONN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7300
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "JV Gibson",
+       "team": "CINCY",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4400
+      },
+      {
+       "name": "Ryder Treadway",
+       "team": "UCONN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3900
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.086,
+     "players": [
+      {
+       "name": "Caden Veltkamp",
+       "team": "FAU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8000
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Dominique Henry",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Ryder Treadway",
+       "team": "UCONN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3900
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.059,
+     "players": [
+      {
+       "name": "Caden Veltkamp",
+       "team": "FAU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8000
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Cyncir Bowers",
+       "team": "UCONN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7300
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Dominique Henry",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Ryder Treadway",
+       "team": "UCONN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3900
+      },
+      {
+       "name": "Branden Hoch",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3500
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.049,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cyncir Bowers",
+       "team": "UCONN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7300
+      },
+      {
+       "name": "Trae'shawn Brown",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Ryder Treadway",
+       "team": "UCONN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3900
+      },
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.047,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Dominique Henry",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "JV Gibson",
+       "team": "CINCY",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.04,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Dominique Henry",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Ryder Treadway",
+       "team": "UCONN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3900
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.039,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cyncir Bowers",
+       "team": "UCONN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7300
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Ryder Treadway",
+       "team": "UCONN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3900
+      },
+      {
+       "name": "Branden Hoch",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.032,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Cyncir Bowers",
+       "team": "UCONN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7300
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Ryder Treadway",
+       "team": "UCONN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3900
+      },
+      {
+       "name": "Ky Wilson",
+       "team": "UCONN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3200
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6100
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.031,
+     "players": [
+      {
+       "name": "Caden Veltkamp",
+       "team": "FAU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8000
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Cyncir Bowers",
+       "team": "UCONN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7300
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "JV Gibson",
+       "team": "CINCY",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4400
+      },
+      {
+       "name": "Branden Hoch",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3500
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.031,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Cyncir Bowers",
+       "team": "UCONN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7300
+      },
+      {
+       "name": "Kelby Valsin",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6900
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Branden Hoch",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4900
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.025,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7500
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7900
+      },
+      {
+       "name": "Cyncir Bowers",
+       "team": "UCONN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7300
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Ryder Treadway",
+       "team": "UCONN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3900
+      },
+      {
+       "name": "Branden Hoch",
+       "team": "FAU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Kalieb Osborne",
+       "team": "UCONN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 7200
+      }
+     ],
+     "salary": 49700
+    }
+   ]
+  }
+ ]
+}
