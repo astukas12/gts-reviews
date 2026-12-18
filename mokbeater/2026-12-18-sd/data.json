@@ -1,0 +1,1495 @@
+{
+ "asof": "6:52 PM ET, 18 Dec 2026",
+ "teams": {
+  "KENNS": {
+   "color": "#FDBB30",
+   "name": "Kennesaw State"
+  },
+  "TLSA": {
+   "color": "#003595",
+   "name": "Tulsa"
+  },
+  "BUFF": {
+   "color": "#005BBB",
+   "name": "Buffalo"
+  },
+  "UNT": {
+   "color": "#068F33",
+   "name": "North Texas"
+  }
+ },
+ "slates": [
+  {
+   "key": "cincybama",
+   "title": "Cincinnati @ Alabama",
+   "sub": "CFP first round showdown, lock 2:30 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.457,
+     "players": [
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 10500
+      },
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "JV Gibson",
+       "team": "CINCY",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Derek Meadows",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Different build",
+     "p3": 0.395,
+     "players": [
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 10500
+      },
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Trae'shawn Brown",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Derek Meadows",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49100
+    },
+    {
+     "label": "Keelon Russell captain",
+     "p3": 0.432,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17100
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Marshall Pritchett",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      },
+      {
+       "name": "Derek Meadows",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 48300
+    },
+    {
+     "label": "Derek Meadows captain",
+     "p3": 0.395,
+     "players": [
+      {
+       "name": "Derek Meadows",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 1500
+      },
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "label": "Cole Tabb captain",
+     "p3": 0.392,
+     "players": [
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Kaleb Edwards",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Derek Meadows",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49900
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.6,
+     "players": [
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Kaleb Edwards",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Noah Rogers",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.038,
+     "players": [
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 10500
+      },
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "JV Gibson",
+       "team": "CINCY",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Noah Rogers",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.03,
+     "players": [
+      {
+       "name": "Noah Rogers",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 1500
+      },
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.027,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17100
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Kevin Riley",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1600
+      },
+      {
+       "name": "Cederian Morgan",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1200
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.023,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17100
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Kaleb Edwards",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Noah Rogers",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49100
+    },
+    {
+     "p": 0.022,
+     "players": [
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Kaleb Edwards",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Derek Meadows",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.02,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17100
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Larenzo Fenner",
+       "team": "CINCY",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      },
+      {
+       "name": "Cederian Morgan",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.019,
+     "players": [
+      {
+       "name": "Cederian Morgan",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 1800
+      },
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.018,
+     "players": [
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17100
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Gavin Grover",
+       "team": "CINCY",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Noah Rogers",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.016,
+     "players": [
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 10500
+      },
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "JV Gibson",
+       "team": "CINCY",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Derek Meadows",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.016,
+     "players": [
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "JC French IV",
+       "team": "CINCY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Kevin Riley",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1600
+      },
+      {
+       "name": "Cederian Morgan",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1200
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "p": 0.015,
+     "players": [
+      {
+       "name": "Daniel Hill",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Keelon Russell",
+       "team": "BAMA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Cole Tabb",
+       "team": "CINCY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Rico Scott",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Trae'shawn Brown",
+       "team": "BAMA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Noah Rogers",
+       "team": "BAMA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 50000
+    }
+   ]
+  },
+  {
+   "key": "iubyu",
+   "title": "Indiana @ BYU",
+   "sub": "CFP first round showdown, lock 8:00 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.431,
+     "players": [
+      {
+       "name": "LJ Martin",
+       "team": "BYU",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12900
+      },
+      {
+       "name": "Bear Bachmeier",
+       "team": "BYU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Nick Marsh",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Tyler Morris",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Different build",
+     "p3": 0.417,
+     "players": [
+      {
+       "name": "LJ Martin",
+       "team": "BYU",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12900
+      },
+      {
+       "name": "Bear Bachmeier",
+       "team": "BYU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Lee Beebe Jr.",
+       "team": "IU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Nico Radicic",
+       "team": "IU",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4000
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "label": "Walker Lyons captain",
+     "p3": 0.418,
+     "players": [
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 8700
+      },
+      {
+       "name": "Bear Bachmeier",
+       "team": "BYU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "LJ Martin",
+       "team": "BYU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Nick Marsh",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Matthias Dunn",
+       "team": "BYU",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Charlie Becker captain",
+     "p3": 0.414,
+     "players": [
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Bear Bachmeier",
+       "team": "BYU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "LJ Martin",
+       "team": "BYU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Lee Beebe Jr.",
+       "team": "IU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Nico Radicic",
+       "team": "IU",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Bear Bachmeier captain",
+     "p3": 0.37,
+     "players": [
+      {
+       "name": "Bear Bachmeier",
+       "team": "BYU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17100
+      },
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "LJ Martin",
+       "team": "BYU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Nick Marsh",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Reggie Frischknecht",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49300
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.6,
+     "players": [
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Bear Bachmeier",
+       "team": "BYU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "LJ Martin",
+       "team": "BYU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Legend Glasker",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Brock Schott",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.132,
+     "players": [
+      {
+       "name": "Bear Bachmeier",
+       "team": "BYU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17100
+      },
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "LJ Martin",
+       "team": "BYU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Legend Glasker",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Reggie Frischknecht",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.083,
+     "players": [
+      {
+       "name": "LJ Martin",
+       "team": "BYU",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12900
+      },
+      {
+       "name": "Bear Bachmeier",
+       "team": "BYU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Legend Glasker",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Brock Schott",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.062,
+     "players": [
+      {
+       "name": "Legend Glasker",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12000
+      },
+      {
+       "name": "Bear Bachmeier",
+       "team": "BYU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "LJ Martin",
+       "team": "BYU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Tyler Morris",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.054,
+     "players": [
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 8700
+      },
+      {
+       "name": "Bear Bachmeier",
+       "team": "BYU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "LJ Martin",
+       "team": "BYU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Legend Glasker",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Nico Radicic",
+       "team": "IU",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.05,
+     "players": [
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Bear Bachmeier",
+       "team": "BYU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Josh Hoover",
+       "team": "IU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Legend Glasker",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Brock Schott",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.014,
+     "players": [
+      {
+       "name": "Legend Glasker",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12000
+      },
+      {
+       "name": "Bear Bachmeier",
+       "team": "BYU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "LJ Martin",
+       "team": "BYU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Walker Lyons",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Brock Schott",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      }
+     ],
+     "salary": 49200
+    },
+    {
+     "p": 0.005,
+     "players": [
+      {
+       "name": "Charlie Becker",
+       "team": "IU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Bear Bachmeier",
+       "team": "BYU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "LJ Martin",
+       "team": "BYU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Legend Glasker",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Kyler Kasper",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6800
+      },
+      {
+       "name": "Reggie Frischknecht",
+       "team": "BYU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49600
+    }
+   ]
+  }
+ ]
+}
