@@ -1,0 +1,1607 @@
+{
+ "asof": "3:49 PM ET, 19 Dec 2026",
+ "teams": {
+  "SEA": {
+   "color": "#69BE28",
+   "name": "Seahawks"
+  },
+  "PHI": {
+   "color": "#00808A",
+   "name": "Eagles"
+  },
+  "CHI": {
+   "color": "#E64100",
+   "name": "Bears"
+  },
+  "BUF": {
+   "color": "#2F6FD6",
+   "name": "Bills"
+  }
+ },
+ "slates": [
+  {
+   "key": "classic",
+   "title": "Classic (2 games)",
+   "sub": "Sat 19 Dec: Seattle at Philadelphia and Chicago at Buffalo, lock 5:00 PM ET",
+   "showdown": false,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9600
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "Eli Stowers",
+       "team": "PHI",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 2600
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9600
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Rashid Shaheed",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3300
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 3600
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9600
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5100
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 3600
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9600
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5100
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "Eli Stowers",
+       "team": "PHI",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 2600
+      },
+      {
+       "name": "Dalton Kincaid",
+       "team": "BUF",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "D'Andre Swift",
+       "team": "CHI",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6400
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9600
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5100
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 3600
+      },
+      {
+       "name": "Dalton Kincaid",
+       "team": "BUF",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 50000
+    }
+   ],
+   "note": "Lineups are in DraftKings entry order, with a Bears or Bills player in FLEX when the roster allows so you can still swap them.",
+   "guesses": [
+    {
+     "p": 0.18,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Luther Burden III",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6200
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5100
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 3600
+      },
+      {
+       "name": "Dalton Kincaid",
+       "team": "BUF",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.154,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "DJ Moore",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5100
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 3600
+      },
+      {
+       "name": "Dalton Kincaid",
+       "team": "BUF",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.133,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9600
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Rashid Shaheed",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3300
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 3600
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.086,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Luther Burden III",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6200
+      },
+      {
+       "name": "DJ Moore",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5100
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 3600
+      },
+      {
+       "name": "Dalton Kincaid",
+       "team": "BUF",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.047,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "D'Andre Swift",
+       "team": "CHI",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6400
+      },
+      {
+       "name": "DJ Moore",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5100
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 3000
+      },
+      {
+       "name": "Luther Burden III",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.045,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5100
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "Dalton Kincaid",
+       "team": "BUF",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 4400
+      },
+      {
+       "name": "Luther Burden III",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.04,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9600
+      },
+      {
+       "name": "DJ Moore",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Keon Coleman",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3100
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 3600
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.04,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9600
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Keon Coleman",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3100
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 3600
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.036,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5100
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "Dalton Kincaid",
+       "team": "BUF",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 4400
+      },
+      {
+       "name": "DJ Moore",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6100
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.036,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9600
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5100
+      },
+      {
+       "name": "Rashid Shaheed",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3300
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 3000
+      },
+      {
+       "name": "Dalton Kincaid",
+       "team": "BUF",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.024,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9600
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5100
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 3600
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.024,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7100
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Luther Burden III",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6200
+      },
+      {
+       "name": "DJ Moore",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "TE",
+       "sal": 3600
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "DST",
+       "sal": 3600
+      }
+     ],
+     "salary": 49400
+    }
+   ]
+  },
+  {
+   "key": "seaphi",
+   "title": "Seahawks @ Eagles",
+   "sub": "Showdown, lock 5:00 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.491,
+     "players": [
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 18900
+      },
+      {
+       "name": "Sam Darnold",
+       "team": "SEA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "FLEX",
+       "sal": 5600
+      },
+      {
+       "name": "Jason Myers",
+       "team": "SEA",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Elijah Moore",
+       "team": "PHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Different build",
+     "p3": 0.385,
+     "players": [
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 18900
+      },
+      {
+       "name": "Sam Darnold",
+       "team": "SEA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "DeVonta Smith",
+       "team": "PHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "FLEX",
+       "sal": 5600
+      },
+      {
+       "name": "Jason Myers",
+       "team": "SEA",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Grant Calcaterra",
+       "team": "PHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 200
+      }
+     ],
+     "salary": 49100
+    },
+    {
+     "label": "Seahawks captain",
+     "p3": 0.402,
+     "players": [
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "CPT",
+       "sal": 8400
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 12600
+      },
+      {
+       "name": "DeVonta Smith",
+       "team": "PHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Jason Myers",
+       "team": "SEA",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 4600
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Jason Myers captain",
+     "p3": 0.387,
+     "players": [
+      {
+       "name": "Jason Myers",
+       "team": "SEA",
+       "pos": "K",
+       "slot": "CPT",
+       "sal": 7500
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 12600
+      },
+      {
+       "name": "DeVonta Smith",
+       "team": "PHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "FLEX",
+       "sal": 5600
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 4600
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "label": "Zach Charbonnet captain",
+     "p3": 0.383,
+     "players": [
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 12600
+      },
+      {
+       "name": "Sam Darnold",
+       "team": "SEA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "FLEX",
+       "sal": 5600
+      },
+      {
+       "name": "Jason Myers",
+       "team": "SEA",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Eli Stowers",
+       "team": "PHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 2600
+      }
+     ],
+     "salary": 49700
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.6,
+     "players": [
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 18900
+      },
+      {
+       "name": "Sam Darnold",
+       "team": "SEA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "FLEX",
+       "sal": 5600
+      },
+      {
+       "name": "AJ Barner",
+       "team": "SEA",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Elijah Moore",
+       "team": "PHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1200
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.211,
+     "players": [
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 18900
+      },
+      {
+       "name": "Sam Darnold",
+       "team": "SEA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "FLEX",
+       "sal": 5600
+      },
+      {
+       "name": "Rashid Shaheed",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      },
+      {
+       "name": "Eli Stowers",
+       "team": "PHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 2600
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.189,
+     "players": [
+      {
+       "name": "Jaxon Smith-Njigba",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 18900
+      },
+      {
+       "name": "Sam Darnold",
+       "team": "SEA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Zach Charbonnet",
+       "team": "SEA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Seahawks",
+       "team": "SEA",
+       "pos": "DST",
+       "slot": "FLEX",
+       "sal": 5600
+      },
+      {
+       "name": "Rashid Shaheed",
+       "team": "SEA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      },
+      {
+       "name": "Elijah Moore",
+       "team": "PHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1200
+      }
+     ],
+     "salary": 48100
+    }
+   ]
+  }
+ ]
+}
