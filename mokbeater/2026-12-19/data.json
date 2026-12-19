@@ -1,5 +1,5 @@
 {
- "asof": "11:27 AM ET, 19 Dec 2026",
+ "asof": "1:28 PM ET, 19 Dec 2026",
  "teams": {
   "KENNS": {
    "color": "#FDBB30",
@@ -20,199 +20,13 @@
  },
  "slates": [
   {
-   "key": "classic",
-   "title": "Classic",
-   "sub": "Sat 19 Dec: Iowa at Tennessee, Boise State at Texas, Texas Tech at Miami, 8 players, lock 12:00 PM ET",
+   "key": "night",
+   "title": "2-game classic",
+   "sub": "Sat 19 Dec night: Boise State at Texas and Texas Tech at Miami, 8 players, lock 3:30 PM ET",
    "showdown": false,
    "picks": [
     {
      "label": "Our top pick",
-     "players": [
-      {
-       "name": "Arch Manning",
-       "team": "TEX",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 7000
-      },
-      {
-       "name": "Mark Fletcher Jr.",
-       "team": "MIA",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 7400
-      },
-      {
-       "name": "Raleek Brown",
-       "team": "TEX",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 6200
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 9100
-      },
-      {
-       "name": "Ryan Wingo",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6400
-      },
-      {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3300
-      },
-      {
-       "name": "Kenny Johnson",
-       "team": "TTU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5900
-      },
-      {
-       "name": "Emmett Mosley V",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "S-FLEX",
-       "sal": 4600
-      }
-     ],
-     "salary": 49900
-    },
-    {
-     "label": "Another build",
-     "players": [
-      {
-       "name": "Thomas Castellanos",
-       "team": "TTU",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 8000
-      },
-      {
-       "name": "Mark Fletcher Jr.",
-       "team": "MIA",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 7400
-      },
-      {
-       "name": "Michael Terry III",
-       "team": "TEX",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4200
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 9100
-      },
-      {
-       "name": "Ryan Wingo",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6400
-      },
-      {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3300
-      },
-      {
-       "name": "Emmett Mosley V",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4600
-      },
-      {
-       "name": "Arch Manning",
-       "team": "TEX",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 7000
-      }
-     ],
-     "salary": 50000
-    },
-    {
-     "label": "Another build",
-     "players": [
-      {
-       "name": "Arch Manning",
-       "team": "TEX",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 7000
-      },
-      {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 8000
-      },
-      {
-       "name": "Mark Fletcher Jr.",
-       "team": "MIA",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 7400
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 9100
-      },
-      {
-       "name": "Ryan Wingo",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6400
-      },
-      {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3300
-      },
-      {
-       "name": "Emmett Mosley V",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4600
-      },
-      {
-       "name": "Terrance Carter Jr.",
-       "team": "TTU",
-       "pos": "WR",
-       "slot": "S-FLEX",
-       "sal": 4000
-      }
-     ],
-     "salary": 49800
-    },
-    {
-     "label": "Another build",
      "players": [
       {
        "name": "Arch Manning",
@@ -243,131 +57,11 @@
        "sal": 9100
       },
       {
-       "name": "Braylon Staley",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5000
-      },
-      {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3300
-      },
-      {
-       "name": "Ryan Wingo",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6400
-      },
-      {
-       "name": "Terrance Carter Jr.",
-       "team": "TTU",
-       "pos": "WR",
-       "slot": "S-FLEX",
-       "sal": 4000
-      }
-     ],
-     "salary": 50000
-    },
-    {
-     "label": "Different build",
-     "players": [
-      {
-       "name": "Thomas Castellanos",
-       "team": "TTU",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 8000
-      },
-      {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 8000
-      },
-      {
-       "name": "Mark Fletcher Jr.",
-       "team": "MIA",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 7400
-      },
-      {
        "name": "Ryan Wingo",
        "team": "TEX",
        "pos": "WR",
        "slot": "WR",
        "sal": 6400
-      },
-      {
-       "name": "Braylon Staley",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5000
-      },
-      {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3300
-      },
-      {
-       "name": "Emmett Mosley V",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4600
-      },
-      {
-       "name": "Arch Manning",
-       "team": "TEX",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 7000
-      }
-     ],
-     "salary": 49700
-    }
-   ],
-   "note": "When two of our picks are close, we list first the one with more players from the 3:30 and 7:30 PM games, you can still swap them after the first game. Lineups are in DraftKings entry order (QB, RB, RB, WR, WR, WR, FLEX, S-FLEX), with the later-game players in FLEX and S-FLEX when the roster allows.",
-   "guesses": [
-    {
-     "p": 0.18,
-     "players": [
-      {
-       "name": "Hank Brown",
-       "team": "IOWA",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 4800
-      },
-      {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 8000
-      },
-      {
-       "name": "Mark Fletcher Jr.",
-       "team": "MIA",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 7400
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 9100
       },
       {
        "name": "Cam Coleman",
@@ -377,13 +71,6 @@
        "sal": 4900
       },
       {
-       "name": "Emmett Mosley V",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 4600
-      },
-      {
        "name": "Terrance Carter Jr.",
        "team": "TTU",
        "pos": "WR",
@@ -391,79 +78,17 @@
        "sal": 4000
       },
       {
-       "name": "Arch Manning",
-       "team": "TEX",
-       "pos": "QB",
+       "name": "Coy Eakin",
+       "team": "TTU",
+       "pos": "WR",
        "slot": "S-FLEX",
-       "sal": 7000
-      }
-     ],
-     "salary": 49800
-    },
-    {
-     "p": 0.097,
-     "players": [
-      {
-       "name": "Darian Mensah",
-       "team": "MIA",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 9000
-      },
-      {
-       "name": "Mark Fletcher Jr.",
-       "team": "MIA",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 7400
-      },
-      {
-       "name": "Michael Terry III",
-       "team": "TEX",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4200
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 9100
-      },
-      {
-       "name": "Braylon Staley",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5000
-      },
-      {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
        "sal": 3300
-      },
-      {
-       "name": "Cam Coleman",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4900
-      },
-      {
-       "name": "Arch Manning",
-       "team": "TEX",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 7000
       }
      ],
      "salary": 49900
     },
     {
-     "p": 0.084,
+     "label": "Different build",
      "players": [
       {
        "name": "Arch Manning",
@@ -473,135 +98,11 @@
        "sal": 7000
       },
       {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 8000
-      },
-      {
-       "name": "Mark Fletcher Jr.",
-       "team": "MIA",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 7400
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 9100
-      },
-      {
-       "name": "Braylon Staley",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5000
-      },
-      {
-       "name": "Cam Coleman",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 4900
-      },
-      {
-       "name": "Emmett Mosley V",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4600
-      },
-      {
-       "name": "Terrance Carter Jr.",
+       "name": "J'Koby Williams",
        "team": "TTU",
-       "pos": "WR",
-       "slot": "S-FLEX",
-       "sal": 4000
-      }
-     ],
-     "salary": 50000
-    },
-    {
-     "p": 0.072,
-     "players": [
-      {
-       "name": "Darian Mensah",
-       "team": "MIA",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 9000
-      },
-      {
-       "name": "Mark Fletcher Jr.",
-       "team": "MIA",
        "pos": "RB",
        "slot": "RB",
-       "sal": 7400
-      },
-      {
-       "name": "Michael Terry III",
-       "team": "TEX",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4200
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 9100
-      },
-      {
-       "name": "Braylon Staley",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5000
-      },
-      {
-       "name": "Radarious Jackson",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3400
-      },
-      {
-       "name": "Cam Coleman",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4900
-      },
-      {
-       "name": "Arch Manning",
-       "team": "TEX",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 7000
-      }
-     ],
-     "salary": 50000
-    },
-    {
-     "p": 0.057,
-     "players": [
-      {
-       "name": "Hank Brown",
-       "team": "IOWA",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 4800
-      },
-      {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 8000
+       "sal": 7800
       },
       {
        "name": "Mark Fletcher Jr.",
@@ -632,31 +133,31 @@
        "sal": 4600
       },
       {
-       "name": "Michael Terry III",
-       "team": "TEX",
-       "pos": "RB",
+       "name": "Kenny Johnson",
+       "team": "TTU",
+       "pos": "WR",
        "slot": "FLEX",
-       "sal": 4200
+       "sal": 5900
       },
       {
-       "name": "Arch Manning",
-       "team": "TEX",
-       "pos": "QB",
+       "name": "Coy Eakin",
+       "team": "TTU",
+       "pos": "WR",
        "slot": "S-FLEX",
-       "sal": 7000
+       "sal": 3300
       }
      ],
      "salary": 50000
     },
     {
-     "p": 0.057,
+     "label": "Another build",
      "players": [
       {
-       "name": "Thomas Castellanos",
-       "team": "TTU",
+       "name": "Arch Manning",
+       "team": "TEX",
        "pos": "QB",
        "slot": "QB",
-       "sal": 8000
+       "sal": 7000
       },
       {
        "name": "Mark Fletcher Jr.",
@@ -666,18 +167,11 @@
        "sal": 7400
       },
       {
-       "name": "Michael Terry III",
+       "name": "Derrek Cooper",
        "team": "TEX",
        "pos": "RB",
        "slot": "RB",
-       "sal": 4200
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 9100
+       "sal": 4400
       },
       {
        "name": "Ryan Wingo",
@@ -687,59 +181,66 @@
        "sal": 6400
       },
       {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
+       "name": "Cam Coleman",
+       "team": "TEX",
        "pos": "WR",
        "slot": "WR",
-       "sal": 3300
+       "sal": 4900
       },
       {
        "name": "Emmett Mosley V",
        "team": "TEX",
        "pos": "WR",
-       "slot": "FLEX",
+       "slot": "WR",
        "sal": 4600
-      },
-      {
-       "name": "Arch Manning",
-       "team": "TEX",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 7000
-      }
-     ],
-     "salary": 50000
-    },
-    {
-     "p": 0.04,
-     "players": [
-      {
-       "name": "Thomas Castellanos",
-       "team": "TTU",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 8000
-      },
-      {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 8000
-      },
-      {
-       "name": "Michael Terry III",
-       "team": "TEX",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4200
       },
       {
        "name": "Malachi Toney",
        "team": "MIA",
        "pos": "WR",
-       "slot": "WR",
+       "slot": "FLEX",
        "sal": 9100
+      },
+      {
+       "name": "Kenny Johnson",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 5900
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7000
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Raleek Brown",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6200
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6400
       },
       {
        "name": "Cam Coleman",
@@ -756,38 +257,31 @@
        "sal": 4600
       },
       {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9100
+      },
+      {
        "name": "Terrance Carter Jr.",
        "team": "TTU",
        "pos": "WR",
-       "slot": "FLEX",
+       "slot": "S-FLEX",
        "sal": 4000
-      },
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Another build",
+     "players": [
       {
        "name": "Arch Manning",
        "team": "TEX",
        "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 7000
-      }
-     ],
-     "salary": 49800
-    },
-    {
-     "p": 0.028,
-     "players": [
-      {
-       "name": "Hank Brown",
-       "team": "IOWA",
-       "pos": "QB",
        "slot": "QB",
-       "sal": 4800
-      },
-      {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 8000
+       "sal": 7000
       },
       {
        "name": "Mark Fletcher Jr.",
@@ -797,6 +291,13 @@
        "sal": 7400
       },
       {
+       "name": "Derrek Cooper",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4400
+      },
+      {
        "name": "Malachi Toney",
        "team": "MIA",
        "pos": "WR",
@@ -804,45 +305,48 @@
        "sal": 9100
       },
       {
-       "name": "Ryan Wingo",
+       "name": "Kenny Johnson",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Cam Coleman",
        "team": "TEX",
        "pos": "WR",
        "slot": "WR",
-       "sal": 6400
+       "sal": 4900
       },
       {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3300
-      },
-      {
-       "name": "Terrance Carter Jr.",
+       "name": "Coy Eakin",
        "team": "TTU",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 4000
+       "sal": 3300
       },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8000
+      }
+     ],
+     "salary": 50000
+    }
+   ],
+   "note": "When two of our picks are close, we list first the one with more players from the 7:30 PM game, you can still swap them after the first game. Lineups are in DraftKings entry order (QB, RB, RB, WR, WR, WR, FLEX, S-FLEX), with the 7:30 PM players in FLEX and S-FLEX when the roster allows.",
+   "guesses": [
+    {
+     "p": 0.18,
+     "players": [
       {
        "name": "Arch Manning",
        "team": "TEX",
        "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 7000
-      }
-     ],
-     "salary": 50000
-    },
-    {
-     "p": 0.025,
-     "players": [
-      {
-       "name": "Darian Mensah",
-       "team": "MIA",
-       "pos": "QB",
        "slot": "QB",
-       "sal": 9000
+       "sal": 7000
       },
       {
        "name": "Mark Fletcher Jr.",
@@ -887,24 +391,31 @@
        "sal": 3500
       },
       {
-       "name": "Arch Manning",
-       "team": "TEX",
+       "name": "Darian Mensah",
+       "team": "MIA",
        "pos": "QB",
        "slot": "S-FLEX",
-       "sal": 7000
+       "sal": 9000
       }
      ],
      "salary": 49700
     },
     {
-     "p": 0.025,
+     "p": 0.093,
      "players": [
       {
-       "name": "Thomas Castellanos",
-       "team": "TTU",
+       "name": "Arch Manning",
+       "team": "TEX",
        "pos": "QB",
        "slot": "QB",
-       "sal": 8000
+       "sal": 7000
+      },
+      {
+       "name": "J'Koby Williams",
+       "team": "TTU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7800
       },
       {
        "name": "Mark Fletcher Jr.",
@@ -914,13 +425,6 @@
        "sal": 7400
       },
       {
-       "name": "Michael Terry III",
-       "team": "TEX",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4200
-      },
-      {
        "name": "Malachi Toney",
        "team": "MIA",
        "pos": "WR",
@@ -928,11 +432,11 @@
        "sal": 9100
       },
       {
-       "name": "Braylon Staley",
-       "team": "TENN",
+       "name": "Ryan Wingo",
+       "team": "TEX",
        "pos": "WR",
        "slot": "WR",
-       "sal": 5000
+       "sal": 6400
       },
       {
        "name": "Cam Coleman",
@@ -949,86 +453,24 @@
        "sal": 4000
       },
       {
-       "name": "Arch Manning",
-       "team": "TEX",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 7000
-      }
-     ],
-     "salary": 49600
-    },
-    {
-     "p": 0.025,
-     "players": [
-      {
-       "name": "Thomas Castellanos",
+       "name": "Coy Eakin",
        "team": "TTU",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 8000
-      },
-      {
-       "name": "Mark Fletcher Jr.",
-       "team": "MIA",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 7400
-      },
-      {
-       "name": "Raleek Brown",
-       "team": "TEX",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 6200
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
        "pos": "WR",
-       "slot": "WR",
-       "sal": 9100
-      },
-      {
-       "name": "Cam Coleman",
-       "team": "TEX",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 4900
-      },
-      {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "WR",
+       "slot": "S-FLEX",
        "sal": 3300
-      },
-      {
-       "name": "Terrance Carter Jr.",
-       "team": "TTU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4000
-      },
-      {
-       "name": "Arch Manning",
-       "team": "TEX",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 7000
       }
      ],
      "salary": 49900
     },
     {
-     "p": 0.022,
+     "p": 0.085,
      "players": [
       {
-       "name": "Thomas Castellanos",
-       "team": "TTU",
+       "name": "Arch Manning",
+       "team": "TEX",
        "pos": "QB",
        "slot": "QB",
-       "sal": 8000
+       "sal": 7000
       },
       {
        "name": "Mark Fletcher Jr.",
@@ -1073,267 +515,825 @@
        "sal": 3500
       },
       {
-       "name": "Arch Manning",
-       "team": "TEX",
+       "name": "Thomas Castellanos",
+       "team": "TTU",
        "pos": "QB",
        "slot": "S-FLEX",
-       "sal": 7000
+       "sal": 8000
       }
      ],
      "salary": 50000
-    }
-   ]
-  },
-  {
-   "key": "iowatenn",
-   "title": "Iowa @ Tennessee",
-   "sub": "CFP first round showdown, lock 12:00 PM ET",
-   "showdown": true,
-   "picks": [
-    {
-     "label": "Our top pick",
-     "p3": 0.485,
-     "players": [
-      {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "CPT",
-       "sal": 18000
-      },
-      {
-       "name": "Tony Diaz",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8400
-      },
-      {
-       "name": "Braylon Staley",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8000
-      },
-      {
-       "name": "Reece Vander Zee",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5200
-      },
-      {
-       "name": "DJ Vonnahme",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4400
-      },
-      {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3400
-      }
-     ],
-     "salary": 47400
     },
     {
-     "label": "Different build",
-     "p3": 0.44,
+     "p": 0.067,
      "players": [
       {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "CPT",
-       "sal": 18000
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7000
       },
       {
-       "name": "L.J. Phillips Jr.",
-       "team": "IOWA",
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
        "pos": "RB",
-       "slot": "FLEX",
-       "sal": 10000
+       "slot": "RB",
+       "sal": 7400
       },
       {
-       "name": "Braylon Staley",
-       "team": "TENN",
+       "name": "Raleek Brown",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6200
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9100
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Coy Eakin",
+       "team": "TTU",
        "pos": "WR",
        "slot": "FLEX",
+       "sal": 3300
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "S-FLEX",
        "sal": 8000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.065,
+     "players": [
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7000
       },
       {
-       "name": "Reece Vander Zee",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5200
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
       },
       {
-       "name": "Cooper Ranvier",
-       "team": "TENN",
-       "pos": "K",
-       "slot": "FLEX",
+       "name": "Michael Terry III",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "RB",
        "sal": 4200
       },
       {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9100
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6400
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4600
+      },
+      {
+       "name": "Coy Eakin",
+       "team": "TTU",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3400
+       "sal": 3300
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8000
       }
      ],
-     "salary": 48800
+     "salary": 50000
     },
     {
-     "label": "Braylon Staley captain",
-     "p3": 0.464,
+     "p": 0.042,
      "players": [
       {
-       "name": "Braylon Staley",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "CPT",
-       "sal": 12000
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7000
       },
       {
-       "name": "DeSean Bishop",
-       "team": "TENN",
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Raleek Brown",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6200
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6400
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4600
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9100
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 4000
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.04,
+     "players": [
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7000
+      },
+      {
+       "name": "Derrek Cooper",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4400
+      },
+      {
+       "name": "Michael Terry III",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4200
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9100
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
        "pos": "RB",
        "slot": "FLEX",
-       "sal": 12000
+       "sal": 7400
       },
       {
-       "name": "Hank Brown",
-       "team": "IOWA",
+       "name": "Darian Mensah",
+       "team": "MIA",
        "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
+       "slot": "S-FLEX",
+       "sal": 9000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.034,
+     "players": [
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7000
       },
       {
-       "name": "Tony Diaz",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8400
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
       },
       {
-       "name": "Reece Vander Zee",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5200
+       "name": "Derrek Cooper",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4400
       },
       {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9100
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4600
+      },
+      {
+       "name": "Elija Lofton",
+       "team": "MIA",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3400
+       "sal": 3500
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 9000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.032,
+     "players": [
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7000
+      },
+      {
+       "name": "Raleek Brown",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6200
+      },
+      {
+       "name": "Michael Terry III",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4200
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9100
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6400
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4000
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8000
       }
      ],
      "salary": 49800
     },
     {
-     "label": "Tony Diaz captain",
-     "p3": 0.425,
+     "p": 0.031,
      "players": [
       {
-       "name": "Tony Diaz",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "CPT",
-       "sal": 12600
-      },
-      {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 12000
-      },
-      {
-       "name": "Hank Brown",
-       "team": "IOWA",
+       "name": "Arch Manning",
+       "team": "TEX",
        "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
+       "slot": "QB",
+       "sal": 7000
       },
       {
-       "name": "Braylon Staley",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8000
+       "name": "J'Koby Williams",
+       "team": "TTU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7800
       },
       {
-       "name": "Reece Vander Zee",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5200
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
       },
       {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9100
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4600
+      },
+      {
+       "name": "Kenny Johnson",
+       "team": "TTU",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3400
+       "sal": 5900
+      },
+      {
+       "name": "Coy Eakin",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 3300
       }
      ],
      "salary": 50000
     },
     {
-     "label": "DaSaahn Brame captain",
-     "p3": 0.398,
+     "p": 0.029,
      "players": [
       {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7000
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Michael Terry III",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4200
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
        "pos": "WR",
+       "slot": "WR",
+       "sal": 9100
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4600
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4000
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8000
+      }
+     ],
+     "salary": 49200
+    },
+    {
+     "p": 0.029,
+     "players": [
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7000
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7400
+      },
+      {
+       "name": "Michael Terry III",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4200
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9100
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6400
+      },
+      {
+       "name": "Elija Lofton",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Coy Eakin",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3300
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 9000
+      }
+     ],
+     "salary": 49900
+    }
+   ]
+  },
+  {
+   "key": "bsutex",
+   "title": "Boise State @ Texas",
+   "sub": "CFP first round showdown, lock 3:30 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.417,
+     "players": [
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
        "slot": "CPT",
-       "sal": 5100
+       "sal": 15000
       },
       {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
+       "name": "Rasean Jones",
+       "team": "BSU",
+       "pos": "WR",
        "slot": "FLEX",
-       "sal": 12000
+       "sal": 9400
       },
       {
-       "name": "L.J. Phillips Jr.",
-       "team": "IOWA",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 10000
-      },
-      {
-       "name": "Tony Diaz",
-       "team": "IOWA",
+       "name": "Ryan Wingo",
+       "team": "TEX",
        "pos": "WR",
        "slot": "FLEX",
        "sal": 8400
       },
       {
-       "name": "Braylon Staley",
-       "team": "TENN",
+       "name": "Cam Coleman",
+       "team": "TEX",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 8000
+       "sal": 6600
       },
       {
-       "name": "Reece Vander Zee",
-       "team": "IOWA",
+       "name": "Emmett Mosley V",
+       "team": "TEX",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 5200
+       "sal": 5800
+      },
+      {
+       "name": "Matt Wagner",
+       "team": "BSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4800
       }
      ],
-     "salary": 48700
+     "salary": 50000
+    },
+    {
+     "label": "Different build",
+     "p3": 0.385,
+     "players": [
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Rasean Jones",
+       "team": "BSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Derrek Cooper",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Gianni Spetic",
+       "team": "TEX",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Ryan Wingo captain",
+     "p3": 0.401,
+     "players": [
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Rasean Jones",
+       "team": "BSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Gianni Spetic",
+       "team": "TEX",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "label": "Rasean Jones captain",
+     "p3": 0.335,
+     "players": [
+      {
+       "name": "Rasean Jones",
+       "team": "BSU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Gianni Spetic",
+       "team": "TEX",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Cam Coleman captain",
+     "p3": 0.328,
+     "players": [
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 9900
+      },
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Rasean Jones",
+       "team": "BSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Gianni Spetic",
+       "team": "TEX",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      }
+     ],
+     "salary": 48500
     }
    ],
    "note": "",
@@ -1342,577 +1342,1409 @@
      "p": 0.4,
      "players": [
       {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "CPT",
-       "sal": 18000
-      },
-      {
-       "name": "L.J. Phillips Jr.",
-       "team": "IOWA",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 10000
-      },
-      {
-       "name": "Hank Brown",
-       "team": "IOWA",
+       "name": "Arch Manning",
+       "team": "TEX",
        "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Reece Vander Zee",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5200
-      },
-      {
-       "name": "DJ Vonnahme",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4400
-      },
-      {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3400
-      }
-     ],
-     "salary": 49800
-    },
-    {
-     "p": 0.146,
-     "players": [
-      {
-       "name": "Braylon Staley",
-       "team": "TENN",
-       "pos": "WR",
        "slot": "CPT",
-       "sal": 12000
+       "sal": 15000
       },
       {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 12000
-      },
-      {
-       "name": "L.J. Phillips Jr.",
-       "team": "IOWA",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 10000
-      },
-      {
-       "name": "Hank Brown",
-       "team": "IOWA",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Radarious Jackson",
-       "team": "TENN",
+       "name": "Rasean Jones",
+       "team": "BSU",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3600
+       "sal": 9400
       },
       {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
+       "name": "Ryan Wingo",
+       "team": "TEX",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3400
-      }
-     ],
-     "salary": 49800
-    },
-    {
-     "p": 0.09,
-     "players": [
-      {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "CPT",
-       "sal": 18000
+       "sal": 8400
       },
       {
-       "name": "L.J. Phillips Jr.",
-       "team": "IOWA",
+       "name": "Raleek Brown",
+       "team": "TEX",
        "pos": "RB",
-       "slot": "FLEX",
-       "sal": 10000
-      },
-      {
-       "name": "Braylon Staley",
-       "team": "TENN",
-       "pos": "WR",
        "slot": "FLEX",
        "sal": 8000
       },
       {
-       "name": "Reece Vander Zee",
-       "team": "IOWA",
+       "name": "Cam Coleman",
+       "team": "TEX",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 5200
+       "sal": 6600
       },
       {
-       "name": "DJ Vonnahme",
-       "team": "IOWA",
+       "name": "Emaree Winston",
+       "team": "TEX",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 4400
-      },
-      {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3400
+       "sal": 2200
       }
      ],
-     "salary": 49000
+     "salary": 49600
     },
     {
-     "p": 0.071,
+     "p": 0.151,
      "players": [
       {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
        "slot": "CPT",
-       "sal": 18000
+       "sal": 12600
       },
       {
-       "name": "Hank Brown",
-       "team": "IOWA",
+       "name": "Arch Manning",
+       "team": "TEX",
        "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Braylon Staley",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8000
-      },
-      {
-       "name": "Reece Vander Zee",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5200
-      },
-      {
-       "name": "DJ Vonnahme",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4400
-      },
-      {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3400
-      }
-     ],
-     "salary": 47800
-    },
-    {
-     "p": 0.054,
-     "players": [
-      {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "CPT",
-       "sal": 18000
-      },
-      {
-       "name": "L.J. Phillips Jr.",
-       "team": "IOWA",
-       "pos": "RB",
        "slot": "FLEX",
        "sal": 10000
       },
       {
-       "name": "Hank Brown",
-       "team": "IOWA",
-       "pos": "QB",
+       "name": "Rasean Jones",
+       "team": "BSU",
+       "pos": "WR",
        "slot": "FLEX",
-       "sal": 8800
+       "sal": 9400
       },
       {
-       "name": "Reece Vander Zee",
-       "team": "IOWA",
+       "name": "Cam Coleman",
+       "team": "TEX",
        "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Michael Terry III",
+       "team": "TEX",
+       "pos": "RB",
        "slot": "FLEX",
        "sal": 5200
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.117,
+     "players": [
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
       },
       {
-       "name": "DJ Vonnahme",
-       "team": "IOWA",
+       "name": "Rasean Jones",
+       "team": "BSU",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 4400
+       "sal": 9400
       },
       {
-       "name": "Radarious Jackson",
-       "team": "TENN",
+       "name": "Raleek Brown",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3600
+       "sal": 6600
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Michael Terry III",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5200
       }
      ],
      "salary": 50000
     },
     {
-     "p": 0.047,
+     "p": 0.084,
      "players": [
       {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "CPT",
-       "sal": 18000
-      },
-      {
-       "name": "L.J. Phillips Jr.",
-       "team": "IOWA",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 10000
-      },
-      {
-       "name": "Braylon Staley",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8000
-      },
-      {
-       "name": "Reece Vander Zee",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5200
-      },
-      {
-       "name": "DJ Vonnahme",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4400
-      },
-      {
-       "name": "Radarious Jackson",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      }
-     ],
-     "salary": 49200
-    },
-    {
-     "p": 0.042,
-     "players": [
-      {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "CPT",
-       "sal": 18000
-      },
-      {
-       "name": "Hank Brown",
-       "team": "IOWA",
+       "name": "Arch Manning",
+       "team": "TEX",
        "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Braylon Staley",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8000
-      },
-      {
-       "name": "Reece Vander Zee",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5200
-      },
-      {
-       "name": "DJ Vonnahme",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4400
-      },
-      {
-       "name": "Radarious Jackson",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      }
-     ],
-     "salary": 48000
-    },
-    {
-     "p": 0.026,
-     "players": [
-      {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
        "slot": "CPT",
-       "sal": 18000
+       "sal": 15000
       },
       {
-       "name": "L.J. Phillips Jr.",
-       "team": "IOWA",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 10000
-      },
-      {
-       "name": "Hank Brown",
-       "team": "IOWA",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "DJ Vonnahme",
-       "team": "IOWA",
+       "name": "Rasean Jones",
+       "team": "BSU",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 4400
+       "sal": 9400
       },
       {
-       "name": "Radarious Jackson",
-       "team": "TENN",
+       "name": "Ryan Wingo",
+       "team": "TEX",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3600
+       "sal": 8400
       },
       {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
+       "name": "Cam Coleman",
+       "team": "TEX",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3400
-      }
-     ],
-     "salary": 48200
-    },
-    {
-     "p": 0.023,
-     "players": [
-      {
-       "name": "DJ Vonnahme",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "CPT",
        "sal": 6600
       },
       {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 12000
-      },
-      {
-       "name": "L.J. Phillips Jr.",
-       "team": "IOWA",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 10000
-      },
-      {
-       "name": "Hank Brown",
-       "team": "IOWA",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Braylon Staley",
-       "team": "TENN",
+       "name": "Emmett Mosley V",
+       "team": "TEX",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 8000
+       "sal": 5800
       },
       {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
+       "name": "Matt Wagner",
+       "team": "BSU",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3400
+       "sal": 4800
       }
      ],
-     "salary": 48800
+     "salary": 50000
     },
     {
-     "p": 0.02,
+     "p": 0.069,
      "players": [
       {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
        "slot": "CPT",
-       "sal": 18000
+       "sal": 15000
       },
       {
-       "name": "L.J. Phillips Jr.",
-       "team": "IOWA",
+       "name": "Rasean Jones",
+       "team": "BSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Derrek Cooper",
+       "team": "TEX",
        "pos": "RB",
        "slot": "FLEX",
-       "sal": 10000
+       "sal": 5400
       },
       {
-       "name": "Braylon Staley",
-       "team": "TENN",
+       "name": "Michael Terry III",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.059,
+     "players": [
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
        "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Raleek Brown",
+       "team": "TEX",
+       "pos": "RB",
        "slot": "FLEX",
        "sal": 8000
       },
       {
-       "name": "DJ Vonnahme",
-       "team": "IOWA",
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Matt Wagner",
+       "team": "BSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4800
+      }
+     ],
+     "salary": 48600
+    },
+    {
+     "p": 0.041,
+     "players": [
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Rasean Jones",
+       "team": "BSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Derrek Cooper",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.033,
+     "players": [
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Rasean Jones",
+       "team": "BSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Akeem Wright",
+       "team": "BSU",
        "pos": "WR",
        "slot": "FLEX",
        "sal": 4400
-      },
-      {
-       "name": "Radarious Jackson",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      },
-      {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3400
       }
      ],
-     "salary": 47400
+     "salary": 49600
     },
     {
      "p": 0.018,
      "players": [
       {
-       "name": "DJ Vonnahme",
-       "team": "IOWA",
-       "pos": "WR",
-       "slot": "CPT",
-       "sal": 6600
-      },
-      {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 12000
-      },
-      {
-       "name": "L.J. Phillips Jr.",
-       "team": "IOWA",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 10000
-      },
-      {
-       "name": "Hank Brown",
-       "team": "IOWA",
+       "name": "Arch Manning",
+       "team": "TEX",
        "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
+       "slot": "CPT",
+       "sal": 15000
       },
       {
-       "name": "Braylon Staley",
-       "team": "TENN",
+       "name": "Rasean Jones",
+       "team": "BSU",
        "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Raleek Brown",
+       "team": "TEX",
+       "pos": "RB",
        "slot": "FLEX",
        "sal": 8000
       },
       {
-       "name": "Radarious Jackson",
-       "team": "TENN",
+       "name": "Cam Coleman",
+       "team": "TEX",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3600
+       "sal": 6600
+      },
+      {
+       "name": "Ben Ford",
+       "team": "BSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.016,
+     "players": [
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Rasean Jones",
+       "team": "BSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jermaine Bishop Jr.",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
       }
      ],
      "salary": 49000
     },
     {
-     "p": 0.017,
+     "p": 0.007,
      "players": [
       {
-       "name": "DeSean Bishop",
-       "team": "TENN",
-       "pos": "RB",
-       "slot": "CPT",
-       "sal": 18000
-      },
-      {
-       "name": "Hank Brown",
-       "team": "IOWA",
+       "name": "Arch Manning",
+       "team": "TEX",
        "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
+       "slot": "CPT",
+       "sal": 15000
       },
       {
-       "name": "Braylon Staley",
-       "team": "TENN",
+       "name": "Ryan Wingo",
+       "team": "TEX",
        "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Raleek Brown",
+       "team": "TEX",
+       "pos": "RB",
        "slot": "FLEX",
        "sal": 8000
       },
       {
-       "name": "DJ Vonnahme",
-       "team": "IOWA",
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Emmett Mosley V",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Akeem Wright",
+       "team": "BSU",
        "pos": "WR",
        "slot": "FLEX",
        "sal": 4400
-      },
-      {
-       "name": "Radarious Jackson",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      },
-      {
-       "name": "DaSaahn Brame",
-       "team": "TENN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3400
       }
      ],
-     "salary": 46200
+     "salary": 48200
+    },
+    {
+     "p": 0.004,
+     "players": [
+      {
+       "name": "Arch Manning",
+       "team": "TEX",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Rasean Jones",
+       "team": "BSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Ryan Wingo",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Raleek Brown",
+       "team": "TEX",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Cam Coleman",
+       "team": "TEX",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Qumonte Williams Jr.",
+       "team": "BSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 48400
+    }
+   ]
+  },
+  {
+   "key": "ttumia",
+   "title": "Texas Tech @ Miami",
+   "sub": "CFP first round showdown, lock 7:30 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.405,
+     "players": [
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "J'Koby Williams",
+       "team": "TTU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Coy Eakin",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 48900
+    },
+    {
+     "label": "Different build",
+     "p3": 0.379,
+     "players": [
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "J'Koby Williams",
+       "team": "TTU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Kenny Johnson",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Daylyn Upshaw",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Thomas Castellanos captain",
+     "p3": 0.377,
+     "players": [
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Kenny Johnson",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Coy Eakin",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Mark Fletcher Jr. captain",
+     "p3": 0.331,
+     "players": [
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12300
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Cooper Barkate",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Kenny Johnson",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Coy Eakin",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "label": "J'Koby Williams captain",
+     "p3": 0.322,
+     "players": [
+      {
+       "name": "J'Koby Williams",
+       "team": "TTU",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12900
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Kenny Johnson",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Jett Carpenter",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49700
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.4,
+     "players": [
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "J'Koby Williams",
+       "team": "TTU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Coy Eakin",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.209,
+     "players": [
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Jett Carpenter",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.157,
+     "players": [
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Elija Lofton",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      },
+      {
+       "name": "Coy Eakin",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.065,
+     "players": [
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12300
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Elija Lofton",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      },
+      {
+       "name": "Coy Eakin",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 48900
+    },
+    {
+     "p": 0.049,
+     "players": [
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "J'Koby Williams",
+       "team": "TTU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Elija Lofton",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      }
+     ],
+     "salary": 49100
+    },
+    {
+     "p": 0.046,
+     "players": [
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "J'Koby Williams",
+       "team": "TTU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Coy Eakin",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 48900
+    },
+    {
+     "p": 0.035,
+     "players": [
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "J'Koby Williams",
+       "team": "TTU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Daylyn Upshaw",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Elija Lofton",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.015,
+     "players": [
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "J'Koby Williams",
+       "team": "TTU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Micah Hudson",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.011,
+     "players": [
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "J'Koby Williams",
+       "team": "TTU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Micah Hudson",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Elija Lofton",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "p": 0.004,
+     "players": [
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "J'Koby Williams",
+       "team": "TTU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Elija Lofton",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      },
+      {
+       "name": "Coy Eakin",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 48700
+    },
+    {
+     "p": 0.004,
+     "players": [
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Thomas Castellanos",
+       "team": "TTU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Elija Lofton",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      },
+      {
+       "name": "Jett Carpenter",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 48700
+    },
+    {
+     "p": 0.003,
+     "players": [
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Kenny Johnson",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Terrance Carter Jr.",
+       "team": "TTU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Elija Lofton",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      }
+     ],
+     "salary": 48500
     }
    ]
   }
