@@ -1,5 +1,5 @@
 {
- "asof": "3:49 PM ET, 19 Dec 2026",
+ "asof": "7:40 PM ET, 19 Dec 2026",
  "teams": {
   "SEA": {
    "color": "#69BE28",
@@ -19,6 +19,838 @@
   }
  },
  "slates": [
+  {
+   "key": "chibuf",
+   "title": "Bears @ Bills",
+   "sub": "Showdown, lock 8:20 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.413,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "DJ Moore",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Different build",
+     "p3": 0.407,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Bills",
+       "team": "BUF",
+       "pos": "DST",
+       "slot": "FLEX",
+       "sal": 4000
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "James Cook III captain",
+     "p3": 0.349,
+     "players": [
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "DJ Moore",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Bills",
+       "team": "BUF",
+       "pos": "DST",
+       "slot": "FLEX",
+       "sal": 4000
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Rome Odunze captain",
+     "p3": 0.336,
+     "players": [
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12000
+      },
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Tyler Bass",
+       "team": "BUF",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "label": "Tyler Bass captain",
+     "p3": 0.328,
+     "players": [
+      {
+       "name": "Tyler Bass",
+       "team": "BUF",
+       "pos": "K",
+       "slot": "CPT",
+       "sal": 7500
+      },
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Luther Burden III",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "DJ Moore",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49500
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.6,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Caleb Williams",
+       "team": "CHI",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Qadir Ismail",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 1200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.054,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "DJ Moore",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.046,
+     "players": [
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12000
+      },
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Caleb Williams",
+       "team": "CHI",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Keon Coleman",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2800
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.041,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Caleb Williams",
+       "team": "CHI",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Luther Burden III",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Keon Coleman",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2800
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.026,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Caleb Williams",
+       "team": "CHI",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "DJ Moore",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Keon Coleman",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2800
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "p": 0.023,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Caleb Williams",
+       "team": "CHI",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "p": 0.023,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Rome Odunze",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Cairo Santos",
+       "team": "CHI",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.021,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Caleb Williams",
+       "team": "CHI",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Zavion Thomas",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1800
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.021,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Caleb Williams",
+       "team": "CHI",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Luther Burden III",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "DJ Moore",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      },
+      {
+       "name": "Keon Coleman",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2800
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.017,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Caleb Williams",
+       "team": "CHI",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Cairo Santos",
+       "team": "CHI",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "p": 0.016,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Caleb Williams",
+       "team": "CHI",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Luther Burden III",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Khalil Shakir",
+       "team": "BUF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.011,
+     "players": [
+      {
+       "name": "Josh Allen",
+       "team": "BUF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Caleb Williams",
+       "team": "CHI",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "James Cook III",
+       "team": "BUF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Tyler Bass",
+       "team": "BUF",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Kalif Raymond",
+       "team": "CHI",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Sam Roush",
+       "team": "CHI",
+       "pos": "TE",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49500
+    }
+   ]
+  },
   {
    "key": "classic",
    "title": "Classic (2 games)",
