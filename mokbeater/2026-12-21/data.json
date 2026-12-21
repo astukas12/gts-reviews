@@ -1,0 +1,2752 @@
+{
+ "asof": "9:40 AM ET, 21 Dec 2026",
+ "teams": {
+  "KENNS": {
+   "color": "#FDBB30",
+   "name": "Kennesaw State"
+  },
+  "TLSA": {
+   "color": "#003595",
+   "name": "Tulsa"
+  },
+  "BUFF": {
+   "color": "#005BBB",
+   "name": "Buffalo"
+  },
+  "UNT": {
+   "color": "#068F33",
+   "name": "North Texas"
+  }
+ },
+ "slates": [
+  {
+   "key": "classic",
+   "title": "2-game classic",
+   "sub": "Mon 21 Dec: App State at Middle Tennessee and Western Michigan at Texas State, 8 players, lock 11:00 AM ET",
+   "showdown": false,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "players": [
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 9300
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Antonio Martin",
+       "team": "MTSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5200
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3300
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 9300
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6700
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 5600
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6600
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3300
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 9300
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 5600
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Antonio Martin",
+       "team": "MTSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5200
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 9300
+      }
+     ],
+     "salary": 49600
+    }
+   ],
+   "note": "When two of our picks are close, we list first the one with more players from the 2:30 PM game, you can still swap them after the first game. Lineups are in DraftKings entry order (QB, RB, RB, WR, WR, WR, FLEX, S-FLEX), with the 2:30 PM players in FLEX and S-FLEX when the roster allows.",
+   "guesses": [
+    {
+     "p": 0.18,
+     "players": [
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6600
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3300
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 9300
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.084,
+     "players": [
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6600
+      },
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7600
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5200
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 9300
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.074,
+     "players": [
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 5600
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.07,
+     "players": [
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 9300
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5200
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.05,
+     "players": [
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 9300
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Antonio Martin",
+       "team": "MTSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5200
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 5200
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.04,
+     "players": [
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 9300
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6700
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.04,
+     "players": [
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 9300
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Antonio Martin",
+       "team": "MTSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5200
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.036,
+     "players": [
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6600
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 5200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.033,
+     "players": [
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 5600
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.031,
+     "players": [
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 5600
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Antonio Martin",
+       "team": "MTSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5200
+      },
+      {
+       "name": "Cam'ron Lacy",
+       "team": "MTSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5200
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 9300
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.03,
+     "players": [
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6600
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3300
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 9300
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.028,
+     "players": [
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6600
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Antonio Martin",
+       "team": "MTSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5200
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6700
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3700
+      },
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 9300
+      }
+     ],
+     "salary": 49900
+    }
+   ]
+  },
+  {
+   "key": "appmtsu",
+   "title": "App State @ Middle Tennessee",
+   "sub": "Myrtle Beach Bowl showdown, lock 11:00 AM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.423,
+     "players": [
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Different build",
+     "p3": 0.402,
+     "players": [
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Antonio Martin",
+       "team": "MTSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "James London",
+       "team": "APPST",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Malachi Singleton captain",
+     "p3": 0.36,
+     "players": [
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Antonio Martin",
+       "team": "MTSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 49000
+    },
+    {
+     "label": "Chris Lofton captain",
+     "p3": 0.36,
+     "players": [
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 11100
+      },
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Cam'ron Lacy",
+       "team": "MTSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Peter Costelli captain",
+     "p3": 0.352,
+     "players": [
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 50000
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.6,
+     "players": [
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Antonio Martin",
+       "team": "MTSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.097,
+     "players": [
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.038,
+     "players": [
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.031,
+     "players": [
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 9600
+      },
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Cam'ron Lacy",
+       "team": "MTSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Antonio Martin",
+       "team": "MTSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.021,
+     "players": [
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 9600
+      },
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Cam'ron Lacy",
+       "team": "MTSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "p": 0.021,
+     "players": [
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Cam'ron Lacy",
+       "team": "MTSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Terrence Brown",
+       "team": "MTSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Jackson Grier",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1400
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.02,
+     "players": [
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 11100
+      },
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Cam'ron Lacy",
+       "team": "MTSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.018,
+     "players": [
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Cam'ron Lacy",
+       "team": "MTSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Antonio Martin",
+       "team": "MTSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Jackson Grier",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1400
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.018,
+     "players": [
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Cam'ron Lacy",
+       "team": "MTSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Antonio Martin",
+       "team": "MTSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.017,
+     "players": [
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 4800
+      },
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Cam'ron Lacy",
+       "team": "MTSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.017,
+     "players": [
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Cam'ron Lacy",
+       "team": "MTSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Chris Lofton",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Darrin Fugitt",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "p": 0.017,
+     "players": [
+      {
+       "name": "Nate Branch",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 9600
+      },
+      {
+       "name": "Malachi Singleton",
+       "team": "APPST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Cam'ron Lacy",
+       "team": "MTSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Peter Costelli",
+       "team": "MTSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Jaquari Lewis",
+       "team": "APPST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Jackson Grier",
+       "team": "APPST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1400
+      }
+     ],
+     "salary": 49400
+    }
+   ]
+  },
+  {
+   "key": "wmutxst",
+   "title": "Western Michigan @ Texas State",
+   "sub": "Famous Idaho Potato Bowl showdown, lock 2:30 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.432,
+     "players": [
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 12200
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Tucker Cusano",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Different build",
+     "p3": 0.391,
+     "players": [
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 12200
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Jacob Bonilla",
+       "team": "TXST",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5200
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Egypt Nelson captain",
+     "p3": 0.426,
+     "players": [
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 3000
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 12200
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Beau Sparks captain",
+     "p3": 0.409,
+     "players": [
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12900
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 12200
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Tucker Cusano",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 48900
+    },
+    {
+     "label": "Brad Jackson captain",
+     "p3": 0.403,
+     "players": [
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 18300
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Baylin Brooks",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49900
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.6,
+     "players": [
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12900
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 12200
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Tucker Cusano",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.097,
+     "players": [
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 18300
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Baylin Brooks",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.051,
+     "players": [
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 12200
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Tucker Cusano",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.038,
+     "players": [
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 3000
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 12200
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.036,
+     "players": [
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 18300
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Tucker Cusano",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "p": 0.036,
+     "players": [
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 12200
+      },
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      },
+      {
+       "name": "Jordan Martin",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "p": 0.021,
+     "players": [
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 18300
+      },
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Baylin Brooks",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.021,
+     "players": [
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 12200
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      },
+      {
+       "name": "Jordan Martin",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49200
+    },
+    {
+     "p": 0.019,
+     "players": [
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 12200
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Jacob Bonilla",
+       "team": "TXST",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5200
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.014,
+     "players": [
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 12200
+      },
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Tucker Cusano",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      },
+      {
+       "name": "Jordan Martin",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.013,
+     "players": [
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 18300
+      },
+      {
+       "name": "Torrance Burgess Jr.",
+       "team": "TXST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Broc Lowry",
+       "team": "WMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Egypt Nelson",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      },
+      {
+       "name": "Jordan Martin",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.011,
+     "players": [
+      {
+       "name": "Brad Jackson",
+       "team": "TXST",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 18300
+      },
+      {
+       "name": "Jalen Buckley",
+       "team": "WMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Beau Sparks",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Zechariah Sample",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Baylin Brooks",
+       "team": "WMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Tucker Cusano",
+       "team": "TXST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      }
+     ],
+     "salary": 49700
+    }
+   ]
+  }
+ ]
+}
