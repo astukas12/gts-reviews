@@ -4,8 +4,8 @@
       "slate_id": "2026-12-21-mon",
       "window": "MON",
       "sheet_file": "2026-12-21_CFB_MON.xlsx",
-      "sheet_md5": "3d5e025c40dff0f4b4c090f377591efe",
-      "sheet_modified": "2026-12-21 10:48 ET",
+      "sheet_md5": "7a34acd4c2589ca04db2aff879aab171",
+      "sheet_modified": "2026-12-21 10:55 ET",
       "lines_source": "Pinnacle 2026-12-20",
       "lines_file": "market_2026-12-21_2033_MON.rds",
       "lines_pulled_at": "2026-12-20 20:33 ET",
@@ -15,8 +15,8 @@
       "props_pulled_at": "2026-12-20 20:33 ET",
       "props_rows": 0,
       "availability_file": "2026-12-21_CFB_MON_outs.csv",
-      "availability_pulled_at": "2026-12-21 10:48 ET",
-      "built_at": "2026-12-21 10:48 ET",
+      "availability_pulled_at": "2026-12-21 10:55 ET",
+      "built_at": "2026-12-21 10:55 ET",
       "footer": "Lines as of 2026-12-20 20:33 ET"
     },
     "rule": "Built by R/research_page_sync.R from the sheet workbook, the market and props files the build read, and the build's OUT list. No second source."
@@ -135,6 +135,11 @@
         "team": "MTSU",
         "player": "Peter Costelli",
         "source": "crunch OUT 21 Dec 10:48 ET"
+      },
+      {
+        "team": "MTSU",
+        "player": "Cam'ron Lacy",
+        "source": "crunch OUT 21 Dec 10:55 ET"
       }
     ],
     "source": "2026-12-21_CFB_MON_outs.csv"
