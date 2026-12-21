@@ -4,8 +4,8 @@
       "slate_id": "2026-12-21-mon",
       "window": "MON",
       "sheet_file": "2026-12-21_CFB_MON.xlsx",
-      "sheet_md5": "0a0693f99a561eccfffdf522469a3483",
-      "sheet_modified": "2026-12-21 09:01 ET",
+      "sheet_md5": "3d5e025c40dff0f4b4c090f377591efe",
+      "sheet_modified": "2026-12-21 10:48 ET",
       "lines_source": "Pinnacle 2026-12-20",
       "lines_file": "market_2026-12-21_2033_MON.rds",
       "lines_pulled_at": "2026-12-20 20:33 ET",
@@ -15,8 +15,8 @@
       "props_pulled_at": "2026-12-20 20:33 ET",
       "props_rows": 0,
       "availability_file": "2026-12-21_CFB_MON_outs.csv",
-      "availability_pulled_at": "2026-12-21 09:01 ET",
-      "built_at": "2026-12-21 09:09 ET",
+      "availability_pulled_at": "2026-12-21 10:48 ET",
+      "built_at": "2026-12-21 10:48 ET",
       "footer": "Lines as of 2026-12-20 20:33 ET"
     },
     "rule": "Built by R/research_page_sync.R from the sheet workbook, the market and props files the build read, and the build's OUT list. No second source."
@@ -35,8 +35,8 @@
         "MTSU": 22.25
       },
       "market_source": "Pinnacle 2026-12-20",
-      "fav_pass_yds": null,
-      "dog_pass_yds": null
+      "fav_pass_yds": 228.5,
+      "dog_pass_yds": 182.5
     },
     {
       "away": "WMU",
@@ -130,6 +130,11 @@
         "team": "WMU",
         "player": "Dieter Kelly",
         "source": "bowl status: Reported"
+      },
+      {
+        "team": "MTSU",
+        "player": "Peter Costelli",
+        "source": "crunch OUT 21 Dec 10:48 ET"
       }
     ],
     "source": "2026-12-21_CFB_MON_outs.csv"
