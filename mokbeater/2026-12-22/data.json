@@ -1,0 +1,1920 @@
+{
+ "asof": "4:40 PM ET, 22 Dec 2026",
+ "teams": {
+  "KENNS": {
+   "color": "#FDBB30",
+   "name": "Kennesaw State"
+  },
+  "TLSA": {
+   "color": "#003595",
+   "name": "Tulsa"
+  },
+  "BUFF": {
+   "color": "#005BBB",
+   "name": "Buffalo"
+  },
+  "UNT": {
+   "color": "#068F33",
+   "name": "North Texas"
+  }
+ },
+ "slates": [
+  {
+   "key": "classic",
+   "title": "2-game classic",
+   "sub": "Tue 22 Dec: Toledo at Georgia Southern and Arizona State at Washington, 8 players, lock 5:00 PM ET",
+   "showdown": false,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "players": [
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3600
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7200
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Jayden Limar",
+       "team": "UW",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5700
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8200
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "Jayden Limar",
+       "team": "UW",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5700
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8200
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "Brian Bonner Jr.",
+       "team": "UW",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4500
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Dezmen Roebuck",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6300
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7200
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Brian Bonner Jr.",
+       "team": "UW",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4500
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Dezmen Roebuck",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6300
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8200
+      }
+     ],
+     "salary": 49600
+    }
+   ],
+   "note": "When two of our picks are close, we list first the one with more players from the 8:30 PM game, you can still swap them after the first game. Lineups are in DraftKings entry order (QB, RB, RB, WR, WR, WR, FLEX, S-FLEX), with the 8:30 PM players in FLEX and S-FLEX when the roster allows.",
+   "guesses": [
+    {
+     "p": 0.18,
+     "players": [
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.159,
+     "players": [
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3600
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.121,
+     "players": [
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "Jayden Limar",
+       "team": "UW",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5700
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8200
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.12,
+     "players": [
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "Jayden Limar",
+       "team": "UW",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5700
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Dezmen Roebuck",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6300
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.076,
+     "players": [
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      },
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "p": 0.056,
+     "players": [
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "Autavius Ison",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4700
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Dezmen Roebuck",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6300
+      },
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.047,
+     "players": [
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Dezmen Roebuck",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6300
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      },
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.026,
+     "players": [
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "David Mbadinga",
+       "team": "GSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Dezmen Roebuck",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6300
+      },
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.023,
+     "players": [
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Jayden Limar",
+       "team": "UW",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5700
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6000
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6800
+      },
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.023,
+     "players": [
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Daryl Barnett Jr.",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4600
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "p": 0.022,
+     "players": [
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6000
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.022,
+     "players": [
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7200
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7700
+      },
+      {
+       "name": "Jayden Limar",
+       "team": "UW",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5700
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4800
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8200
+      }
+     ],
+     "salary": 49600
+    }
+   ]
+  },
+  {
+   "key": "tolgsu",
+   "title": "Toledo @ Georgia Southern",
+   "sub": "Cure Bowl showdown, lock 5:00 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.462,
+     "players": [
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 9000
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Daryl Barnett Jr.",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Different build",
+     "p3": 0.316,
+     "players": [
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 9000
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Khamoni Robinson",
+       "team": "TOL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Tripp Bryant",
+       "team": "GSU",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Max Johnson captain",
+     "p3": 0.451,
+     "players": [
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Andre Greene Jr.",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49000
+    },
+    {
+     "label": "Alex Taylor captain",
+     "p3": 0.44,
+     "players": [
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 11400
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "River Helms",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49000
+    },
+    {
+     "label": "Connor Walendzak captain",
+     "p3": 0.397,
+     "players": [
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 14700
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Andre Greene Jr.",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 48700
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.4,
+     "players": [
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 11400
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Khamoni Robinson",
+       "team": "TOL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Daryl Barnett Jr.",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5200
+      }
+     ],
+     "salary": 49200
+    },
+    {
+     "p": 0.115,
+     "players": [
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 9000
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Daryl Barnett Jr.",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.088,
+     "players": [
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Khamoni Robinson",
+       "team": "TOL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "River Helms",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 48800
+    },
+    {
+     "p": 0.067,
+     "players": [
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 11400
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "River Helms",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49000
+    },
+    {
+     "p": 0.066,
+     "players": [
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12000
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Khamoni Robinson",
+       "team": "TOL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Daryl Barnett Jr.",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5200
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "p": 0.042,
+     "players": [
+      {
+       "name": "Khamoni Robinson",
+       "team": "TOL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 12300
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Daryl Barnett Jr.",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5200
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.039,
+     "players": [
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 9000
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Khamoni Robinson",
+       "team": "TOL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Daryl Barnett Jr.",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5200
+      }
+     ],
+     "salary": 48400
+    },
+    {
+     "p": 0.037,
+     "players": [
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 11400
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Khamoni Robinson",
+       "team": "TOL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "River Helms",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49200
+    },
+    {
+     "p": 0.035,
+     "players": [
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Andre Greene Jr.",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49000
+    },
+    {
+     "p": 0.032,
+     "players": [
+      {
+       "name": "Daryl Barnett Jr.",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 7800
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6000
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.019,
+     "players": [
+      {
+       "name": "Adjatay Dabbs",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12000
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "River Helms",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49200
+    },
+    {
+     "p": 0.014,
+     "players": [
+      {
+       "name": "Daryl Barnett Jr.",
+       "team": "TOL",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 7800
+      },
+      {
+       "name": "Max Johnson",
+       "team": "GSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Connor Walendzak",
+       "team": "TOL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Khamoni Robinson",
+       "team": "TOL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Alex Taylor",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Josh Dallas",
+       "team": "GSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6000
+      }
+     ],
+     "salary": 49800
+    }
+   ]
+  }
+ ]
+}
