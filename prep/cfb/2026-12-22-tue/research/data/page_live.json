@@ -4,20 +4,20 @@
       "slate_id": "2026-12-22-tue",
       "window": "TUE",
       "sheet_file": "2026-12-22_CFB_TUE.xlsx",
-      "sheet_md5": "82205b64d124b43d55fd54a228ef4bff",
-      "sheet_modified": "2026-12-22 10:57 ET",
-      "lines_source": "Pinnacle 2026-12-22 10:55 ET (no-vig fair: TOL@GSU total 50.7 spread 10.6; ASU@UW total 47.9 spread 9.5)",
-      "lines_file": "market_2026-12-22_1100_TUE.rds",
-      "lines_pulled_at": "2026-12-22 10:57 ET",
+      "sheet_md5": "08c21ce4c463ba5041c0d2b9cc81dbd6",
+      "sheet_modified": "2026-12-22 13:47 ET",
+      "lines_source": "Pinnacle 2026-12-22",
+      "lines_file": "market_2026-12-22_1305_TUE.rds",
+      "lines_pulled_at": "2026-12-22 13:05 ET",
       "newer_market_pull_than_sheet": false,
-      "newest_market_file": "market_2026-12-22_1100_TUE.rds",
-      "props_file": "pinnacle_props_2026-12-22_1055_TUE.rds",
-      "props_pulled_at": "2026-12-22 10:56 ET",
+      "newest_market_file": "market_2026-12-22_1305_TUE.rds",
+      "props_file": "pinnacle_props_2026-12-22_1305_TUE.rds",
+      "props_pulled_at": "2026-12-22 13:05 ET",
       "props_rows": 0,
       "availability_file": "2026-12-22_CFB_TUE_outs.csv",
-      "availability_pulled_at": "2026-12-22 10:57 ET",
-      "built_at": "2026-12-22 12:10 ET",
-      "footer": "Lines as of 2026-12-22 10:57 ET"
+      "availability_pulled_at": "2026-12-22 13:08 ET",
+      "built_at": "2026-12-22 13:47 ET",
+      "footer": "Lines as of 2026-12-22 13:05 ET"
     },
     "rule": "Built by R/research_page_sync.R from the sheet workbook, the market and props files the build read, and the build's OUT list. No second source."
   },
@@ -34,7 +34,7 @@
         "GSU": 30.5,
         "TOL": 20
       },
-      "market_source": "Pinnacle 2026-12-22 10:55 ET (no-vig fair: TOL@GSU total 50.7 spread 10.6; ASU@UW total 47.9 spread 9.5)",
+      "market_source": "Pinnacle 2026-12-22",
       "fav_pass_yds": null,
       "dog_pass_yds": null
     },
@@ -43,14 +43,14 @@
       "home": "UW",
       "fav": "UW",
       "dog": "ASU",
-      "spread": 9.5,
+      "spread": 9,
       "total": 48,
-      "label": "UW -9.5",
+      "label": "UW -9.0",
       "implied": {
-        "UW": 28.75,
-        "ASU": 19.25
+        "UW": 28.5,
+        "ASU": 19.5
       },
-      "market_source": "Pinnacle 2026-12-22 10:55 ET (no-vig fair: TOL@GSU total 50.7 spread 10.6; ASU@UW total 47.9 spread 9.5)",
+      "market_source": "Pinnacle 2026-12-22",
       "fav_pass_yds": null,
       "dog_pass_yds": null
     }
@@ -59,33 +59,33 @@
     "TOL": {
       "props": {
         "status": "none posted",
-        "pull_time": "2026-12-22 10:56 ET",
+        "pull_time": "2026-12-22 13:05 ET",
         "lines": null,
-        "source": "pinnacle_props_2026-12-22_1055_TUE.rds"
+        "source": "pinnacle_props_2026-12-22_1305_TUE.rds"
       }
     },
     "ASU": {
       "props": {
         "status": "none posted",
-        "pull_time": "2026-12-22 10:56 ET",
+        "pull_time": "2026-12-22 13:05 ET",
         "lines": null,
-        "source": "pinnacle_props_2026-12-22_1055_TUE.rds"
+        "source": "pinnacle_props_2026-12-22_1305_TUE.rds"
       }
     },
     "GSU": {
       "props": {
         "status": "none posted",
-        "pull_time": "2026-12-22 10:56 ET",
+        "pull_time": "2026-12-22 13:05 ET",
         "lines": null,
-        "source": "pinnacle_props_2026-12-22_1055_TUE.rds"
+        "source": "pinnacle_props_2026-12-22_1305_TUE.rds"
       }
     },
     "UW": {
       "props": {
         "status": "none posted",
-        "pull_time": "2026-12-22 10:56 ET",
+        "pull_time": "2026-12-22 13:05 ET",
         "lines": null,
-        "source": "pinnacle_props_2026-12-22_1055_TUE.rds"
+        "source": "pinnacle_props_2026-12-22_1305_TUE.rds"
       }
     }
   },
@@ -135,6 +135,11 @@
         "team": "ASU",
         "player": "Cutter Boley",
         "source": "bowl status: Confirmed"
+      },
+      {
+        "team": "ASU",
+        "player": "Reed Harris",
+        "source": "bowl status: Reported"
       }
     ],
     "source": "2026-12-22_CFB_TUE_outs.csv"
