@@ -1,0 +1,1920 @@
+{
+ "asof": "6:51 PM ET, 23 Dec 2026",
+ "teams": {
+  "KENNS": {
+   "color": "#FDBB30",
+   "name": "Kennesaw State"
+  },
+  "TLSA": {
+   "color": "#003595",
+   "name": "Tulsa"
+  },
+  "BUFF": {
+   "color": "#005BBB",
+   "name": "Buffalo"
+  },
+  "UNT": {
+   "color": "#068F33",
+   "name": "North Texas"
+  }
+ },
+ "slates": [
+  {
+   "key": "classic",
+   "title": "2-game classic",
+   "sub": "Wed 23 Dec: Stanford at Oregon State and Liberty at New Mexico, 8 players, lock 7:30 PM ET",
+   "showdown": false,
+   "picks": [
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6100
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5000
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Darius Copeland",
+       "team": "LIB",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4300
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6500
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6100
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5000
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Makai Jackson",
+       "team": "LIB",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6000
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5300
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "DJ Darling",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Our top pick",
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6100
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5300
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "DJ Darling",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5000
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5300
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "DJ Darling",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6100
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Champ Hampton",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4000
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5300
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6500
+      }
+     ],
+     "salary": 49800
+    }
+   ],
+   "note": "When two of our picks are close, we list first the one with more players from the later games, you can still swap them after the first game. Lineups are in DraftKings entry order (QB, RB, RB, WR, WR, WR, FLEX, S-FLEX), with the later-game players in FLEX and S-FLEX when the roster allows.",
+   "guesses": [
+    {
+     "p": 0.18,
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6100
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5300
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Cynai Thomas",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 4100
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.204,
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6100
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5300
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Adonis McDaniel",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.176,
+     "players": [
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5300
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.128,
+     "players": [
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5300
+      },
+      {
+       "name": "Eric Olsen",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.069,
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6100
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Cynai Thomas",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4100
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "S-FLEX",
+       "sal": 5000
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.063,
+     "players": [
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Deshaun Buchanan",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4000
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Adonis McDaniel",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3800
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.062,
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6100
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Eric Olsen",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Adonis McDaniel",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3800
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "S-FLEX",
+       "sal": 5000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.051,
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6100
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Caden High",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5800
+      },
+      {
+       "name": "Cynai Thomas",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4100
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Adonis McDaniel",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.051,
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6100
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Eric Olsen",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Cynai Thomas",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 4100
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.008,
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6100
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5300
+      },
+      {
+       "name": "Cynai Thomas",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4100
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Adonis McDaniel",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.005,
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6100
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Adonis McDaniel",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3800
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "S-FLEX",
+       "sal": 5000
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "p": 0.003,
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6100
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Cynai Thomas",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4100
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Cade Keith",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 4800
+      }
+     ],
+     "salary": 49500
+    }
+   ]
+  },
+  {
+   "key": "stanorst",
+   "title": "Stanford @ Oregon State",
+   "sub": "Showdown, lock 7:30 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.441,
+     "players": [
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15300
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Liam Thorpe",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "label": "Different build",
+     "p3": 0.411,
+     "players": [
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15300
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Eric Olsen",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Champ Hampton",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1600
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "label": "Jesse Legree captain",
+     "p3": 0.429,
+     "players": [
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10200
+      },
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Champ Hampton",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1600
+      }
+     ],
+     "salary": 49100
+    },
+    {
+     "label": "Davis Warren captain",
+     "p3": 0.329,
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 12300
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10200
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Eric Olsen",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Maalik Murphy captain",
+     "p3": 0.323,
+     "players": [
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 14700
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10200
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Eric Olsen",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Champ Hampton",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1600
+      }
+     ],
+     "salary": 49500
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.4,
+     "players": [
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15300
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Gabe Milbourn",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.075,
+     "players": [
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 14700
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10200
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Atticus Joseph",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.057,
+     "players": [
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10200
+      },
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Eric Olsen",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Adonis McDaniel",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.05,
+     "players": [
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15300
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Adonis McDaniel",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      },
+      {
+       "name": "Jordan Onovughe",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.049,
+     "players": [
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15300
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Cynai Thomas",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Atticus Joseph",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.041,
+     "players": [
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 6600
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10200
+      },
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Cynai Thomas",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.038,
+     "players": [
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10200
+      },
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Cynai Thomas",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Gabe Milbourn",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.037,
+     "players": [
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 12300
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10200
+      },
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Jordan Onovughe",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.03,
+     "players": [
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 14700
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10200
+      },
+      {
+       "name": "Eric Olsen",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Cynai Thomas",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.024,
+     "players": [
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 10200
+      },
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Adonis McDaniel",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      },
+      {
+       "name": "Champ Hampton",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1600
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.022,
+     "players": [
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15300
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Cynai Thomas",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.021,
+     "players": [
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 15300
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Eric Olsen",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Adonis McDaniel",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49300
+    }
+   ]
+  }
+ ]
+}
