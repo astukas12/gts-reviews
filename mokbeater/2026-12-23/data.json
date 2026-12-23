@@ -1,0 +1,1920 @@
+{
+ "asof": "1:52 PM ET, 23 Dec 2026",
+ "teams": {
+  "KENNS": {
+   "color": "#FDBB30",
+   "name": "Kennesaw State"
+  },
+  "TLSA": {
+   "color": "#003595",
+   "name": "Tulsa"
+  },
+  "BUFF": {
+   "color": "#005BBB",
+   "name": "Buffalo"
+  },
+  "UNT": {
+   "color": "#068F33",
+   "name": "North Texas"
+  }
+ },
+ "slates": [
+  {
+   "key": "classic",
+   "title": "4-game classic",
+   "sub": "Wed 23 Dec: Louisiana at Jacksonville State, UTSA at Air Force, Stanford at Oregon State and Liberty at New Mexico, 8 players, lock 2:00 PM ET",
+   "showdown": false,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "players": [
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7800
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "AJ Wilson",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4600
+      },
+      {
+       "name": "Brandon Young Jr.",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3500
+      },
+      {
+       "name": "Owen McCown",
+       "team": "UTSA",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5700
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Evan Medders",
+       "team": "AF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8700
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "DJ Darling",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3600
+      },
+      {
+       "name": "Brandon Young Jr.",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3500
+      },
+      {
+       "name": "Owen McCown",
+       "team": "UTSA",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5700
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7800
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "KeDarius Wade",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4100
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Owen McCown",
+       "team": "UTSA",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5700
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Evan Medders",
+       "team": "AF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8700
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "KeDarius Wade",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4100
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "AJ Wilson",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Owen McCown",
+       "team": "UTSA",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5700
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Evan Medders",
+       "team": "AF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8700
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6700
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5300
+      },
+      {
+       "name": "AJ Wilson",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4600
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Owen McCown",
+       "team": "UTSA",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5700
+      }
+     ],
+     "salary": 49900
+    }
+   ],
+   "note": "When two of our picks are close, we list first the one with more players from the later games, you can still swap them after the first game. Lineups are in DraftKings entry order (QB, RB, RB, WR, WR, WR, FLEX, S-FLEX), with the later-game players in FLEX and S-FLEX when the roster allows.",
+   "guesses": [
+    {
+     "p": 0.18,
+     "players": [
+      {
+       "name": "Evan Medders",
+       "team": "AF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8700
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Cynai Thomas",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4100
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.057,
+     "players": [
+      {
+       "name": "Evan Medders",
+       "team": "AF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8700
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Brandon Young Jr.",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.056,
+     "players": [
+      {
+       "name": "Evan Medders",
+       "team": "AF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8700
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5300
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.055,
+     "players": [
+      {
+       "name": "Evan Medders",
+       "team": "AF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8700
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "AJ Wilson",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 4300
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.055,
+     "players": [
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7800
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Brandon Young Jr.",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3500
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.052,
+     "players": [
+      {
+       "name": "Evan Medders",
+       "team": "AF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8700
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "AJ Wilson",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.047,
+     "players": [
+      {
+       "name": "Evan Medders",
+       "team": "AF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8700
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6600
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5300
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4300
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.039,
+     "players": [
+      {
+       "name": "Evan Medders",
+       "team": "AF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8700
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Nico Brown",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5300
+      },
+      {
+       "name": "Brandon Young Jr.",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 3500
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.032,
+     "players": [
+      {
+       "name": "Maalik Murphy",
+       "team": "ORST",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8200
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "AJ Wilson",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4600
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Benji Blackburn",
+       "team": "STAN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4300
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.031,
+     "players": [
+      {
+       "name": "Evan Medders",
+       "team": "AF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8700
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Eric Olsen",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Brandon Young Jr.",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3500
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.03,
+     "players": [
+      {
+       "name": "Evan Medders",
+       "team": "AF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8700
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4800
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "AJ Wilson",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4600
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Adonis McDaniel",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.029,
+     "players": [
+      {
+       "name": "Evan Medders",
+       "team": "AF",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8700
+      },
+      {
+       "name": "Micah Ford",
+       "team": "STAN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8400
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5000
+      },
+      {
+       "name": "Jesse Legree",
+       "team": "ORST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 9500
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Brandon Young Jr.",
+       "team": "UTSA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Brandon High Jr.",
+       "team": "UTSA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Davis Warren",
+       "team": "STAN",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6100
+      }
+     ],
+     "salary": 50000
+    }
+   ]
+  },
+  {
+   "key": "ulljacst",
+   "title": "Louisiana @ Jacksonville State",
+   "sub": "New Orleans Bowl showdown, lock 2:00 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.448,
+     "players": [
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Deondre Johnson",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Jamill Williams",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "KeDarius Wade",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Shelton Sampson Jr.",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "label": "Different build",
+     "p3": 0.441,
+     "players": [
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Jack Moran",
+       "team": "JACST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "KeDarius Wade",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Shelton Sampson Jr.",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 48500
+    },
+    {
+     "label": "KeDarius Wade captain",
+     "p3": 0.377,
+     "players": [
+      {
+       "name": "KeDarius Wade",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 6600
+      },
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11800
+      },
+      {
+       "name": "Jack Moran",
+       "team": "JACST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Deondre Johnson",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Shelton Sampson Jr.",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49000
+    },
+    {
+     "label": "Steven Blanco captain",
+     "p3": 0.363,
+     "players": [
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11800
+      },
+      {
+       "name": "Deondre Johnson",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Jamill Williams",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "KeDarius Wade",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Shelton Sampson Jr.",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 48300
+    },
+    {
+     "label": "Shelton Sampson Jr. captain",
+     "p3": 0.36,
+     "players": [
+      {
+       "name": "Shelton Sampson Jr.",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 3000
+      },
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11800
+      },
+      {
+       "name": "Jack Moran",
+       "team": "JACST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Deondre Johnson",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "KeDarius Wade",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      }
+     ],
+     "salary": 47800
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.4,
+     "players": [
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Deondre Johnson",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Jamill Williams",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Shelton Sampson Jr.",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "p": 0.189,
+     "players": [
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Jack Moran",
+       "team": "JACST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "KeDarius Wade",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Shelton Sampson Jr.",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 48500
+    },
+    {
+     "p": 0.132,
+     "players": [
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11800
+      },
+      {
+       "name": "Jack Moran",
+       "team": "JACST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Jamill Williams",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Ke'Rynn Smith",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.058,
+     "players": [
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 6300
+      },
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11800
+      },
+      {
+       "name": "Jack Moran",
+       "team": "JACST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Deondre Johnson",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Shelton Sampson Jr.",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 48700
+    },
+    {
+     "p": 0.048,
+     "players": [
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11800
+      },
+      {
+       "name": "Deondre Johnson",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Jamill Williams",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Shelton Sampson Jr.",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 48100
+    },
+    {
+     "p": 0.03,
+     "players": [
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Jack Moran",
+       "team": "JACST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Deondre Johnson",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Shelton Sampson Jr.",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      },
+      {
+       "name": "Ke'Rynn Smith",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "p": 0.029,
+     "players": [
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Jack Moran",
+       "team": "JACST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Justus Savage",
+       "team": "JACST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Ke'Rynn Smith",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "p": 0.027,
+     "players": [
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Deondre Johnson",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Jamill Williams",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Ke'Rynn Smith",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 48300
+    },
+    {
+     "p": 0.024,
+     "players": [
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11800
+      },
+      {
+       "name": "Jack Moran",
+       "team": "JACST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "KeDarius Wade",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Shelton Sampson Jr.",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 47300
+    },
+    {
+     "p": 0.019,
+     "players": [
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Jamill Williams",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Justus Savage",
+       "team": "JACST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "KeDarius Wade",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.017,
+     "players": [
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Jack Moran",
+       "team": "JACST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "KeDarius Wade",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Luke Gilbert",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Ke'Rynn Smith",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 47500
+    },
+    {
+     "p": 0.011,
+     "players": [
+      {
+       "name": "Lunch Winfield",
+       "team": "ULL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Jack Moran",
+       "team": "JACST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Steven Blanco",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Jamill Williams",
+       "team": "JACST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Shelton Sampson Jr.",
+       "team": "ULL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      },
+      {
+       "name": "Ke'Rynn Smith",
+       "team": "ULL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 48500
+    }
+   ]
+  }
+ ]
+}
