@@ -1,5 +1,5 @@
 {
- "asof": "4:40 PM ET, 22 Dec 2026",
+ "asof": "8:08 PM ET, 22 Dec 2026",
  "teams": {
   "KENNS": {
    "color": "#FDBB30",
@@ -1913,6 +1913,454 @@
       }
      ],
      "salary": 49800
+    }
+   ]
+  },
+  {
+   "key": "asuuw",
+   "title": "Arizona State @ Washington",
+   "sub": "Showdown, lock 8:30 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.392,
+     "players": [
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Different build",
+     "p3": 0.326,
+     "players": [
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Dezmen Roebuck",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Cory Butler Jr.",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1400
+      }
+     ],
+     "salary": 47800
+    },
+    {
+     "label": "Demond Williams Jr. captain",
+     "p3": 0.357,
+     "players": [
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Dezmen Roebuck",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Cory Butler Jr.",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1400
+      }
+     ],
+     "salary": 48900
+    },
+    {
+     "label": "Dezmen Roebuck captain",
+     "p3": 0.339,
+     "players": [
+      {
+       "name": "Dezmen Roebuck",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12300
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Derek Eusebio captain",
+     "p3": 0.285,
+     "players": [
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 6300
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Dezmen Roebuck",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 47900
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.4,
+     "players": [
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Dezmen Roebuck",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49100
+    },
+    {
+     "p": 0.274,
+     "players": [
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.233,
+     "players": [
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Dezmen Roebuck",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 48000
+    },
+    {
+     "p": 0.093,
+     "players": [
+      {
+       "name": "Jake Fette",
+       "team": "ASU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 11400
+      },
+      {
+       "name": "Demond Williams Jr.",
+       "team": "UW",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Cardae Mack",
+       "team": "ASU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Chris Lawson",
+       "team": "UW",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Derek Eusebio",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Raiden Vines-Bright",
+       "team": "ASU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49000
     }
    ]
   }
