@@ -1,0 +1,2416 @@
+{
+ "asof": "12:15 PM ET, 24 Dec 2026",
+ "teams": {
+  "KENNS": {
+   "color": "#FDBB30",
+   "name": "Kennesaw State"
+  },
+  "TLSA": {
+   "color": "#003595",
+   "name": "Tulsa"
+  },
+  "BUFF": {
+   "color": "#005BBB",
+   "name": "Buffalo"
+  },
+  "UNT": {
+   "color": "#068F33",
+   "name": "North Texas"
+  }
+ },
+ "slates": [
+  {
+   "key": "classic",
+   "title": "2-game classic",
+   "sub": "Thu 24 Dec: Wyoming at Tulane (New Mexico Bowl) and San Diego State at UNLV (Hawaii Bowl), 8 players, lock 2:30 PM ET",
+   "showdown": false,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6500
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Kyle Frendt",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 48400
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Kayden McGee",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6400
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 48200
+    }
+   ],
+   "note": "When two of our picks are close, we list first the one with more players from the later games, you can still swap them after the first game. Lineups are in DraftKings entry order (QB, RB, RB, WR, WR, WR, FLEX, S-FLEX), with the later-game players in FLEX and S-FLEX when the roster allows.",
+   "guesses": [
+    {
+     "p": 0.18,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 48900
+    },
+    {
+     "p": 0.268,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6500
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.132,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Kayden McGee",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6400
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "p": 0.122,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "p": 0.102,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 48200
+    },
+    {
+     "p": 0.066,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Kayden McGee",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6400
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 48700
+    },
+    {
+     "p": 0.039,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Kayden McGee",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6400
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.038,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.021,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Kayden McGee",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6400
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 49100
+    },
+    {
+     "p": 0.008,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Kayden McGee",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6400
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5900
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.008,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Kyle Frendt",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6500
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 48700
+    },
+    {
+     "p": 0.005,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 7300
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4100
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Kyle Frendt",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5000
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4700
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 48000
+    }
+   ]
+  },
+  {
+   "key": "wyotul",
+   "title": "Wyoming @ Tulane",
+   "sub": "New Mexico Bowl showdown, lock 2:30 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.474,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Kyle Frendt",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Erik Sandvik",
+       "team": "WYO",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Different build",
+     "p3": 0.424,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Bredell Richardson",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "label": "Jaden Lawrence captain",
+     "p3": 0.386,
+     "players": [
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 8100
+      },
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Johnnie Daniels",
+       "team": "TUL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Erik Sandvik",
+       "team": "WYO",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4400
+      }
+     ],
+     "salary": 48900
+    },
+    {
+     "label": "Trace Johnson captain",
+     "p3": 0.345,
+     "players": [
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 14400
+      },
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Kyle Frendt",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Erik Sandvik",
+       "team": "WYO",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4400
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "label": "Destyn Hill captain",
+     "p3": 0.324,
+     "players": [
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12000
+      },
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Kyle Frendt",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      }
+     ],
+     "salary": 50000
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.4,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Jaylin Lucas",
+       "team": "TUL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Garrett Mmahat",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.095,
+     "players": [
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 8100
+      },
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Jaylin Lucas",
+       "team": "TUL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.085,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Jake Wilson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.08,
+     "players": [
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 8100
+      },
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Kyle Frendt",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      }
+     ],
+     "salary": 48700
+    },
+    {
+     "p": 0.08,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Kyle Frendt",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Erik Sandvik",
+       "team": "WYO",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.076,
+     "players": [
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12000
+      },
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Kyle Frendt",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.062,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Kyle Frendt",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Garrett Mmahat",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
+      }
+     ],
+     "salary": 48700
+    },
+    {
+     "p": 0.037,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Kyle Frendt",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Cooper Helmke",
+       "team": "TUL",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4000
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.019,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Cameron Roberts",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5000
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.016,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Jaylin Lucas",
+       "team": "TUL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Kyle Frendt",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.01,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Johnnie Daniels",
+       "team": "TUL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Kyle Frendt",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.005,
+     "players": [
+      {
+       "name": "Tyler Hughes",
+       "team": "WYO",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Trace Johnson",
+       "team": "TUL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Destyn Hill",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Eric Richardson",
+       "team": "WYO",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Jaden Lawrence",
+       "team": "WYO",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Bredell Richardson",
+       "team": "TUL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      }
+     ],
+     "salary": 49300
+    }
+   ]
+  },
+  {
+   "key": "sdsuunlv",
+   "title": "San Diego State @ UNLV",
+   "sub": "Hawaii Bowl showdown, lock 7:00 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.403,
+     "players": [
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Ramon Villela",
+       "team": "UNLV",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Will Cianfrini",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1800
+      }
+     ],
+     "salary": 48900
+    },
+    {
+     "label": "Different build",
+     "p3": 0.369,
+     "players": [
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Keyan Burnett",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Will Cianfrini",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1800
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Javion Kinnard captain",
+     "p3": 0.382,
+     "players": [
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12000
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11800
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Will Cianfrini",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1800
+      }
+     ],
+     "salary": 49200
+    },
+    {
+     "label": "Nathan Acevedo captain",
+     "p3": 0.361,
+     "players": [
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 9900
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11800
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Will Cianfrini",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1800
+      }
+     ],
+     "salary": 48500
+    },
+    {
+     "label": "Jai'Den Thomas captain",
+     "p3": 0.358,
+     "players": [
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 14700
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11800
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Carson Diehl",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49300
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.4,
+     "players": [
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Carson Diehl",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "p": 0.285,
+     "players": [
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12000
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11800
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Carson Diehl",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.167,
+     "players": [
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 9900
+      },
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11800
+      },
+      {
+       "name": "Jai'Den Thomas",
+       "team": "UNLV",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Lucky Sutton",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Carson Diehl",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "p": 0.119,
+     "players": [
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Stone Saunders",
+       "team": "SDSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Carson Diehl",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.029,
+     "players": [
+      {
+       "name": "Jackson Arnold",
+       "team": "UNLV",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 17700
+      },
+      {
+       "name": "Kayden McGee",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Javion Kinnard",
+       "team": "SDSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Taeshaun Lyons",
+       "team": "UNLV",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Nathan Acevedo",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Will Cianfrini",
+       "team": "SDSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1800
+      }
+     ],
+     "salary": 49900
+    }
+   ]
+  }
+ ]
+}
