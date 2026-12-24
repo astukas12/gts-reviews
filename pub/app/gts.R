@@ -2,7 +2,7 @@
 # Asks for your access code once, then downloads the current app and opens it. Nothing else to install or download.
 local({
   base <- getOption("gts.base", "https://astukas12.github.io/gts-reviews/pub")
-  need <- c("shiny", "data.table", "jsonlite", "openssl", "lpSolve"); miss <- need[!vapply(need, requireNamespace, NA, quietly = TRUE)]
+  need <- c("shiny", "data.table", "jsonlite", "openssl", "lpSolve", "fontawesome"); miss <- need[!vapply(need, requireNamespace, NA, quietly = TRUE)]
   if (length(miss)) { message("Installing: ", paste(miss, collapse = ", "));   # Windows and Mac: ready-built packages only, so R never asks to compile one (that needs extra tools customers do not have)
     utils::install.packages(miss, repos = "https://cloud.r-project.org", type = if (.Platform$pkgType == "source") "source" else "binary") }
   code_file <- file.path(path.expand("~"), ".gts_code")
