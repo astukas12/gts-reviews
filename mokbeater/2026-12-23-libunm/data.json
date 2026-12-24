@@ -1,0 +1,855 @@
+{
+ "asof": "8:33 PM ET, 23 Dec 2026",
+ "teams": {
+  "KENNS": {
+   "color": "#FDBB30",
+   "name": "Kennesaw State"
+  },
+  "TLSA": {
+   "color": "#003595",
+   "name": "Tulsa"
+  },
+  "BUFF": {
+   "color": "#005BBB",
+   "name": "Buffalo"
+  },
+  "UNT": {
+   "color": "#068F33",
+   "name": "North Texas"
+  }
+ },
+ "slates": [
+  {
+   "key": "libunm",
+   "title": "Liberty @ New Mexico",
+   "sub": "Showdown, lock 9:00 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.531,
+     "players": [
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 10800
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Makai Jackson",
+       "team": "LIB",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "DJ Darling",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Different build",
+     "p3": 0.477,
+     "players": [
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 10800
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Makai Jackson",
+       "team": "LIB",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Cade Keith",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5600
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Makai Jackson captain",
+     "p3": 0.456,
+     "players": [
+      {
+       "name": "Makai Jackson",
+       "team": "LIB",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 11700
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "DJ Darling",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Deshawn Purdie captain",
+     "p3": 0.424,
+     "players": [
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Makai Jackson",
+       "team": "LIB",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Chase Reeves",
+       "team": "LIB",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4600
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Luke Moga captain",
+     "p3": 0.422,
+     "players": [
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Makai Jackson",
+       "team": "LIB",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Deshaun Buchanan",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1600
+      }
+     ],
+     "salary": 49200
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.4,
+     "players": [
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 9300
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Cade Keith",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5600
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.106,
+     "players": [
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "DJ Darling",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 48600
+    },
+    {
+     "p": 0.088,
+     "players": [
+      {
+       "name": "Cade Keith",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 8400
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "p": 0.075,
+     "players": [
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 10800
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Darius Copeland",
+       "team": "LIB",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5000
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.051,
+     "players": [
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 10800
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Jamari Person",
+       "team": "LIB",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5200
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.036,
+     "players": [
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "DJ Darling",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49000
+    },
+    {
+     "p": 0.035,
+     "players": [
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Cade Keith",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5600
+      },
+      {
+       "name": "Darius Copeland",
+       "team": "LIB",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5000
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.033,
+     "players": [
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 10800
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "DJ Darling",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 48000
+    },
+    {
+     "p": 0.032,
+     "players": [
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "DJ Darling",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "p": 0.027,
+     "players": [
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Chase Reeves",
+       "team": "LIB",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4600
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.027,
+     "players": [
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Luke Moga",
+       "team": "UNM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Miles Williams",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49000
+    },
+    {
+     "p": 0.019,
+     "players": [
+      {
+       "name": "Kiefer Sibley",
+       "team": "UNM",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Deshawn Purdie",
+       "team": "LIB",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Makai Jackson",
+       "team": "LIB",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Bailen George",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Terron Kellman",
+       "team": "LIB",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Cade Keith",
+       "team": "UNM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5600
+      }
+     ],
+     "salary": 48600
+    }
+   ]
+  }
+ ]
+}
