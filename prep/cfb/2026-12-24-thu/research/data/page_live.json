@@ -4,8 +4,8 @@
       "slate_id": "2026-12-24-thu",
       "window": "THU",
       "sheet_file": "2026-12-24_CFB_THU.xlsx",
-      "sheet_md5": "4c1172e9f774a77aedb89c229ba8bac5",
-      "sheet_modified": "2026-12-24 11:10 ET",
+      "sheet_md5": "0781443ac09626ce0d348e8b0ab7fe1a",
+      "sheet_modified": "2026-12-24 12:00 ET",
       "lines_source": "Pinnacle 2026-12-24",
       "lines_file": "market_2026-12-24_0913_THU.rds",
       "lines_pulled_at": "2026-12-24 09:14 ET",
@@ -15,8 +15,8 @@
       "props_pulled_at": "2026-12-24 09:14 ET",
       "props_rows": 0,
       "availability_file": "2026-12-24_CFB_THU_outs.csv",
-      "availability_pulled_at": "2026-12-24 11:09 ET",
-      "built_at": "2026-12-24 11:13 ET",
+      "availability_pulled_at": "2026-12-24 12:00 ET",
+      "built_at": "2026-12-24 12:08 ET",
       "footer": "Lines as of 2026-12-24 09:14 ET"
     },
     "rule": "Built by R/research_page_sync.R from the sheet workbook, the market and props files the build read, and the build's OUT list. No second source."
@@ -52,7 +52,7 @@
       },
       "market_source": "Pinnacle 2026-12-24",
       "fav_pass_yds": 203.5,
-      "dog_pass_yds": 167.5
+      "dog_pass_yds": 161.5
     }
   ],
   "teams": {
