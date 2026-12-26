@@ -4,22 +4,23 @@
       "slate_id": "2026-12-26-sat",
       "window": "SAT",
       "sheet_file": "2026-12-26_CFB_SAT.xlsx",
-      "sheet_md5": "f0bbfd9e09d40dcb59ca0461a5c12a7e",
-      "sheet_modified": "2026-12-26 13:45 ET",
+      "sheet_md5": "fa7c656440b2f0d1923d281295033512",
+      "sheet_modified": "2026-12-26 14:38 ET",
       "lines_source": "Pinnacle 2026-12-26 | ASKED 0.5/45.4 (market 1.0/44.5)",
-      "lines_file": "market_2026-12-26_1037_SAT.rds",
-      "lines_pulled_at": "2026-12-26 10:37 ET",
-      "newer_market_pull_than_sheet": false,
+      "lines_file": null,
+      "lines_pulled_at": null,
+      "newer_market_pull_than_sheet": true,
       "newest_market_file": "market_2026-12-26_2158_SAT.rds",
       "props_file": "bovada_props_2026-12-26_SAT.rds",
-      "props_pulled_at": "2026-12-26 13:39 ET",
-      "props_rows": 37,
+      "props_pulled_at": "2026-12-26 14:14 ET",
+      "props_rows": 26,
       "availability_file": "2026-12-26_CFB_SAT_outs.csv",
       "availability_pulled_at": "2026-12-26 09:28 ET",
-      "built_at": "2026-12-26 13:45 ET",
-      "footer": "Lines as of 2026-12-26 10:37 ET"
+      "built_at": "2026-12-26 14:38 ET",
+      "footer": "Lines as of: unknown (sheet lines match no saved market pull)"
     },
     "rule": "Built by R/research_page_sync.R from the sheet workbook, the market and props files the build read, and the build's OUT list. No second source.",
+    "warning": "A newer market pull (market_2026-12-26_2158_SAT.rds) exists than the lines on the sheet (NA); the page shows the SHEET's lines. Rebuild the sheet to move both.",
     "props_unmatched_players": "Nicholas Woodford"
   },
   "games": [
@@ -76,16 +77,16 @@
       "home": "CMU",
       "fav": "MRSHL",
       "dog": "CMU",
-      "spread": 4.5,
-      "total": 44,
-      "label": "MRSHL -4.5",
+      "spread": 6.6,
+      "total": 42.8,
+      "label": "MRSHL -6.6",
       "implied": {
-        "MRSHL": 24.25,
-        "CMU": 19.75
+        "MRSHL": 24.7,
+        "CMU": 18.1
       },
       "market_source": "Pinnacle 2026-12-26",
       "fav_pass_yds": 152,
-      "dog_pass_yds": 157.4
+      "dog_pass_yds": 144
     },
     {
       "away": "MINN",
@@ -108,72 +109,23 @@
     "UVA": {
       "props": {
         "status": "none posted",
-        "pull_time": "2026-12-26 13:39 ET",
+        "pull_time": "2026-12-26 14:14 ET",
         "lines": null,
         "source": "bovada_props_2026-12-26_SAT.rds"
       }
     },
     "JMU": {
       "props": {
-        "status": "posted",
-        "pull_time": "2026-12-26 13:39 ET",
-        "lines": [
-          {
-            "player": "JC Evans",
-            "market": "Passing Yards",
-            "line": 236.5,
-            "price": -115,
-            "price_under": -115,
-            "p_over": 0.5
-          },
-          {
-            "player": "JC Evans",
-            "market": "Rushing Yards",
-            "line": 41.5,
-            "price": -115,
-            "price_under": -115,
-            "p_over": 0.5
-          },
-          {
-            "player": "Cole Keller",
-            "market": "Receiving Yards",
-            "line": 34.5,
-            "price": -115,
-            "price_under": -115,
-            "p_over": 0.5
-          },
-          {
-            "player": "Corey Scott",
-            "market": "Receiving Yards",
-            "line": 62.5,
-            "price": -115,
-            "price_under": -115,
-            "p_over": 0.5
-          },
-          {
-            "player": "Jeremiah Harrison",
-            "market": "Receiving Yards",
-            "line": 42.5,
-            "price": -115,
-            "price_under": -115,
-            "p_over": 0.5
-          },
-          {
-            "player": "Noah Grevious",
-            "market": "Receiving Yards",
-            "line": 24.5,
-            "price": -115,
-            "price_under": -115,
-            "p_over": 0.5
-          }
-        ],
+        "status": "none posted",
+        "pull_time": "2026-12-26 14:14 ET",
+        "lines": null,
         "source": "bovada_props_2026-12-26_SAT.rds"
       }
     },
     "IL": {
       "props": {
         "status": "posted",
-        "pull_time": "2026-12-26 13:39 ET",
+        "pull_time": "2026-12-26 14:14 ET",
         "lines": [
           {
             "player": "Aidan Laughery",
@@ -230,7 +182,7 @@
     "MRSHL": {
       "props": {
         "status": "posted",
-        "pull_time": "2026-12-26 13:39 ET",
+        "pull_time": "2026-12-26 14:14 ET",
         "lines": [
           {
             "player": "Carlos Del Rio-Wilson",
@@ -287,7 +239,7 @@
     "MINN": {
       "props": {
         "status": "none posted",
-        "pull_time": "2026-12-26 13:39 ET",
+        "pull_time": "2026-12-26 14:14 ET",
         "lines": null,
         "source": "bovada_props_2026-12-26_SAT.rds"
       }
@@ -295,64 +247,23 @@
     "NW": {
       "props": {
         "status": "none posted",
-        "pull_time": "2026-12-26 13:39 ET",
+        "pull_time": "2026-12-26 14:14 ET",
         "lines": null,
         "source": "bovada_props_2026-12-26_SAT.rds"
       }
     },
     "PITT": {
       "props": {
-        "status": "posted",
-        "pull_time": "2026-12-26 13:39 ET",
-        "lines": [
-          {
-            "player": "Ja'Kyrian Turner",
-            "market": "Rushing Yards",
-            "line": 43.5,
-            "price": -115,
-            "price_under": -115,
-            "p_over": 0.5
-          },
-          {
-            "player": "Carson Kent",
-            "market": "Receiving Yards",
-            "line": 24.5,
-            "price": -115,
-            "price_under": -115,
-            "p_over": 0.5
-          },
-          {
-            "player": "Cataurus Hicks",
-            "market": "Receiving Yards",
-            "line": 36.5,
-            "price": -115,
-            "price_under": -115,
-            "p_over": 0.5
-          },
-          {
-            "player": "Censere Lee",
-            "market": "Receiving Yards",
-            "line": 19.5,
-            "price": -115,
-            "price_under": -115,
-            "p_over": 0.5
-          },
-          {
-            "player": "Malik Knight",
-            "market": "Receiving Yards",
-            "line": 31.5,
-            "price": -115,
-            "price_under": -115,
-            "p_over": 0.5
-          }
-        ],
+        "status": "none posted",
+        "pull_time": "2026-12-26 14:14 ET",
+        "lines": null,
         "source": "bovada_props_2026-12-26_SAT.rds"
       }
     },
     "UNC": {
       "props": {
         "status": "posted",
-        "pull_time": "2026-12-26 13:39 ET",
+        "pull_time": "2026-12-26 14:14 ET",
         "lines": [
           {
             "player": "Travis Burgess",
@@ -425,7 +336,7 @@
     "CMU": {
       "props": {
         "status": "posted",
-        "pull_time": "2026-12-26 13:39 ET",
+        "pull_time": "2026-12-26 14:14 ET",
         "lines": [
           {
             "player": "Marcus Beamon(CMU)",
@@ -474,7 +385,7 @@
     "UCF": {
       "props": {
         "status": "none posted",
-        "pull_time": "2026-12-26 13:39 ET",
+        "pull_time": "2026-12-26 14:14 ET",
         "lines": null,
         "source": "bovada_props_2026-12-26_SAT.rds"
       }
