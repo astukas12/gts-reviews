@@ -1,5 +1,5 @@
 {
- "asof": "4:11 PM ET, 26 Dec 2026",
+ "asof": "6:59 PM ET, 26 Dec 2026",
  "teams": {
   "KENNS": {
    "color": "#FDBB30",
@@ -2756,6 +2756,55 @@
    "picks": [
     {
      "label": "Our top pick",
+     "p3": 0.426,
+     "players": [
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Max Shikenjanski",
+       "team": "MINN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Noah Jennings",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Different build",
      "p3": 0.424,
      "players": [
       {
@@ -2804,57 +2853,8 @@
      "salary": 50000
     },
     {
-     "label": "Different build",
-     "p3": 0.406,
-     "players": [
-      {
-       "name": "Alonza Barnett III",
-       "team": "UCF",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 12600
-      },
-      {
-       "name": "Josh Derry",
-       "team": "UCF",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 9200
-      },
-      {
-       "name": "Max Shikenjanski",
-       "team": "MINN",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8000
-      },
-      {
-       "name": "Noah Jennings",
-       "team": "MINN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 7200
-      },
-      {
-       "name": "Tyren Hornes",
-       "team": "UCF",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6600
-      },
-      {
-       "name": "Jalen Smith",
-       "team": "MINN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6200
-      }
-     ],
-     "salary": 49800
-    },
-    {
      "label": "Josh Derry captain",
-     "p3": 0.408,
+     "p3": 0.412,
      "players": [
       {
        "name": "Josh Derry",
@@ -2864,11 +2864,11 @@
        "sal": 13800
       },
       {
-       "name": "Darius Taylor",
+       "name": "Javon Tracy",
        "team": "MINN",
-       "pos": "RB",
+       "pos": "WR",
        "slot": "FLEX",
-       "sal": 9400
+       "sal": 8600
       },
       {
        "name": "Alonza Barnett III",
@@ -2878,11 +2878,11 @@
        "sal": 8400
       },
       {
-       "name": "Tyren Hornes",
-       "team": "UCF",
-       "pos": "WR",
+       "name": "Max Shikenjanski",
+       "team": "MINN",
+       "pos": "QB",
        "slot": "FLEX",
-       "sal": 6600
+       "sal": 8000
       },
       {
        "name": "Jalen Smith",
@@ -2899,11 +2899,11 @@
        "sal": 4600
       }
      ],
-     "salary": 49000
+     "salary": 49600
     },
     {
      "label": "Jalen Smith captain",
-     "p3": 0.351,
+     "p3": 0.37,
      "players": [
       {
        "name": "Jalen Smith",
@@ -2952,7 +2952,7 @@
     },
     {
      "label": "Max Shikenjanski captain",
-     "p3": 0.349,
+     "p3": 0.368,
      "players": [
       {
        "name": "Max Shikenjanski",
