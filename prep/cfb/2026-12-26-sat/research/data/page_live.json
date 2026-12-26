@@ -1,0 +1,759 @@
+{
+  "meta": {
+    "as_of": {
+      "slate_id": "2026-12-26-sat",
+      "window": "SAT",
+      "sheet_file": "2026-12-26_CFB_SAT.xlsx",
+      "sheet_md5": "827f1429c04937e6cd9ead69e8a485e1",
+      "sheet_modified": "2026-12-26 07:15 ET",
+      "lines_source": "Pinnacle 2026-12-26 | ASKED 0.5/45.4 (market 3.0/42.5)",
+      "lines_file": "market_2026-12-26_0505_SAT.rds",
+      "lines_pulled_at": "2026-12-26 05:06 ET",
+      "newer_market_pull_than_sheet": false,
+      "newest_market_file": "market_2026-12-26_2158_SAT.rds",
+      "props_file": "bovada_props_2026-12-26_SAT.rds",
+      "props_pulled_at": "2026-12-26 06:56 ET",
+      "props_rows": 35,
+      "availability_file": "2026-12-26_CFB_SAT_outs.csv",
+      "availability_pulled_at": "2026-12-26 07:00 ET",
+      "built_at": "2026-12-26 07:16 ET",
+      "footer": "Lines as of 2026-12-26 05:06 ET"
+    },
+    "rule": "Built by R/research_page_sync.R from the sheet workbook, the market and props files the build read, and the build's OUT list. No second source."
+  },
+  "games": [
+    {
+      "away": "UVA",
+      "home": "NW",
+      "fav": "NW",
+      "dog": "UVA",
+      "spread": 0.5,
+      "total": 45.4,
+      "label": "NW -0.5",
+      "implied": {
+        "NW": 22.95,
+        "UVA": 22.45
+      },
+      "market_source": "Pinnacle 2026-12-26 | ASKED 0.5/45.4 (market 3.0/42.5)",
+      "fav_pass_yds": 169.5,
+      "dog_pass_yds": 175.5
+    },
+    {
+      "away": "JMU",
+      "home": "PITT",
+      "fav": "JMU",
+      "dog": "PITT",
+      "spread": 7,
+      "total": 50,
+      "label": "JMU -7.0",
+      "implied": {
+        "JMU": 28.5,
+        "PITT": 21.5
+      },
+      "market_source": "Pinnacle 2026-12-26",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    },
+    {
+      "away": "IL",
+      "home": "UNC",
+      "fav": "UNC",
+      "dog": "IL",
+      "spread": 7.5,
+      "total": 47,
+      "label": "UNC -7.5",
+      "implied": {
+        "UNC": 27.25,
+        "IL": 19.75
+      },
+      "market_source": "Pinnacle 2026-12-26",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    },
+    {
+      "away": "MRSHL",
+      "home": "CMU",
+      "fav": "MRSHL",
+      "dog": "CMU",
+      "spread": 4.5,
+      "total": 44.5,
+      "label": "MRSHL -4.5",
+      "implied": {
+        "MRSHL": 24.5,
+        "CMU": 20
+      },
+      "market_source": "Pinnacle 2026-12-26",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    },
+    {
+      "away": "MINN",
+      "home": "UCF",
+      "fav": "UCF",
+      "dog": "MINN",
+      "spread": 3.5,
+      "total": 36.3,
+      "label": "UCF -3.5",
+      "implied": {
+        "UCF": 19.9,
+        "MINN": 16.4
+      },
+      "market_source": "Pinnacle 2026-12-26 | ASKED 3.5/36.3 (market 3.5/41.5)",
+      "fav_pass_yds": null,
+      "dog_pass_yds": null
+    }
+  ],
+  "teams": {
+    "UVA": {
+      "props": {
+        "status": "posted",
+        "pull_time": "2026-12-26 06:56 ET",
+        "lines": [
+          {
+            "player": "Beau Pribula",
+            "market": "Passing Yards",
+            "line": 175.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Beau Pribula",
+            "market": "Rushing Yards",
+            "line": 29.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Jekail Middlebrook",
+            "market": "Rushing Yards",
+            "line": 35.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Xavier Brown",
+            "market": "Rushing Yards",
+            "line": 49.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Da’Shawn Martin",
+            "market": "Receiving Yards",
+            "line": 37.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          }
+        ],
+        "source": "bovada_props_2026-12-26_SAT.rds"
+      }
+    },
+    "JMU": {
+      "props": {
+        "status": "posted",
+        "pull_time": "2026-12-26 06:56 ET",
+        "lines": [
+          {
+            "player": "JC Evans",
+            "market": "Passing Yards",
+            "line": 232.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "JC Evans",
+            "market": "Rushing Yards",
+            "line": 41.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Cole Keller",
+            "market": "Receiving Yards",
+            "line": 32.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Corey Scott",
+            "market": "Receiving Yards",
+            "line": 62.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Jeremiah Harrison",
+            "market": "Receiving Yards",
+            "line": 39.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Noah Grevious",
+            "market": "Receiving Yards",
+            "line": 19.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          }
+        ],
+        "source": "bovada_props_2026-12-26_SAT.rds"
+      }
+    },
+    "IL": {
+      "props": {
+        "status": "posted",
+        "pull_time": "2026-12-26 06:56 ET",
+        "lines": [
+          {
+            "player": "Aidan Laughery",
+            "market": "Rushing Yards",
+            "line": 75.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Jordan Anderson",
+            "market": "Rushing Yards",
+            "line": 33.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "BJ Thurman",
+            "market": "Receiving Yards",
+            "line": 14.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Brayden Trimble",
+            "market": "Receiving Yards",
+            "line": 48.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Eddie Kasper (ILL)",
+            "market": "Receiving Yards",
+            "line": 22.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          }
+        ],
+        "source": "bovada_props_2026-12-26_SAT.rds"
+      }
+    },
+    "MRSHL": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-26 06:56 ET",
+        "lines": null,
+        "source": "bovada_props_2026-12-26_SAT.rds"
+      }
+    },
+    "MINN": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-26 06:56 ET",
+        "lines": null,
+        "source": "bovada_props_2026-12-26_SAT.rds"
+      }
+    },
+    "NW": {
+      "props": {
+        "status": "posted",
+        "pull_time": "2026-12-26 06:56 ET",
+        "lines": [
+          {
+            "player": "Nicco Marchiol",
+            "market": "Passing Yards",
+            "line": 169.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Caleb Komolafe",
+            "market": "Rushing Yards",
+            "line": 84.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Nicco Marchiol",
+            "market": "Rushing Yards",
+            "line": 32.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Drew Wagner",
+            "market": "Receiving Yards",
+            "line": 23.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Griffin Wilde",
+            "market": "Receiving Yards",
+            "line": 61.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Luke Dehnicke",
+            "market": "Receiving Yards",
+            "line": 42.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          }
+        ],
+        "source": "bovada_props_2026-12-26_SAT.rds"
+      }
+    },
+    "PITT": {
+      "props": {
+        "status": "posted",
+        "pull_time": "2026-12-26 06:56 ET",
+        "lines": [
+          {
+            "player": "Ja'Kyrian Turner",
+            "market": "Rushing Yards",
+            "line": 50.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Carson Kent",
+            "market": "Receiving Yards",
+            "line": 24.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Cataurus Hicks",
+            "market": "Receiving Yards",
+            "line": 36.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Censere Lee",
+            "market": "Receiving Yards",
+            "line": 19.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Malik Knight",
+            "market": "Receiving Yards",
+            "line": 33.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          }
+        ],
+        "source": "bovada_props_2026-12-26_SAT.rds"
+      }
+    },
+    "UNC": {
+      "props": {
+        "status": "posted",
+        "pull_time": "2026-12-26 06:56 ET",
+        "lines": [
+          {
+            "player": "Travis Burgess",
+            "market": "Passing Yards",
+            "line": 250.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Benjamin Hall",
+            "market": "Rushing Yards",
+            "line": 46.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Demon June",
+            "market": "Rushing Yards",
+            "line": 39.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Benjamin Hall",
+            "market": "Receiving Yards",
+            "line": 10.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Jordan Shipp",
+            "market": "Receiving Yards",
+            "line": 89.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Mason Humphrey",
+            "market": "Receiving Yards",
+            "line": 13.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Shamar Easter",
+            "market": "Receiving Yards",
+            "line": 22.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          },
+          {
+            "player": "Trech Kekahuna",
+            "market": "Receiving Yards",
+            "line": 36.5,
+            "price": -115,
+            "price_under": -115,
+            "p_over": 0.5
+          }
+        ],
+        "source": "bovada_props_2026-12-26_SAT.rds"
+      }
+    },
+    "CMU": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-26 06:56 ET",
+        "lines": null,
+        "source": "bovada_props_2026-12-26_SAT.rds"
+      }
+    },
+    "UCF": {
+      "props": {
+        "status": "none posted",
+        "pull_time": "2026-12-26 06:56 ET",
+        "lines": null,
+        "source": "bovada_props_2026-12-26_SAT.rds"
+      }
+    }
+  },
+  "availability": {
+    "outs": [
+      {
+        "team": "NW",
+        "player": "Aidan Chiles",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "PITT",
+        "player": "Mason Heintschel",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "IL",
+        "player": "Katin Houser",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "MRSHL",
+        "player": "Khalil Wilkins",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "IL",
+        "player": "Javari Barnett",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "IL",
+        "player": "Ca'Lil Valentine",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "MINN",
+        "player": "Ryan Estrada",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "UVA",
+        "player": "Rico Flores Jr.",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "IL",
+        "player": "Kaden Feagin",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "IL",
+        "player": "Tanner Hollinger",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "IL",
+        "player": "Grant Smith",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "IL",
+        "player": "Hudson Clement",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "CMU",
+        "player": "Tommy McIntosh",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "JMU",
+        "player": "KD Mosley",
+        "source": "DK status OUT (25 Dec 21:53)"
+      },
+      {
+        "team": "UVA",
+        "player": "Noah Vaughn",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "UVA",
+        "player": "Peyton Lewis",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "UVA",
+        "player": "Ty'Lyric Coleman",
+        "source": "bowl status: Guess"
+      },
+      {
+        "team": "NW",
+        "player": "Daniel Anderson",
+        "source": "bowl status: Guess"
+      },
+      {
+        "team": "NW",
+        "player": "Chris Petrucci",
+        "source": "bowl status: Guess"
+      },
+      {
+        "team": "JMU",
+        "player": "Michael Scott",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "JMU",
+        "player": "Arrion Concepcion",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "JMU",
+        "player": "Kylan Billiot",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "JMU",
+        "player": "George Pettaway",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "PITT",
+        "player": "Bryce Yates",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "IL",
+        "player": "Michael Clayton II",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "IL",
+        "player": "Nas Rankin",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "IL",
+        "player": "Nelsyn Wheeler",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "IL",
+        "player": "Alex Perry",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "IL",
+        "player": "Collin Dixon",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "IL",
+        "player": "Jayshon Platt",
+        "source": "bowl status: Guess"
+      },
+      {
+        "team": "UNC",
+        "player": "Billy Edwards Jr.",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "UNC",
+        "player": "Jelani Thurman",
+        "source": "bowl status: Guess"
+      },
+      {
+        "team": "UNC",
+        "player": "Jaylen McGill",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "UNC",
+        "player": "Charleston French",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "UNC",
+        "player": "Keeyun Chapman",
+        "source": "bowl status: Guess"
+      },
+      {
+        "team": "MRSHL",
+        "player": "Koi Fagan",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "MRSHL",
+        "player": "Adrian Norton",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "CMU",
+        "player": "Langston Lewis",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "CMU",
+        "player": "Jadyn Glasser",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "CMU",
+        "player": "Angel Flores",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "CMU",
+        "player": "Vaughn Blue",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "CMU",
+        "player": "Nasir Williams",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "CMU",
+        "player": "Dontae Robinson",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "CMU",
+        "player": "Avin Robinson",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "MINN",
+        "player": "Drake Lindsey",
+        "source": "bowl status: Confirmed"
+      },
+      {
+        "team": "MINN",
+        "player": "Jacob Simpson",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "MINN",
+        "player": "Grant Washington",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "MINN",
+        "player": "Michael Merdinger",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "MINN",
+        "player": "Owen Lansu",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "MINN",
+        "player": "Hayden Moore",
+        "source": "bowl status: Guess"
+      },
+      {
+        "team": "MINN",
+        "player": "Donielle Hayes",
+        "source": "bowl status: Guess"
+      },
+      {
+        "team": "UCF",
+        "player": "Waden Charles",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "UCF",
+        "player": "Thomas Wadsworth",
+        "source": "bowl status: Guess"
+      },
+      {
+        "team": "UCF",
+        "player": "Jordyn Bridgewater",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "JMU",
+        "player": "Camden Coleman",
+        "source": "bowl status: Reported"
+      },
+      {
+        "team": "PITT",
+        "player": "La'Vell Wright",
+        "source": "bowl status: Guess"
+      }
+    ],
+    "source": "2026-12-26_CFB_SAT_outs.csv"
+  }
+}
