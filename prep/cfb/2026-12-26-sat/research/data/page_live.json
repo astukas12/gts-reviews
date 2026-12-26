@@ -4,8 +4,8 @@
       "slate_id": "2026-12-26-sat",
       "window": "SAT",
       "sheet_file": "2026-12-26_CFB_SAT.xlsx",
-      "sheet_md5": "8870c793e18ad082f389617845334d7b",
-      "sheet_modified": "2026-12-26 12:20 ET",
+      "sheet_md5": "51e77b7488e8fc5a3e713f56e973d74c",
+      "sheet_modified": "2026-12-26 12:29 ET",
       "lines_source": "Pinnacle 2026-12-26 | ASKED 0.5/45.4 (market 1.0/44.5)",
       "lines_file": "market_2026-12-26_1037_SAT.rds",
       "lines_pulled_at": "2026-12-26 10:37 ET",
@@ -16,7 +16,7 @@
       "props_rows": 51,
       "availability_file": "2026-12-26_CFB_SAT_outs.csv",
       "availability_pulled_at": "2026-12-26 09:28 ET",
-      "built_at": "2026-12-26 12:20 ET",
+      "built_at": "2026-12-26 12:29 ET",
       "footer": "Lines as of 2026-12-26 10:37 ET"
     },
     "rule": "Built by R/research_page_sync.R from the sheet workbook, the market and props files the build read, and the build's OUT list. No second source.",
@@ -52,8 +52,8 @@
         "PITT": 21.25
       },
       "market_source": "Pinnacle 2026-12-26",
-      "fav_pass_yds": null,
-      "dog_pass_yds": null
+      "fav_pass_yds": 240,
+      "dog_pass_yds": 165
     },
     {
       "away": "IL",
