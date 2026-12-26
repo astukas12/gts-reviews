@@ -1,5 +1,5 @@
 {
- "asof": "1:33 PM ET, 26 Dec 2026",
+ "asof": "2:43 PM ET, 26 Dec 2026",
  "teams": {
   "KENNS": {
    "color": "#FDBB30",
@@ -27,7 +27,7 @@
    "picks": [
     {
      "label": "Our top pick",
-     "p3": 0.612,
+     "p3": 0.561,
      "players": [
       {
        "name": "Jordan Shipp",
@@ -76,7 +76,7 @@
     },
     {
      "label": "Different build",
-     "p3": 0.519,
+     "p3": 0.483,
      "players": [
       {
        "name": "Jordan Shipp",
@@ -125,7 +125,7 @@
     },
     {
      "label": "Travis Burgess captain",
-     "p3": 0.523,
+     "p3": 0.483,
      "players": [
       {
        "name": "Travis Burgess",
@@ -174,7 +174,7 @@
     },
     {
      "label": "Aidan Laughery captain",
-     "p3": 0.521,
+     "p3": 0.465,
      "players": [
       {
        "name": "Aidan Laughery",
@@ -223,7 +223,7 @@
     },
     {
      "label": "Benjamin Hall captain",
-     "p3": 0.454,
+     "p3": 0.412,
      "players": [
       {
        "name": "Benjamin Hall",
@@ -322,7 +322,7 @@
      "salary": 49900
     },
     {
-     "p": 0.088,
+     "p": 0.09,
      "players": [
       {
        "name": "Travis Burgess",
@@ -370,7 +370,7 @@
      "salary": 49300
     },
     {
-     "p": 0.087,
+     "p": 0.081,
      "players": [
       {
        "name": "Travis Burgess",
@@ -418,55 +418,7 @@
      "salary": 49100
     },
     {
-     "p": 0.06,
-     "players": [
-      {
-       "name": "Brayden Trimble",
-       "team": "IL",
-       "pos": "WR",
-       "slot": "CPT",
-       "sal": 9900
-      },
-      {
-       "name": "Travis Burgess",
-       "team": "UNC",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 10600
-      },
-      {
-       "name": "Jordan Shipp",
-       "team": "UNC",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 9400
-      },
-      {
-       "name": "Dane Eisenmenger",
-       "team": "IL",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Aidan Laughery",
-       "team": "IL",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 8600
-      },
-      {
-       "name": "Eddie Kasper",
-       "team": "IL",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 2400
-      }
-     ],
-     "salary": 49700
-    },
-    {
-     "p": 0.058,
+     "p": 0.068,
      "players": [
       {
        "name": "Jordan Shipp",
@@ -514,14 +466,21 @@
      "salary": 49900
     },
     {
-     "p": 0.028,
+     "p": 0.057,
      "players": [
+      {
+       "name": "Brayden Trimble",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 9900
+      },
       {
        "name": "Travis Burgess",
        "team": "UNC",
        "pos": "QB",
-       "slot": "CPT",
-       "sal": 15900
+       "slot": "FLEX",
+       "sal": 10600
       },
       {
        "name": "Jordan Shipp",
@@ -531,25 +490,18 @@
        "sal": 9400
       },
       {
+       "name": "Dane Eisenmenger",
+       "team": "IL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
        "name": "Aidan Laughery",
        "team": "IL",
        "pos": "RB",
        "slot": "FLEX",
        "sal": 8600
-      },
-      {
-       "name": "Benjamin Hall",
-       "team": "UNC",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 7800
-      },
-      {
-       "name": "Trech Kekahuna",
-       "team": "UNC",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5800
       },
       {
        "name": "Eddie Kasper",
@@ -559,10 +511,10 @@
        "sal": 2400
       }
      ],
-     "salary": 49900
+     "salary": 49700
     },
     {
-     "p": 0.027,
+     "p": 0.028,
      "players": [
       {
        "name": "Jordan Shipp",
@@ -579,18 +531,18 @@
        "sal": 10600
       },
       {
-       "name": "Dane Eisenmenger",
+       "name": "Aidan Laughery",
        "team": "IL",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Benjamin Hall",
-       "team": "UNC",
        "pos": "RB",
        "slot": "FLEX",
-       "sal": 7800
+       "sal": 8600
+      },
+      {
+       "name": "Brayden Trimble",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
       },
       {
        "name": "Ty Robinson",
@@ -607,10 +559,10 @@
        "sal": 2400
       }
      ],
-     "salary": 49900
+     "salary": 48500
     },
     {
-     "p": 0.025,
+     "p": 0.026,
      "players": [
       {
        "name": "Jordan Shipp",
@@ -661,6 +613,54 @@
      "p": 0.024,
      "players": [
       {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Benjamin Hall",
+       "team": "UNC",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Trech Kekahuna",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Eddie Kasper",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.024,
+     "players": [
+      {
        "name": "Jordan Shipp",
        "team": "UNC",
        "pos": "WR",
@@ -675,18 +675,18 @@
        "sal": 10600
       },
       {
-       "name": "Aidan Laughery",
+       "name": "Dane Eisenmenger",
        "team": "IL",
-       "pos": "RB",
+       "pos": "QB",
        "slot": "FLEX",
-       "sal": 8600
+       "sal": 8800
       },
       {
-       "name": "Brayden Trimble",
-       "team": "IL",
-       "pos": "WR",
+       "name": "Benjamin Hall",
+       "team": "UNC",
+       "pos": "RB",
        "slot": "FLEX",
-       "sal": 6600
+       "sal": 7800
       },
       {
        "name": "Ty Robinson",
@@ -703,10 +703,10 @@
        "sal": 2400
       }
      ],
-     "salary": 48500
+     "salary": 49900
     },
     {
-     "p": 0.022,
+     "p": 0.021,
      "players": [
       {
        "name": "Travis Burgess",
@@ -730,18 +730,18 @@
        "sal": 8800
       },
       {
-       "name": "Aidan Laughery",
+       "name": "Brayden Trimble",
        "team": "IL",
-       "pos": "RB",
+       "pos": "WR",
        "slot": "FLEX",
-       "sal": 8600
+       "sal": 6600
       },
       {
-       "name": "Jordan Anderson",
-       "team": "IL",
-       "pos": "RB",
+       "name": "Trech Kekahuna",
+       "team": "UNC",
+       "pos": "WR",
        "slot": "FLEX",
-       "sal": 4800
+       "sal": 5800
       },
       {
        "name": "Eddie Kasper",
@@ -751,10 +751,10 @@
        "sal": 2400
       }
      ],
-     "salary": 49900
+     "salary": 48900
     },
     {
-     "p": 0.021,
+     "p": 0.019,
      "players": [
       {
        "name": "Jordan Shipp",
@@ -802,7 +802,7 @@
      "salary": 49700
     },
     {
-     "p": 0.02,
+     "p": 0.018,
      "players": [
       {
        "name": "Travis Burgess",
@@ -826,18 +826,18 @@
        "sal": 8800
       },
       {
-       "name": "Brayden Trimble",
+       "name": "Aidan Laughery",
        "team": "IL",
-       "pos": "WR",
+       "pos": "RB",
        "slot": "FLEX",
-       "sal": 6600
+       "sal": 8600
       },
       {
-       "name": "Trech Kekahuna",
-       "team": "UNC",
-       "pos": "WR",
+       "name": "Jordan Anderson",
+       "team": "IL",
+       "pos": "RB",
        "slot": "FLEX",
-       "sal": 5800
+       "sal": 4800
       },
       {
        "name": "Eddie Kasper",
@@ -847,7 +847,7 @@
        "sal": 2400
       }
      ],
-     "salary": 48900
+     "salary": 49900
     }
    ]
   },
@@ -859,6 +859,254 @@
    "picks": [
     {
      "label": "Our top pick",
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6900
+      },
+      {
+       "name": "TJ Thomas",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5500
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 47700
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "TJ Lester",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5100
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 48900
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Jo'Shon Barbie",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "TJ Lester",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5100
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 48200
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6900
+      },
+      {
+       "name": "Jo'Shon Barbie",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Duke Watson",
+       "team": "UCF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49100
+    },
+    {
+     "label": "Another build",
      "players": [
       {
        "name": "Carlos Del Rio-Wilson",
@@ -896,11 +1144,11 @@
        "sal": 6100
       },
       {
-       "name": "Tyren Hornes",
-       "team": "UCF",
+       "name": "Noah Jennings",
+       "team": "MINN",
        "pos": "WR",
        "slot": "WR",
-       "sal": 5200
+       "sal": 5300
       },
       {
        "name": "Jalen Smith",
@@ -917,255 +1165,7 @@
        "sal": 5500
       }
      ],
-     "salary": 48700
-    },
-    {
-     "label": "Different build",
-     "players": [
-      {
-       "name": "Carlos Del Rio-Wilson",
-       "team": "MRSHL",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 6800
-      },
-      {
-       "name": "Darius Taylor",
-       "team": "MINN",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 6900
-      },
-      {
-       "name": "TJ Thomas",
-       "team": "MINN",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 5500
-      },
-      {
-       "name": "Josh Derry",
-       "team": "UCF",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6800
-      },
-      {
-       "name": "Javon Tracy",
-       "team": "MINN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6100
-      },
-      {
-       "name": "Braylen Naves",
-       "team": "CMU",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 4200
-      },
-      {
-       "name": "Jalen Smith",
-       "team": "MINN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4900
-      },
-      {
-       "name": "Alonza Barnett III",
-       "team": "UCF",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 5500
-      }
-     ],
-     "salary": 46700
-    },
-    {
-     "label": "Another build",
-     "players": [
-      {
-       "name": "Carlos Del Rio-Wilson",
-       "team": "MRSHL",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 6800
-      },
-      {
-       "name": "Darius Taylor",
-       "team": "MINN",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 6900
-      },
-      {
-       "name": "TJ Thomas",
-       "team": "MINN",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 5500
-      },
-      {
-       "name": "Josh Derry",
-       "team": "UCF",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6800
-      },
-      {
-       "name": "Javon Tracy",
-       "team": "MINN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6100
-      },
-      {
-       "name": "Justin Ruffin Jr.",
-       "team": "CMU",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 4500
-      },
-      {
-       "name": "Tyren Hornes",
-       "team": "UCF",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5200
-      },
-      {
-       "name": "Alonza Barnett III",
-       "team": "UCF",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 5500
-      }
-     ],
-     "salary": 47300
-    },
-    {
-     "label": "Another build",
-     "players": [
-      {
-       "name": "Carlos Del Rio-Wilson",
-       "team": "MRSHL",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 6800
-      },
-      {
-       "name": "Darius Taylor",
-       "team": "MINN",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 6900
-      },
-      {
-       "name": "Duke Watson",
-       "team": "UCF",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 5700
-      },
-      {
-       "name": "Josh Derry",
-       "team": "UCF",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6800
-      },
-      {
-       "name": "Javon Tracy",
-       "team": "MINN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6100
-      },
-      {
-       "name": "Braylen Naves",
-       "team": "CMU",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 4200
-      },
-      {
-       "name": "Tyren Hornes",
-       "team": "UCF",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5200
-      },
-      {
-       "name": "Alonza Barnett III",
-       "team": "UCF",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 5500
-      }
-     ],
-     "salary": 47200
-    },
-    {
-     "label": "Another build",
-     "players": [
-      {
-       "name": "Carlos Del Rio-Wilson",
-       "team": "MRSHL",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 6800
-      },
-      {
-       "name": "Darius Taylor",
-       "team": "MINN",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 6900
-      },
-      {
-       "name": "Duke Watson",
-       "team": "UCF",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 5700
-      },
-      {
-       "name": "Josh Derry",
-       "team": "UCF",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6800
-      },
-      {
-       "name": "Javon Tracy",
-       "team": "MINN",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6100
-      },
-      {
-       "name": "Justin Ruffin Jr.",
-       "team": "CMU",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 4500
-      },
-      {
-       "name": "Jalen Smith",
-       "team": "MINN",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4900
-      },
-      {
-       "name": "Alonza Barnett III",
-       "team": "UCF",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 5500
-      }
-     ],
-     "salary": 47200
+     "salary": 48800
     }
    ],
    "note": "When two of our picks are close, we list first the one with more players from the later games, you can still swap them after the first game. Lineups are in DraftKings entry order (QB, RB, RB, WR, WR, WR, FLEX, S-FLEX), with the later-game players in FLEX and S-FLEX when the roster allows.",
@@ -1924,7 +1924,56 @@
    "picks": [
     {
      "label": "Our top pick",
-     "p3": 0.458,
+     "p3": 0.483,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Jo'Shon Barbie",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "TJ Lester",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Owen Sweeney",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "label": "Different build",
+     "p3": 0.466,
      "players": [
       {
        "name": "Carlos Del Rio-Wilson",
@@ -1955,32 +2004,39 @@
        "sal": 5600
       },
       {
-       "name": "Jorge Diaz Nicolas",
-       "team": "MRSHL",
-       "pos": "K",
-       "slot": "FLEX",
-       "sal": 5000
-      },
-      {
        "name": "Braylen Naves",
        "team": "CMU",
        "pos": "WR",
        "slot": "FLEX",
        "sal": 4600
+      },
+      {
+       "name": "Owen Sweeney",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
       }
      ],
-     "salary": 49900
+     "salary": 48700
     },
     {
-     "label": "Different build",
-     "p3": 0.454,
+     "label": "TJ Lester captain",
+     "p3": 0.412,
      "players": [
+      {
+       "name": "TJ Lester",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 10500
+      },
       {
        "name": "Carlos Del Rio-Wilson",
        "team": "MRSHL",
        "pos": "QB",
-       "slot": "CPT",
-       "sal": 15900
+       "slot": "FLEX",
+       "sal": 10600
       },
       {
        "name": "Marcus Beamon",
@@ -1990,18 +2046,11 @@
        "sal": 9200
       },
       {
-       "name": "TJ Lester",
+       "name": "Jo'Shon Barbie",
        "team": "MRSHL",
        "pos": "RB",
        "slot": "FLEX",
-       "sal": 7000
-      },
-      {
-       "name": "Judah Price",
-       "team": "MRSHL",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 6400
+       "sal": 8800
       },
       {
        "name": "Justin Ruffin Jr.",
@@ -2018,11 +2067,11 @@
        "sal": 4600
       }
      ],
-     "salary": 48700
+     "salary": 49300
     },
     {
      "label": "Braylen Naves captain",
-     "p3": 0.419,
+     "p3": 0.408,
      "players": [
       {
        "name": "Braylen Naves",
@@ -2039,18 +2088,18 @@
        "sal": 10600
       },
       {
-       "name": "Nick Woodford",
-       "team": "CMU",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 9600
-      },
-      {
        "name": "Marcus Beamon",
        "team": "CMU",
        "pos": "QB",
        "slot": "FLEX",
        "sal": 9200
+      },
+      {
+       "name": "Jo'Shon Barbie",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
       },
       {
        "name": "TJ Lester",
@@ -2067,11 +2116,11 @@
        "sal": 5600
       }
      ],
-     "salary": 48900
+     "salary": 48100
     },
     {
      "label": "Marcus Beamon captain",
-     "p3": 0.418,
+     "p3": 0.404,
      "players": [
       {
        "name": "Marcus Beamon",
@@ -2095,18 +2144,11 @@
        "sal": 8800
       },
       {
-       "name": "Judah Price",
+       "name": "TJ Lester",
        "team": "MRSHL",
        "pos": "RB",
        "slot": "FLEX",
-       "sal": 6400
-      },
-      {
-       "name": "Justin Ruffin Jr.",
-       "team": "CMU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5600
+       "sal": 7000
       },
       {
        "name": "Braylen Naves",
@@ -2114,58 +2156,16 @@
        "pos": "WR",
        "slot": "FLEX",
        "sal": 4600
-      }
-     ],
-     "salary": 49800
-    },
-    {
-     "label": "Justin Ruffin Jr. captain",
-     "p3": 0.406,
-     "players": [
-      {
-       "name": "Justin Ruffin Jr.",
-       "team": "CMU",
-       "pos": "WR",
-       "slot": "CPT",
-       "sal": 8400
       },
       {
-       "name": "Carlos Del Rio-Wilson",
+       "name": "Owen Sweeney",
        "team": "MRSHL",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 10600
-      },
-      {
-       "name": "Nick Woodford",
-       "team": "CMU",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 9600
-      },
-      {
-       "name": "Marcus Beamon",
-       "team": "CMU",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9200
-      },
-      {
-       "name": "Judah Price",
-       "team": "MRSHL",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 6400
-      },
-      {
-       "name": "Braylen Naves",
-       "team": "CMU",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 4600
+       "sal": 3800
       }
      ],
-     "salary": 48800
+     "salary": 48600
     }
    ],
    "note": "",
@@ -2363,7 +2363,7 @@
      "salary": 49700
     },
     {
-     "p": 0.046,
+     "p": 0.047,
      "players": [
       {
        "name": "Carlos Del Rio-Wilson",
