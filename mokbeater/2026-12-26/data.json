@@ -1,0 +1,855 @@
+{
+ "asof": "1:27 PM ET, 26 Dec 2026",
+ "teams": {
+  "KENNS": {
+   "color": "#FDBB30",
+   "name": "Kennesaw State"
+  },
+  "TLSA": {
+   "color": "#003595",
+   "name": "Tulsa"
+  },
+  "BUFF": {
+   "color": "#005BBB",
+   "name": "Buffalo"
+  },
+  "UNT": {
+   "color": "#068F33",
+   "name": "North Texas"
+  }
+ },
+ "slates": [
+  {
+   "key": "ilunc",
+   "title": "Illinois @ North Carolina",
+   "sub": "Showdown, lock 3:30 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.612,
+     "players": [
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Benjamin Hall",
+       "team": "UNC",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Brayden Trimble",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Shamar Easter",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Different build",
+     "p3": 0.519,
+     "players": [
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Benjamin Hall",
+       "team": "UNC",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Trech Kekahuna",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Eddie Kasper",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "label": "Travis Burgess captain",
+     "p3": 0.523,
+     "players": [
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Benjamin Hall",
+       "team": "UNC",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Trech Kekahuna",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Shamar Easter",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "label": "Aidan Laughery captain",
+     "p3": 0.521,
+     "players": [
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 12900
+      },
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Benjamin Hall",
+       "team": "UNC",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Brayden Trimble",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Shamar Easter",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "label": "Benjamin Hall captain",
+     "p3": 0.454,
+     "players": [
+      {
+       "name": "Benjamin Hall",
+       "team": "UNC",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 11700
+      },
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Brayden Trimble",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Shamar Easter",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      }
+     ],
+     "salary": 49100
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.4,
+     "players": [
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Dane Eisenmenger",
+       "team": "IL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Brayden Trimble",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "C.J. Sadler",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.088,
+     "players": [
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Dane Eisenmenger",
+       "team": "IL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Brayden Trimble",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Ty Robinson",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Eddie Kasper",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "p": 0.087,
+     "players": [
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Brayden Trimble",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Ty Robinson",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Eddie Kasper",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49100
+    },
+    {
+     "p": 0.06,
+     "players": [
+      {
+       "name": "Brayden Trimble",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 9900
+      },
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Dane Eisenmenger",
+       "team": "IL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Eddie Kasper",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.058,
+     "players": [
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Benjamin Hall",
+       "team": "UNC",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Brayden Trimble",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Shamar Easter",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2200
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.028,
+     "players": [
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Benjamin Hall",
+       "team": "UNC",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Trech Kekahuna",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Eddie Kasper",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.027,
+     "players": [
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Dane Eisenmenger",
+       "team": "IL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Benjamin Hall",
+       "team": "UNC",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Ty Robinson",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Eddie Kasper",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.025,
+     "players": [
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Dane Eisenmenger",
+       "team": "IL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Brayden Trimble",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Ty Robinson",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Eddie Kasper",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 48700
+    },
+    {
+     "p": 0.024,
+     "players": [
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Brayden Trimble",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Ty Robinson",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Eddie Kasper",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 48500
+    },
+    {
+     "p": 0.022,
+     "players": [
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Dane Eisenmenger",
+       "team": "IL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Jordan Anderson",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Eddie Kasper",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.021,
+     "players": [
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Aidan Laughery",
+       "team": "IL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Benjamin Hall",
+       "team": "UNC",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Ty Robinson",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Eddie Kasper",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.02,
+     "players": [
+      {
+       "name": "Travis Burgess",
+       "team": "UNC",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Jordan Shipp",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Dane Eisenmenger",
+       "team": "IL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Brayden Trimble",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Trech Kekahuna",
+       "team": "UNC",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5800
+      },
+      {
+       "name": "Eddie Kasper",
+       "team": "IL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 48900
+    }
+   ]
+  }
+ ]
+}
