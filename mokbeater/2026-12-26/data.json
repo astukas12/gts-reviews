@@ -1,5 +1,5 @@
 {
- "asof": "1:27 PM ET, 26 Dec 2026",
+ "asof": "1:33 PM ET, 26 Dec 2026",
  "teams": {
   "KENNS": {
    "color": "#FDBB30",
@@ -845,6 +845,2735 @@
        "pos": "WR",
        "slot": "FLEX",
        "sal": 2400
+      }
+     ],
+     "salary": 48900
+    }
+   ]
+  },
+  {
+   "key": "night",
+   "title": "Night classic",
+   "sub": "Marshall at Central Michigan and Minnesota at UCF, lock 5:30 PM ET",
+   "showdown": false,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6900
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 48700
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6900
+      },
+      {
+       "name": "TJ Thomas",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5500
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4200
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 46700
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6900
+      },
+      {
+       "name": "TJ Thomas",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5500
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Justin Ruffin Jr.",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4500
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5200
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 47300
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6900
+      },
+      {
+       "name": "Duke Watson",
+       "team": "UCF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5700
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4200
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5200
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 47200
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6900
+      },
+      {
+       "name": "Duke Watson",
+       "team": "UCF",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5700
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Justin Ruffin Jr.",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4500
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 47200
+    }
+   ],
+   "note": "When two of our picks are close, we list first the one with more players from the later games, you can still swap them after the first game. Lineups are in DraftKings entry order (QB, RB, RB, WR, WR, WR, FLEX, S-FLEX), with the later-game players in FLEX and S-FLEX when the roster allows.",
+   "guesses": [
+    {
+     "p": 0.18,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jayden Clerveaux",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5400
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49200
+    },
+    {
+     "p": 0.126,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6900
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Duke Watson",
+       "team": "UCF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.116,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jo'Shon Barbie",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.095,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jayden Clerveaux",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5400
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 48900
+    },
+    {
+     "p": 0.084,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jo'Shon Barbie",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.071,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6900
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Duke Watson",
+       "team": "UCF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 49200
+    },
+    {
+     "p": 0.057,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6900
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 48700
+    },
+    {
+     "p": 0.041,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6900
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Duke Watson",
+       "team": "UCF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5700
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 48300
+    },
+    {
+     "p": 0.038,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jo'Shon Barbie",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6100
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 48700
+    },
+    {
+     "p": 0.037,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "Jayden Clerveaux",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5400
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 48000
+    },
+    {
+     "p": 0.025,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "TJ Lester",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5100
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5200
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 48900
+    },
+    {
+     "p": 0.018,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6500
+      },
+      {
+       "name": "TJ Lester",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5100
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6800
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4900
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6900
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5500
+      }
+     ],
+     "salary": 48600
+    }
+   ]
+  },
+  {
+   "key": "mrshlcmu",
+   "title": "Marshall @ Central Michigan",
+   "sub": "Showdown, lock 5:30 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.458,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Justin Ruffin Jr.",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5600
+      },
+      {
+       "name": "Jorge Diaz Nicolas",
+       "team": "MRSHL",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Different build",
+     "p3": 0.454,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "TJ Lester",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Judah Price",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Justin Ruffin Jr.",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5600
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      }
+     ],
+     "salary": 48700
+    },
+    {
+     "label": "Braylen Naves captain",
+     "p3": 0.419,
+     "players": [
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 6900
+      },
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "TJ Lester",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Justin Ruffin Jr.",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5600
+      }
+     ],
+     "salary": 48900
+    },
+    {
+     "label": "Marcus Beamon captain",
+     "p3": 0.418,
+     "players": [
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Jo'Shon Barbie",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Judah Price",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Justin Ruffin Jr.",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5600
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Justin Ruffin Jr. captain",
+     "p3": 0.406,
+     "players": [
+      {
+       "name": "Justin Ruffin Jr.",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 8400
+      },
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Judah Price",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      }
+     ],
+     "salary": 48800
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.4,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Jayden Clerveaux",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Owen Sweeney",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Toby Payne",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.072,
+     "players": [
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 14400
+      },
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Jayden Clerveaux",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Toby Payne",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.068,
+     "players": [
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Jayden Clerveaux",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Owen Sweeney",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.051,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "TJ Lester",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Toby Payne",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.046,
+     "players": [
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15900
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Judah Price",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Owen Sweeney",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.046,
+     "players": [
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 14400
+      },
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "TJ Lester",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Owen Sweeney",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.023,
+     "players": [
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Jo'Shon Barbie",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Owen Sweeney",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Toby Payne",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.023,
+     "players": [
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 14400
+      },
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Jayden Clerveaux",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Owen Sweeney",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Toby Payne",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49000
+    },
+    {
+     "p": 0.022,
+     "players": [
+      {
+       "name": "Jayden Clerveaux",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 11400
+      },
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Owen Sweeney",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49200
+    },
+    {
+     "p": 0.021,
+     "players": [
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Jayden Clerveaux",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Toby Payne",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.019,
+     "players": [
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "TJ Lester",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Braylen Naves",
+       "team": "CMU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Owen Sweeney",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "p": 0.019,
+     "players": [
+      {
+       "name": "Owen Sweeney",
+       "team": "MRSHL",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 5700
+      },
+      {
+       "name": "Carlos Del Rio-Wilson",
+       "team": "MRSHL",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Nick Woodford",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9600
+      },
+      {
+       "name": "Marcus Beamon",
+       "team": "CMU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Jayden Clerveaux",
+       "team": "CMU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "TJ Lester",
+       "team": "MRSHL",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7000
+      }
+     ],
+     "salary": 49700
+    }
+   ]
+  },
+  {
+   "key": "minnucf",
+   "title": "Minnesota @ UCF",
+   "sub": "Showdown, lock 7:30 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "p3": 0.424,
+     "players": [
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Max Shikenjanski",
+       "team": "MINN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Will Stone",
+       "team": "UCF",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4600
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Different build",
+     "p3": 0.406,
+     "players": [
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Max Shikenjanski",
+       "team": "MINN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Noah Jennings",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Josh Derry captain",
+     "p3": 0.408,
+     "players": [
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Will Stone",
+       "team": "UCF",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4600
+      }
+     ],
+     "salary": 49000
+    },
+    {
+     "label": "Jalen Smith captain",
+     "p3": 0.351,
+     "players": [
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 9300
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "TJ Thomas",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Max Shikenjanski captain",
+     "p3": 0.349,
+     "players": [
+      {
+       "name": "Max Shikenjanski",
+       "team": "MINN",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 12000
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Noah Jennings",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      }
+     ],
+     "salary": 49600
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.4,
+     "players": [
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Max Shikenjanski",
+       "team": "MINN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Duane Thomas Jr.",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.175,
+     "players": [
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Max Shikenjanski",
+       "team": "MINN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Duane Thomas Jr.",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.074,
+     "players": [
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Max Shikenjanski",
+       "team": "MINN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Duane Thomas Jr.",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.058,
+     "players": [
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Duane Thomas Jr.",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 48700
+    },
+    {
+     "p": 0.048,
+     "players": [
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Duane Thomas Jr.",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 48600
+    },
+    {
+     "p": 0.041,
+     "players": [
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Duke Watson",
+       "team": "UCF",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Duane Thomas Jr.",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.026,
+     "players": [
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Max Shikenjanski",
+       "team": "MINN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Luke Drzewiecki",
+       "team": "MINN",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4400
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.026,
+     "players": [
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Javon Tracy",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Max Shikenjanski",
+       "team": "MINN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Xavier Ford",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1600
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.023,
+     "players": [
+      {
+       "name": "Max Shikenjanski",
+       "team": "MINN",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 12000
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Duane Thomas Jr.",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.022,
+     "players": [
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Duane Thomas Jr.",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 48200
+    },
+    {
+     "p": 0.017,
+     "players": [
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Max Shikenjanski",
+       "team": "MINN",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Caden Piening",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.013,
+     "players": [
+      {
+       "name": "Darius Taylor",
+       "team": "MINN",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Josh Derry",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Alonza Barnett III",
+       "team": "UCF",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Tyren Hornes",
+       "team": "UCF",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6600
+      },
+      {
+       "name": "Jalen Smith",
+       "team": "MINN",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Luke Drzewiecki",
+       "team": "MINN",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4400
       }
      ],
      "salary": 48900
