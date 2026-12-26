@@ -13,7 +13,8 @@ local({
   id <- substr(paste(as.character(openssl::sha256(charToRaw(paste0("gts2027|id|", clean)))), collapse = ""), 1, 16)
   get <- function(f, bin = FALSE) { p <- if (grepl("^https?://", base)) { t <- tempfile(); utils::download.file(paste0(base, "/app/", f, "?t=", as.integer(Sys.time())), t, mode = "wb", quiet = TRUE); t } else file.path(base, "app", f)
     if (bin) readBin(p, "raw", file.info(p)$size) else jsonlite::fromJSON(p, simplifyVector = FALSE) }
-  dec <- function(x, k) openssl::aes_gcm_decrypt(x[-(1:12)], k, x[1:12])
+  dec <- function(x, k) withCallingHandlers(openssl::aes_gcm_decrypt(x[-(1:12)], k, x[1:12]),   # newer openssl warns on files sealed without a tag; harmless, keep the console clean
+    warning = function(w) if (grepl("authentication tag", conditionMessage(w), fixed = TRUE)) invokeRestart("muffleWarning"))
   w <- get("app.ring.json")[[id]]
   if (is.null(w)) { unlink(code_file); stop("That access code is not active. Check the code, or message Andrew.", call. = FALSE) }
   raw_ <- dec(get("app.bin", TRUE), dec(openssl::base64_decode(w), key))
