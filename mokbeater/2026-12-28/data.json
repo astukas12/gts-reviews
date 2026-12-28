@@ -1,0 +1,2502 @@
+{
+ "asof": "12:25 PM ET, 28 Dec 2026",
+ "teams": {
+  "KENNS": {
+   "color": "#FDBB30",
+   "name": "Kennesaw State"
+  },
+  "TLSA": {
+   "color": "#003595",
+   "name": "Tulsa"
+  },
+  "BUFF": {
+   "color": "#005BBB",
+   "name": "Buffalo"
+  },
+  "UNT": {
+   "color": "#068F33",
+   "name": "North Texas"
+  }
+ },
+ "slates": [
+  {
+   "key": "classic",
+   "title": "Monday classic",
+   "sub": "Army v Virginia Tech and Duke v Arizona, lock 2:00 PM ET",
+   "showdown": false,
+   "picks": [
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8400
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 9700
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Jeremiah Hasley",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4500
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4200
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8400
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Quincy Craig",
+       "team": "ARIZ",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4700
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Jeremiah Hasley",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4500
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8400
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Kedrick Reescano",
+       "team": "ARIZ",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5100
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Jonah Burton",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4300
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Our top pick",
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8400
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5500
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Luke Reynolds",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Jeremiah Hasley",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4500
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8400
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5500
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 49700
+    }
+   ],
+   "note": "When two of our picks are close, we list first the one with more players from the later games, you can still swap them after the first game. Lineups are in DraftKings entry order (QB, RB, RB, WR, WR, WR, FLEX, S-FLEX), with the later-game players in FLEX and S-FLEX when the roster allows.",
+   "guesses": [
+    {
+     "p": 0.18,
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8400
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Kedrick Reescano",
+       "team": "ARIZ",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5100
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.102,
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8400
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5500
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Luke Reynolds",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.101,
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8400
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 9700
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5500
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Marlion Jackson",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.059,
+     "players": [
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Messiah Mickens",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4000
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Luke Reynolds",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.055,
+     "players": [
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 9700
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Tyseer Denmark",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3200
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.045,
+     "players": [
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 9700
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Marlion Jackson",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.037,
+     "players": [
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5500
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Luke Reynolds",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.035,
+     "players": [
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Kedrick Reescano",
+       "team": "ARIZ",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5100
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Jeremiah Hasley",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4500
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.031,
+     "players": [
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 9700
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Davion Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3800
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.03,
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8400
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 9700
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Davion Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3800
+      },
+      {
+       "name": "Marlion Jackson",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7000
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "S-FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.028,
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8400
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5500
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.027,
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8400
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 9700
+      },
+      {
+       "name": "Zach Mundell",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4900
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Marlion Jackson",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 50000
+    }
+   ]
+  },
+  {
+   "key": "armyvt",
+   "title": "Army v Virginia Tech",
+   "sub": "Military Bowl showdown, lock 2:00 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "players": [
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Ethan Grunkemeyer",
+       "team": "VT",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Davion Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Marlion Jackson",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 48800
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Luke Reynolds",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Marlion Jackson",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Cale Hellums captain",
+     "players": [
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13500
+      },
+      {
+       "name": "Ethan Grunkemeyer",
+       "team": "VT",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Dawson Jones",
+       "team": "ARMY",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Marlion Jackson",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Que'Sean Brown captain",
+     "players": [
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12900
+      },
+      {
+       "name": "Ethan Grunkemeyer",
+       "team": "VT",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "John Love",
+       "team": "VT",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Marlion Jackson",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "label": "Ethan Grunkemeyer captain",
+     "players": [
+      {
+       "name": "Ethan Grunkemeyer",
+       "team": "VT",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16200
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Davion Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Marlion Jackson",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49600
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.6,
+     "players": [
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13500
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Luke Reynolds",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Marlion Jackson",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.138,
+     "players": [
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Luke Reynolds",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Marlion Jackson",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.072,
+     "players": [
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13500
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Luke Reynolds",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Messiah Mickens",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 47900
+    },
+    {
+     "p": 0.068,
+     "players": [
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 11400
+      },
+      {
+       "name": "Ethan Grunkemeyer",
+       "team": "VT",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10800
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Messiah Mickens",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.064,
+     "players": [
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Luke Reynolds",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Messiah Mickens",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 48000
+    },
+    {
+     "p": 0.039,
+     "players": [
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12900
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Luke Reynolds",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Marlion Jackson",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.018,
+     "players": [
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12900
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Luke Reynolds",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "Messiah Mickens",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 47700
+    }
+   ]
+  },
+  {
+   "key": "dukeariz",
+   "title": "Duke v Arizona",
+   "sub": "Holiday Bowl showdown, lock 5:00 PM ET",
+   "showdown": true,
+   "picks": [
+    {
+     "label": "Our top pick",
+     "players": [
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Caleb Smith",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Caleb Smith",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Noah Fifita captain",
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Shane King",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Nate Sheppard captain",
+     "players": [
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 17100
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Caleb Smith",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "label": "Dan Mahan captain",
+     "players": [
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 10800
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 50000
+    }
+   ],
+   "note": "",
+   "guesses": [
+    {
+     "p": 0.6,
+     "players": [
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Nate Kurisky",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.097,
+     "players": [
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 17100
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Nate Kurisky",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.094,
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Shane King",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.092,
+     "players": [
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12900
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Nate Kurisky",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.054,
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Jake Taylor",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1600
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.009,
+     "players": [
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Shane King",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2000
+      }
+     ],
+     "salary": 49200
+    },
+    {
+     "p": 0.006,
+     "players": [
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Michael Salgado-Medina",
+       "team": "ARIZ",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5200
+      },
+      {
+       "name": "Nate Kurisky",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.006,
+     "players": [
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "DJ Jordan",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1400
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.006,
+     "players": [
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 17100
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "DJ Jordan",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.005,
+     "players": [
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12900
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "DJ Jordan",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.004,
+     "players": [
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Antwan Roberts",
+       "team": "ARIZ",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Jake Taylor",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1600
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.004,
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15600
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Antwan Roberts",
+       "team": "ARIZ",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 4600
+      },
+      {
+       "name": "Nate Kurisky",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 50000
+    }
+   ]
+  }
+ ]
+}
