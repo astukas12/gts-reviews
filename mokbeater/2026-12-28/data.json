@@ -1,5 +1,5 @@
 {
- "asof": "12:59 PM ET, 28 Dec 2026",
+ "asof": "1:39 PM ET, 28 Dec 2026",
  "teams": {
   "KENNS": {
    "color": "#FDBB30",
@@ -88,7 +88,7 @@
      "salary": 49900
     },
     {
-     "label": "Our top pick",
+     "label": "Another build",
      "players": [
       {
        "name": "Noah Fifita",
@@ -150,7 +150,7 @@
      "salary": 49500
     },
     {
-     "label": "Another build",
+     "label": "Different build",
      "players": [
       {
        "name": "Noah Fifita",
@@ -274,7 +274,7 @@
      "salary": 50000
     },
     {
-     "label": "Different build",
+     "label": "Our top pick",
      "players": [
       {
        "name": "Noah Fifita",
@@ -401,7 +401,7 @@
      "salary": 49900
     },
     {
-     "p": 0.122,
+     "p": 0.135,
      "players": [
       {
        "name": "Noah Fifita",
@@ -463,7 +463,7 @@
      "salary": 49700
     },
     {
-     "p": 0.097,
+     "p": 0.108,
      "players": [
       {
        "name": "Noah Fifita",
@@ -525,69 +525,7 @@
      "salary": 50000
     },
     {
-     "p": 0.069,
-     "players": [
-      {
-       "name": "Cale Hellums",
-       "team": "ARMY",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 6800
-      },
-      {
-       "name": "Jeffrey Overton Jr.",
-       "team": "VT",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 6800
-      },
-      {
-       "name": "Messiah Mickens",
-       "team": "VT",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4000
-      },
-      {
-       "name": "Giovanni Richardson",
-       "team": "ARIZ",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 7200
-      },
-      {
-       "name": "Isaiah Mizell",
-       "team": "ARIZ",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 7000
-      },
-      {
-       "name": "Luke Reynolds",
-       "team": "VT",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5500
-      },
-      {
-       "name": "Chris Hunter",
-       "team": "ARIZ",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4200
-      },
-      {
-       "name": "Noah Fifita",
-       "team": "ARIZ",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 8400
-      }
-     ],
-     "salary": 49900
-    },
-    {
-     "p": 0.068,
+     "p": 0.065,
      "players": [
       {
        "name": "Cale Hellums",
@@ -649,7 +587,7 @@
      "salary": 50000
     },
     {
-     "p": 0.056,
+     "p": 0.053,
      "players": [
       {
        "name": "Cale Hellums",
@@ -711,7 +649,69 @@
      "salary": 49700
     },
     {
-     "p": 0.042,
+     "p": 0.048,
+     "players": [
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Messiah Mickens",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4000
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Luke Reynolds",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.041,
      "players": [
       {
        "name": "Cale Hellums",
@@ -773,7 +773,131 @@
      "salary": 50000
     },
     {
-     "p": 0.038,
+     "p": 0.034,
+     "players": [
+      {
+       "name": "Cale Hellums",
+       "team": "ARMY",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 6800
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5500
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4200
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 8400
+      }
+     ],
+     "salary": 49500
+    },
+    {
+     "p": 0.033,
+     "players": [
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8400
+      },
+      {
+       "name": "Jeffrey Overton Jr.",
+       "team": "VT",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6800
+      },
+      {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5500
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7200
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7000
+      },
+      {
+       "name": "Que'Sean Brown",
+       "team": "VT",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6100
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 5100
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.029,
      "players": [
       {
        "name": "Cale Hellums",
@@ -835,69 +959,7 @@
      "salary": 50000
     },
     {
-     "p": 0.03,
-     "players": [
-      {
-       "name": "Noah Fifita",
-       "team": "ARIZ",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 8400
-      },
-      {
-       "name": "Jeffrey Overton Jr.",
-       "team": "VT",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 6800
-      },
-      {
-       "name": "Godspower Nwawuihe",
-       "team": "ARMY",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 5500
-      },
-      {
-       "name": "Giovanni Richardson",
-       "team": "ARIZ",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 7200
-      },
-      {
-       "name": "Isaiah Mizell",
-       "team": "ARIZ",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 7000
-      },
-      {
-       "name": "Que'Sean Brown",
-       "team": "VT",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6100
-      },
-      {
-       "name": "Javen Nicholas",
-       "team": "DUKE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      },
-      {
-       "name": "Dan Mahan",
-       "team": "DUKE",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 5100
-      }
-     ],
-     "salary": 49700
-    },
-    {
-     "p": 0.028,
+     "p": 0.027,
      "players": [
       {
        "name": "Cale Hellums",
@@ -959,7 +1021,7 @@
      "salary": 50000
     },
     {
-     "p": 0.025,
+     "p": 0.026,
      "players": [
       {
        "name": "Dan Mahan",
@@ -1019,68 +1081,6 @@
       }
      ],
      "salary": 49700
-    },
-    {
-     "p": 0.023,
-     "players": [
-      {
-       "name": "Cale Hellums",
-       "team": "ARMY",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 6800
-      },
-      {
-       "name": "Jeffrey Overton Jr.",
-       "team": "VT",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 6800
-      },
-      {
-       "name": "Godspower Nwawuihe",
-       "team": "ARMY",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 5500
-      },
-      {
-       "name": "Giovanni Richardson",
-       "team": "ARIZ",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 7200
-      },
-      {
-       "name": "Isaiah Mizell",
-       "team": "ARIZ",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 7000
-      },
-      {
-       "name": "Chris Hunter",
-       "team": "ARIZ",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 4200
-      },
-      {
-       "name": "Javen Nicholas",
-       "team": "DUKE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      },
-      {
-       "name": "Noah Fifita",
-       "team": "ARIZ",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 8400
-      }
-     ],
-     "salary": 49500
     }
    ]
   },
@@ -1149,13 +1149,6 @@
        "sal": 13800
       },
       {
-       "name": "Ethan Grunkemeyer",
-       "team": "VT",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 10800
-      },
-      {
        "name": "Cale Hellums",
        "team": "ARMY",
        "pos": "QB",
@@ -1170,21 +1163,28 @@
        "sal": 8600
       },
       {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "John Love",
+       "team": "VT",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
        "name": "Dawson Jones",
        "team": "ARMY",
        "pos": "K",
        "slot": "FLEX",
        "sal": 4800
-      },
-      {
-       "name": "Marlion Jackson",
-       "team": "VT",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3000
       }
      ],
-     "salary": 50000
+     "salary": 48800
     },
     {
      "label": "Cale Hellums captain",
@@ -1195,13 +1195,6 @@
        "pos": "QB",
        "slot": "CPT",
        "sal": 13500
-      },
-      {
-       "name": "Ethan Grunkemeyer",
-       "team": "VT",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 10800
       },
       {
        "name": "Jeffrey Overton Jr.",
@@ -1218,21 +1211,28 @@
        "sal": 8600
       },
       {
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7600
+      },
+      {
+       "name": "John Love",
+       "team": "VT",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
        "name": "Dawson Jones",
        "team": "ARMY",
        "pos": "K",
        "slot": "FLEX",
        "sal": 4800
-      },
-      {
-       "name": "Marlion Jackson",
-       "team": "VT",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3000
       }
      ],
-     "salary": 49900
+     "salary": 48700
     },
     {
      "label": "Que'Sean Brown captain",
@@ -1283,21 +1283,21 @@
      "salary": 49900
     },
     {
-     "label": "Godspower Nwawuihe captain",
+     "label": "Marlion Jackson captain",
      "players": [
       {
-       "name": "Godspower Nwawuihe",
-       "team": "ARMY",
-       "pos": "RB",
+       "name": "Marlion Jackson",
+       "team": "VT",
+       "pos": "WR",
        "slot": "CPT",
-       "sal": 11400
+       "sal": 4500
       },
       {
-       "name": "Ethan Grunkemeyer",
-       "team": "VT",
+       "name": "Bryson Luter",
+       "team": "ARMY",
        "pos": "QB",
        "slot": "FLEX",
-       "sal": 10800
+       "sal": 11000
       },
       {
        "name": "Jeffrey Overton Jr.",
@@ -1321,14 +1321,14 @@
        "sal": 8600
       },
       {
-       "name": "Messiah Mickens",
-       "team": "VT",
+       "name": "Godspower Nwawuihe",
+       "team": "ARMY",
        "pos": "RB",
        "slot": "FLEX",
-       "sal": 1000
+       "sal": 7600
       }
      ],
-     "salary": 50000
+     "salary": 49900
     }
    ],
    "note": "",
@@ -1382,7 +1382,7 @@
      "salary": 49900
     },
     {
-     "p": 0.134,
+     "p": 0.14,
      "players": [
       {
        "name": "Jeffrey Overton Jr.",
@@ -1430,7 +1430,7 @@
      "salary": 50000
     },
     {
-     "p": 0.08,
+     "p": 0.082,
      "players": [
       {
        "name": "Cale Hellums",
@@ -1478,7 +1478,7 @@
      "salary": 47900
     },
     {
-     "p": 0.069,
+     "p": 0.067,
      "players": [
       {
        "name": "Jeffrey Overton Jr.",
@@ -1526,7 +1526,7 @@
      "salary": 48000
     },
     {
-     "p": 0.057,
+     "p": 0.049,
      "players": [
       {
        "name": "Godspower Nwawuihe",
@@ -1574,7 +1574,7 @@
      "salary": 50000
     },
     {
-     "p": 0.04,
+     "p": 0.042,
      "players": [
       {
        "name": "Que'Sean Brown",
