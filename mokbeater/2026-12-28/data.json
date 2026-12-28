@@ -1,5 +1,5 @@
 {
- "asof": "1:39 PM ET, 28 Dec 2026",
+ "asof": "4:15 PM ET, 28 Dec 2026",
  "teams": {
   "KENNS": {
    "color": "#FDBB30",
@@ -1688,54 +1688,6 @@
        "sal": 13200
       },
       {
-       "name": "Nate Sheppard",
-       "team": "DUKE",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 11400
-      },
-      {
-       "name": "Noah Fifita",
-       "team": "ARIZ",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 10400
-      },
-      {
-       "name": "Isaiah Mizell",
-       "team": "ARIZ",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8600
-      },
-      {
-       "name": "Javen Nicholas",
-       "team": "DUKE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      },
-      {
-       "name": "Caleb Smith",
-       "team": "ARIZ",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 2400
-      }
-     ],
-     "salary": 49600
-    },
-    {
-     "label": "Different build",
-     "players": [
-      {
-       "name": "Giovanni Richardson",
-       "team": "ARIZ",
-       "pos": "WR",
-       "slot": "CPT",
-       "sal": 13200
-      },
-      {
        "name": "Noah Fifita",
        "team": "ARIZ",
        "pos": "QB",
@@ -1769,6 +1721,54 @@
        "pos": "WR",
        "slot": "FLEX",
        "sal": 5000
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 13200
+      },
+      {
+       "name": "Nate Sheppard",
+       "team": "DUKE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11400
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8600
+      },
+      {
+       "name": "Javen Nicholas",
+       "team": "DUKE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Caleb Smith",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
       }
      ],
      "salary": 49600
@@ -1822,6 +1822,54 @@
      "salary": 50000
     },
     {
+     "label": "Isaiah Mizell captain",
+     "players": [
+      {
+       "name": "Isaiah Mizell",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12900
+      },
+      {
+       "name": "Noah Fifita",
+       "team": "ARIZ",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10400
+      },
+      {
+       "name": "Giovanni Richardson",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Dan Mahan",
+       "team": "DUKE",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Michael Salgado-Medina",
+       "team": "ARIZ",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5200
+      },
+      {
+       "name": "Chris Hunter",
+       "team": "ARIZ",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5000
+      }
+     ],
+     "salary": 49500
+    },
+    {
      "label": "Dan Mahan captain",
      "players": [
       {
@@ -1868,54 +1916,6 @@
       }
      ],
      "salary": 50000
-    },
-    {
-     "label": "Nate Sheppard captain",
-     "players": [
-      {
-       "name": "Nate Sheppard",
-       "team": "DUKE",
-       "pos": "RB",
-       "slot": "CPT",
-       "sal": 17100
-      },
-      {
-       "name": "Noah Fifita",
-       "team": "ARIZ",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 10400
-      },
-      {
-       "name": "Giovanni Richardson",
-       "team": "ARIZ",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Dan Mahan",
-       "team": "DUKE",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 7200
-      },
-      {
-       "name": "Javen Nicholas",
-       "team": "DUKE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      },
-      {
-       "name": "Caleb Smith",
-       "team": "ARIZ",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 2400
-      }
-     ],
-     "salary": 49500
     }
    ],
    "note": "",
