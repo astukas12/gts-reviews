@@ -1,5 +1,5 @@
 {
- "asof": "11:26 AM ET, 29 Dec 2026",
+ "asof": "12:32 PM ET, 29 Dec 2026",
  "teams": {
   "KENNS": {
    "color": "#FDBB30",
@@ -119,6 +119,68 @@
        "sal": 6600
       },
       {
+       "name": "Evan Stewart",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4600
+      },
+      {
+       "name": "DJ Black",
+       "team": "SCAR",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4000
+      },
+      {
+       "name": "Gideon Davidson",
+       "team": "CLEM",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 4700
+      },
+      {
+       "name": "Dylan Raiola",
+       "team": "ORE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6900
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "label": "Another build",
+     "players": [
+      {
+       "name": "LaNorris Sellers",
+       "team": "SCAR",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8100
+      },
+      {
+       "name": "Caleb Hawkins",
+       "team": "OKST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8900
+      },
+      {
+       "name": "Dierre Hill Jr.",
+       "team": "ORE",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5800
+      },
+      {
+       "name": "Amare Thomas",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6600
+      },
+      {
        "name": "Patrick Overmyer",
        "team": "UH",
        "pos": "WR",
@@ -174,18 +236,11 @@
        "sal": 5800
       },
       {
-       "name": "Amare Thomas",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6600
-      },
-      {
-       "name": "Evan Stewart",
+       "name": "Dakorien Moore",
        "team": "ORE",
        "pos": "WR",
        "slot": "WR",
-       "sal": 4600
+       "sal": 7700
       },
       {
        "name": "DJ Black",
@@ -193,6 +248,13 @@
        "pos": "WR",
        "slot": "WR",
        "sal": 4000
+      },
+      {
+       "name": "Donovan Murph",
+       "team": "SCAR",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
       },
       {
        "name": "Gideon Davidson",
@@ -210,68 +272,6 @@
       }
      ],
      "salary": 49600
-    },
-    {
-     "label": "Another build",
-     "players": [
-      {
-       "name": "Keisean Henderson",
-       "team": "UH",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 8400
-      },
-      {
-       "name": "Caleb Hawkins",
-       "team": "OKST",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 8900
-      },
-      {
-       "name": "Dierre Hill Jr.",
-       "team": "ORE",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 5800
-      },
-      {
-       "name": "Amare Thomas",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6600
-      },
-      {
-       "name": "Jamari Johnson",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 4700
-      },
-      {
-       "name": "DJ Black",
-       "team": "SCAR",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 4000
-      },
-      {
-       "name": "Gideon Davidson",
-       "team": "CLEM",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 4700
-      },
-      {
-       "name": "Dylan Raiola",
-       "team": "ORE",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 6900
-      }
-     ],
-     "salary": 50000
     },
     {
      "label": "Another build",
@@ -298,11 +298,18 @@
        "sal": 5800
       },
       {
-       "name": "Amare Thomas",
+       "name": "Patrick Overmyer",
        "team": "UH",
        "pos": "WR",
        "slot": "WR",
-       "sal": 6600
+       "sal": 5500
+      },
+      {
+       "name": "Evan Stewart",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4600
       },
       {
        "name": "DJ Black",
@@ -312,18 +319,11 @@
        "sal": 4000
       },
       {
-       "name": "Brady Hunt",
-       "team": "SCAR",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3500
-      },
-      {
-       "name": "Evan Stewart",
-       "team": "ORE",
-       "pos": "WR",
+       "name": "Gideon Davidson",
+       "team": "CLEM",
+       "pos": "RB",
        "slot": "FLEX",
-       "sal": 4600
+       "sal": 4700
       },
       {
        "name": "Keisean Henderson",
@@ -333,7 +333,7 @@
        "sal": 8400
       }
      ],
-     "salary": 49900
+     "salary": 50000
     }
    ],
    "note": "When two of our picks are close, we list first the one with more players from the later games, you can still swap them after the first game. Lineups are in DraftKings entry order (QB, RB, RB, WR, WR, WR, FLEX, S-FLEX), with the later-game players in FLEX and S-FLEX when the roster allows.",
@@ -401,7 +401,7 @@
      "salary": 50000
     },
     {
-     "p": 0.058,
+     "p": 0.073,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -463,69 +463,7 @@
      "salary": 49900
     },
     {
-     "p": 0.053,
-     "players": [
-      {
-       "name": "LaNorris Sellers",
-       "team": "SCAR",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 8100
-      },
-      {
-       "name": "Caleb Hawkins",
-       "team": "OKST",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 8900
-      },
-      {
-       "name": "Gideon Davidson",
-       "team": "CLEM",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4700
-      },
-      {
-       "name": "Amare Thomas",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6600
-      },
-      {
-       "name": "Landon Sides",
-       "team": "ECU",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5700
-      },
-      {
-       "name": "Donovan Murph",
-       "team": "SCAR",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3500
-      },
-      {
-       "name": "Patrick Overmyer",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5500
-      },
-      {
-       "name": "Dylan Raiola",
-       "team": "ORE",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 6900
-      }
-     ],
-     "salary": 49900
-    },
-    {
-     "p": 0.047,
+     "p": 0.05,
      "players": [
       {
        "name": "Keisean Henderson",
@@ -587,7 +525,7 @@
      "salary": 50000
     },
     {
-     "p": 0.047,
+     "p": 0.048,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -604,11 +542,11 @@
        "sal": 8900
       },
       {
-       "name": "Jabree Coleman",
-       "team": "SCAR",
+       "name": "Gideon Davidson",
+       "team": "CLEM",
        "pos": "RB",
        "slot": "RB",
-       "sal": 5400
+       "sal": 4700
       },
       {
        "name": "Amare Thomas",
@@ -616,6 +554,68 @@
        "pos": "WR",
        "slot": "WR",
        "sal": 6600
+      },
+      {
+       "name": "Landon Sides",
+       "team": "ECU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Donovan Murph",
+       "team": "SCAR",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Patrick Overmyer",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5500
+      },
+      {
+       "name": "Dylan Raiola",
+       "team": "ORE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6900
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.039,
+     "players": [
+      {
+       "name": "LaNorris Sellers",
+       "team": "SCAR",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8100
+      },
+      {
+       "name": "Caleb Hawkins",
+       "team": "OKST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8900
+      },
+      {
+       "name": "Gideon Davidson",
+       "team": "CLEM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4700
+      },
+      {
+       "name": "Landon Sides",
+       "team": "ECU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
       },
       {
        "name": "DJ Black",
@@ -625,123 +625,6 @@
        "sal": 4000
       },
       {
-       "name": "Sequel Patterson",
-       "team": "SCAR",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3000
-      },
-      {
-       "name": "Patrick Overmyer",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 5500
-      },
-      {
-       "name": "Keisean Henderson",
-       "team": "UH",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 8400
-      }
-     ],
-     "salary": 49900
-    },
-    {
-     "p": 0.042,
-     "players": [
-      {
-       "name": "LaNorris Sellers",
-       "team": "SCAR",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 8100
-      },
-      {
-       "name": "Caleb Hawkins",
-       "team": "OKST",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 8900
-      },
-      {
-       "name": "Gideon Davidson",
-       "team": "CLEM",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4700
-      },
-      {
-       "name": "Amare Thomas",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6600
-      },
-      {
-       "name": "Landon Sides",
-       "team": "ECU",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5700
-      },
-      {
-       "name": "Patrick Overmyer",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5500
-      },
-      {
-       "name": "Chris Denson",
-       "team": "CLEM",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      },
-      {
-       "name": "Dylan Raiola",
-       "team": "ORE",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 6900
-      }
-     ],
-     "salary": 50000
-    },
-    {
-     "p": 0.037,
-     "players": [
-      {
-       "name": "LaNorris Sellers",
-       "team": "SCAR",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 8100
-      },
-      {
-       "name": "Caleb Hawkins",
-       "team": "OKST",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 8900
-      },
-      {
-       "name": "Brandon Smith",
-       "team": "ORE",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 6000
-      },
-      {
-       "name": "Amare Thomas",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 6600
-      },
-      {
        "name": "Donovan Murph",
        "team": "SCAR",
        "pos": "WR",
@@ -749,18 +632,11 @@
        "sal": 3500
       },
       {
-       "name": "Sequel Patterson",
-       "team": "SCAR",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3000
-      },
-      {
-       "name": "Bryant Wesco Jr.",
-       "team": "CLEM",
+       "name": "Amare Thomas",
+       "team": "UH",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 5400
+       "sal": 6600
       },
       {
        "name": "Keisean Henderson",
@@ -773,7 +649,7 @@
      "salary": 49900
     },
     {
-     "p": 0.035,
+     "p": 0.037,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -835,6 +711,130 @@
      "salary": 49700
     },
     {
+     "p": 0.037,
+     "players": [
+      {
+       "name": "Keisean Henderson",
+       "team": "UH",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8400
+      },
+      {
+       "name": "Caleb Hawkins",
+       "team": "OKST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8900
+      },
+      {
+       "name": "Gideon Davidson",
+       "team": "CLEM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4700
+      },
+      {
+       "name": "Amare Thomas",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6600
+      },
+      {
+       "name": "Landon Sides",
+       "team": "ECU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Sequel Patterson",
+       "team": "SCAR",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3000
+      },
+      {
+       "name": "Patrick Overmyer",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 5500
+      },
+      {
+       "name": "Dylan Raiola",
+       "team": "ORE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6900
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.035,
+     "players": [
+      {
+       "name": "LaNorris Sellers",
+       "team": "SCAR",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8100
+      },
+      {
+       "name": "Caleb Hawkins",
+       "team": "OKST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8900
+      },
+      {
+       "name": "Brandon Smith",
+       "team": "ORE",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6000
+      },
+      {
+       "name": "Amare Thomas",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6600
+      },
+      {
+       "name": "Landon Sides",
+       "team": "ECU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Sequel Patterson",
+       "team": "SCAR",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3000
+      },
+      {
+       "name": "Jamari Johnson",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4700
+      },
+      {
+       "name": "Dylan Raiola",
+       "team": "ORE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6900
+      }
+     ],
+     "salary": 49900
+    },
+    {
      "p": 0.035,
      "players": [
       {
@@ -859,18 +859,18 @@
        "sal": 4700
       },
       {
+       "name": "Amare Thomas",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6600
+      },
+      {
        "name": "Landon Sides",
        "team": "ECU",
        "pos": "WR",
        "slot": "WR",
        "sal": 5700
-      },
-      {
-       "name": "Donovan Murph",
-       "team": "SCAR",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3500
       },
       {
        "name": "Sequel Patterson",
@@ -880,11 +880,11 @@
        "sal": 3000
       },
       {
-       "name": "Dakorien Moore",
+       "name": "Evan Stewart",
        "team": "ORE",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 7700
+       "sal": 4600
       },
       {
        "name": "Keisean Henderson",
@@ -897,7 +897,69 @@
      "salary": 50000
     },
     {
-     "p": 0.033,
+     "p": 0.034,
+     "players": [
+      {
+       "name": "LaNorris Sellers",
+       "team": "SCAR",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 8100
+      },
+      {
+       "name": "Caleb Hawkins",
+       "team": "OKST",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 8900
+      },
+      {
+       "name": "Gideon Davidson",
+       "team": "CLEM",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4700
+      },
+      {
+       "name": "Amare Thomas",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 6600
+      },
+      {
+       "name": "Landon Sides",
+       "team": "ECU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5700
+      },
+      {
+       "name": "Patrick Overmyer",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 5500
+      },
+      {
+       "name": "Chris Denson",
+       "team": "CLEM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      },
+      {
+       "name": "Dylan Raiola",
+       "team": "ORE",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 6900
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.029,
      "players": [
       {
        "name": "Keisean Henderson",
@@ -959,7 +1021,7 @@
      "salary": 50000
     },
     {
-     "p": 0.033,
+     "p": 0.029,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -990,68 +1052,6 @@
        "sal": 6600
       },
       {
-       "name": "Patrick Overmyer",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5500
-      },
-      {
-       "name": "Donovan Murph",
-       "team": "SCAR",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3500
-      },
-      {
-       "name": "Chris Denson",
-       "team": "CLEM",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      },
-      {
-       "name": "Keisean Henderson",
-       "team": "UH",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 8400
-      }
-     ],
-     "salary": 50000
-    },
-    {
-     "p": 0.029,
-     "players": [
-      {
-       "name": "LaNorris Sellers",
-       "team": "SCAR",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 8100
-      },
-      {
-       "name": "Caleb Hawkins",
-       "team": "OKST",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 8900
-      },
-      {
-       "name": "Gideon Davidson",
-       "team": "CLEM",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4700
-      },
-      {
-       "name": "Landon Sides",
-       "team": "ECU",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5700
-      },
-      {
        "name": "DJ Black",
        "team": "SCAR",
        "pos": "WR",
@@ -1059,18 +1059,18 @@
        "sal": 4000
       },
       {
-       "name": "Donovan Murph",
+       "name": "Sequel Patterson",
        "team": "SCAR",
        "pos": "WR",
        "slot": "WR",
-       "sal": 3500
+       "sal": 3000
       },
       {
-       "name": "Amare Thomas",
+       "name": "Patrick Overmyer",
        "team": "UH",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 6600
+       "sal": 5500
       },
       {
        "name": "Keisean Henderson",
@@ -1092,54 +1092,6 @@
    "picks": [
     {
      "label": "Our top pick",
-     "players": [
-      {
-       "name": "LaNorris Sellers",
-       "team": "SCAR",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 16800
-      },
-      {
-       "name": "TJ Engleman Jr.",
-       "team": "ECU",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 9400
-      },
-      {
-       "name": "Mitch Griffis",
-       "team": "ECU",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9200
-      },
-      {
-       "name": "Jabree Coleman",
-       "team": "SCAR",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 8000
-      },
-      {
-       "name": "DJ Black",
-       "team": "SCAR",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3800
-      },
-      {
-       "name": "Donovan Murph",
-       "team": "SCAR",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 2600
-      }
-     ],
-     "salary": 49800
-    },
-    {
-     "label": "Different build",
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -1185,6 +1137,198 @@
       }
      ],
      "salary": 49600
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "LaNorris Sellers",
+       "team": "SCAR",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16800
+      },
+      {
+       "name": "Mitch Griffis",
+       "team": "ECU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Landon Sides",
+       "team": "ECU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Jabree Coleman",
+       "team": "SCAR",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Malik Orsan",
+       "team": "SCAR",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5000
+      },
+      {
+       "name": "Donovan Murph",
+       "team": "SCAR",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Mitch Griffis captain",
+     "players": [
+      {
+       "name": "Mitch Griffis",
+       "team": "ECU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 13800
+      },
+      {
+       "name": "LaNorris Sellers",
+       "team": "SCAR",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11200
+      },
+      {
+       "name": "Landon Sides",
+       "team": "ECU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Jabree Coleman",
+       "team": "SCAR",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "DJ Black",
+       "team": "SCAR",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Donovan Murph",
+       "team": "SCAR",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      }
+     ],
+     "salary": 47800
+    },
+    {
+     "label": "Landon Sides captain",
+     "players": [
+      {
+       "name": "Landon Sides",
+       "team": "ECU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12600
+      },
+      {
+       "name": "LaNorris Sellers",
+       "team": "SCAR",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11200
+      },
+      {
+       "name": "Mitch Griffis",
+       "team": "ECU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Jabree Coleman",
+       "team": "SCAR",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "DJ Black",
+       "team": "SCAR",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Donovan Murph",
+       "team": "SCAR",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      }
+     ],
+     "salary": 47400
+    },
+    {
+     "label": "DJ Black captain",
+     "players": [
+      {
+       "name": "DJ Black",
+       "team": "SCAR",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 5700
+      },
+      {
+       "name": "LaNorris Sellers",
+       "team": "SCAR",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 11200
+      },
+      {
+       "name": "Mitch Griffis",
+       "team": "ECU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9200
+      },
+      {
+       "name": "Landon Sides",
+       "team": "ECU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8400
+      },
+      {
+       "name": "Jabree Coleman",
+       "team": "SCAR",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Donovan Murph",
+       "team": "SCAR",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      }
+     ],
+     "salary": 45100
     }
    ],
    "note": "",
@@ -1238,7 +1382,7 @@
      "salary": 48800
     },
     {
-     "p": 0.104,
+     "p": 0.098,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -1286,7 +1430,7 @@
      "salary": 47200
     },
     {
-     "p": 0.071,
+     "p": 0.084,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -1334,7 +1478,7 @@
      "salary": 49600
     },
     {
-     "p": 0.064,
+     "p": 0.06,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -1382,7 +1526,7 @@
      "salary": 48600
     },
     {
-     "p": 0.051,
+     "p": 0.048,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -1430,7 +1574,7 @@
      "salary": 46000
     },
     {
-     "p": 0.036,
+     "p": 0.034,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -1478,7 +1622,7 @@
      "salary": 47400
     },
     {
-     "p": 0.026,
+     "p": 0.025,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -1526,7 +1670,7 @@
      "salary": 48400
     },
     {
-     "p": 0.022,
+     "p": 0.021,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -1574,7 +1718,7 @@
      "salary": 49800
     },
     {
-     "p": 0.009,
+     "p": 0.014,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -1622,7 +1766,7 @@
      "salary": 49000
     },
     {
-     "p": 0.008,
+     "p": 0.007,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -1670,7 +1814,7 @@
      "salary": 46800
     },
     {
-     "p": 0.005,
+     "p": 0.004,
      "players": [
       {
        "name": "LaNorris Sellers",
@@ -1812,14 +1956,14 @@
        "sal": 5400
       },
       {
-       "name": "Chris Johnson Jr.",
-       "team": "CLEM",
-       "pos": "RB",
+       "name": "Oscar Hammond",
+       "team": "OKST",
+       "pos": "WR",
        "slot": "FLEX",
-       "sal": 1000
+       "sal": 1200
       }
      ],
-     "salary": 48500
+     "salary": 48700
     },
     {
      "label": "Different build",
@@ -1918,54 +2062,6 @@
      "salary": 49800
     },
     {
-     "label": "Gideon Davidson captain",
-     "players": [
-      {
-       "name": "Gideon Davidson",
-       "team": "CLEM",
-       "pos": "RB",
-       "slot": "CPT",
-       "sal": 8100
-      },
-      {
-       "name": "Caleb Hawkins",
-       "team": "OKST",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 11000
-      },
-      {
-       "name": "Broderick Vehrs",
-       "team": "OKST",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9400
-      },
-      {
-       "name": "Trent Pearman",
-       "team": "CLEM",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Bryant Wesco Jr.",
-       "team": "CLEM",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 7400
-      },
-      {
-       "name": "Nolan Hauser",
-       "team": "CLEM",
-       "pos": "K",
-       "slot": "FLEX",
-       "sal": 5200
-      }
-     ],
-     "salary": 49900
-    },
-    {
      "label": "Bryant Wesco Jr. captain",
      "players": [
       {
@@ -2012,6 +2108,54 @@
       }
      ],
      "salary": 49500
+    },
+    {
+     "label": "Gideon Davidson captain",
+     "players": [
+      {
+       "name": "Gideon Davidson",
+       "team": "CLEM",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 8100
+      },
+      {
+       "name": "Caleb Hawkins",
+       "team": "OKST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Broderick Vehrs",
+       "team": "OKST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Trent Pearman",
+       "team": "CLEM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Bryant Wesco Jr.",
+       "team": "CLEM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Nolan Hauser",
+       "team": "CLEM",
+       "pos": "K",
+       "slot": "FLEX",
+       "sal": 5200
+      }
+     ],
+     "salary": 49900
     }
    ],
    "note": "",
@@ -2065,7 +2209,7 @@
      "salary": 49100
     },
     {
-     "p": 0.131,
+     "p": 0.146,
      "players": [
       {
        "name": "Trent Pearman",
@@ -2113,7 +2257,7 @@
      "salary": 49800
     },
     {
-     "p": 0.079,
+     "p": 0.075,
      "players": [
       {
        "name": "Caleb Hawkins",
@@ -2161,55 +2305,7 @@
      "salary": 49500
     },
     {
-     "p": 0.055,
-     "players": [
-      {
-       "name": "Broderick Vehrs",
-       "team": "OKST",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 14100
-      },
-      {
-       "name": "Caleb Hawkins",
-       "team": "OKST",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 11000
-      },
-      {
-       "name": "Trent Pearman",
-       "team": "CLEM",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Bryant Wesco Jr.",
-       "team": "CLEM",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 7400
-      },
-      {
-       "name": "Gideon Davidson",
-       "team": "CLEM",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 5400
-      },
-      {
-       "name": "Juju Preston",
-       "team": "CLEM",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 2600
-      }
-     ],
-     "salary": 49300
-    },
-    {
-     "p": 0.051,
+     "p": 0.053,
      "players": [
       {
        "name": "Caleb Hawkins",
@@ -2257,7 +2353,55 @@
      "salary": 48100
     },
     {
-     "p": 0.037,
+     "p": 0.049,
+     "players": [
+      {
+       "name": "Broderick Vehrs",
+       "team": "OKST",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 14100
+      },
+      {
+       "name": "Caleb Hawkins",
+       "team": "OKST",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 11000
+      },
+      {
+       "name": "Trent Pearman",
+       "team": "CLEM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Bryant Wesco Jr.",
+       "team": "CLEM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Gideon Davidson",
+       "team": "CLEM",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 5400
+      },
+      {
+       "name": "Juju Preston",
+       "team": "CLEM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      }
+     ],
+     "salary": 49300
+    },
+    {
+     "p": 0.038,
      "players": [
       {
        "name": "Caleb Hawkins",
@@ -2305,7 +2449,7 @@
      "salary": 49900
     },
     {
-     "p": 0.02,
+     "p": 0.013,
      "players": [
       {
        "name": "Caleb Hawkins",
@@ -2353,7 +2497,7 @@
      "salary": 48500
     },
     {
-     "p": 0.012,
+     "p": 0.01,
      "players": [
       {
        "name": "Caleb Hawkins",
@@ -2411,54 +2555,6 @@
        "sal": 16500
       },
       {
-       "name": "Wyatt Young",
-       "team": "OKST",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 9800
-      },
-      {
-       "name": "Broderick Vehrs",
-       "team": "OKST",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9400
-      },
-      {
-       "name": "Trent Pearman",
-       "team": "CLEM",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 8800
-      },
-      {
-       "name": "Juju Preston",
-       "team": "CLEM",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 2600
-      },
-      {
-       "name": "Gordon Sellars III",
-       "team": "CLEM",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 1600
-      }
-     ],
-     "salary": 48700
-    },
-    {
-     "p": 0.004,
-     "players": [
-      {
-       "name": "Caleb Hawkins",
-       "team": "OKST",
-       "pos": "RB",
-       "slot": "CPT",
-       "sal": 16500
-      },
-      {
        "name": "Broderick Vehrs",
        "team": "OKST",
        "pos": "QB",
@@ -2495,6 +2591,54 @@
       }
      ],
      "salary": 46100
+    },
+    {
+     "p": 0.004,
+     "players": [
+      {
+       "name": "Caleb Hawkins",
+       "team": "OKST",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 16500
+      },
+      {
+       "name": "Wyatt Young",
+       "team": "OKST",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Broderick Vehrs",
+       "team": "OKST",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Trent Pearman",
+       "team": "CLEM",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Juju Preston",
+       "team": "CLEM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2600
+      },
+      {
+       "name": "Gordon Sellars III",
+       "team": "CLEM",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1600
+      }
+     ],
+     "salary": 48700
     },
     {
      "p": 0.003,
@@ -2545,7 +2689,7 @@
      "salary": 48900
     },
     {
-     "p": 0.002,
+     "p": 0.003,
      "players": [
       {
        "name": "Caleb Hawkins",
@@ -2649,6 +2793,54 @@
      "salary": 49900
     },
     {
+     "label": "Keisean Henderson captain",
+     "players": [
+      {
+       "name": "Keisean Henderson",
+       "team": "UH",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Dakorien Moore",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Dylan Raiola",
+       "team": "ORE",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Dierre Hill Jr.",
+       "team": "ORE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Jamari Johnson",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Evan Stewart",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 49200
+    },
+    {
      "label": "Dylan Raiola captain",
      "players": [
       {
@@ -2697,62 +2889,14 @@
      "salary": 49700
     },
     {
-     "label": "Keisean Henderson captain",
+     "label": "Patrick Overmyer captain",
      "players": [
-      {
-       "name": "Keisean Henderson",
-       "team": "UH",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 15000
-      },
-      {
-       "name": "Dylan Raiola",
-       "team": "ORE",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9000
-      },
-      {
-       "name": "Amare Thomas",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8000
-      },
-      {
-       "name": "Dierre Hill Jr.",
-       "team": "ORE",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 7200
-      },
       {
        "name": "Patrick Overmyer",
        "team": "UH",
        "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Koby Young",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      }
-     ],
-     "salary": 49600
-    },
-    {
-     "label": "Amare Thomas captain",
-     "players": [
-      {
-       "name": "Amare Thomas",
-       "team": "UH",
-       "pos": "WR",
        "slot": "CPT",
-       "sal": 12000
+       "sal": 10200
       },
       {
        "name": "Keisean Henderson",
@@ -2762,6 +2906,13 @@
        "sal": 10000
       },
       {
+       "name": "Dakorien Moore",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
        "name": "Dylan Raiola",
        "team": "ORE",
        "pos": "QB",
@@ -2776,13 +2927,6 @@
        "sal": 7200
       },
       {
-       "name": "Patrick Overmyer",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
        "name": "Evan Stewart",
        "team": "ORE",
        "pos": "WR",
@@ -2790,7 +2934,7 @@
        "sal": 4200
       }
      ],
-     "salary": 49200
+     "salary": 50000
     }
    ],
    "note": "",
@@ -2988,7 +3132,7 @@
      "salary": 49600
     },
     {
-     "p": 0.055,
+     "p": 0.054,
      "players": [
       {
        "name": "Jamari Johnson",
