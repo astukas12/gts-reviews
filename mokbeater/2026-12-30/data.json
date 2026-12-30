@@ -1,5 +1,5 @@
 {
- "asof": "2:32 PM ET, 30 Dec 2026",
+ "asof": "6:27 PM ET, 30 Dec 2026",
  "teams": {
   "KENNS": {
    "color": "#FDBB30",
@@ -3745,11 +3745,11 @@
        "sal": 7800
       },
       {
-       "name": "Elija Lofton",
-       "team": "MIA",
+       "name": "Creed Whittemore",
+       "team": "UTAH",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3800
+       "sal": 4400
       },
       {
        "name": "Joshua Moore",
@@ -3759,7 +3759,7 @@
        "sal": 1000
       }
      ],
-     "salary": 49400
+     "salary": 50000
     },
     {
      "label": "Different build",
@@ -3786,28 +3786,28 @@
        "sal": 10600
       },
       {
-       "name": "Wayshawn Parker",
-       "team": "UTAH",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 7600
-      },
-      {
-       "name": "Creed Whittemore",
+       "name": "Braden Pegan",
        "team": "UTAH",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 4400
+       "sal": 7800
       },
       {
-       "name": "Joshua Moore",
-       "team": "MIA",
+       "name": "Larry Simmons",
+       "team": "UTAH",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 1000
+       "sal": 3000
+      },
+      {
+       "name": "Ricky Johnson",
+       "team": "UTAH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 2400
       }
      ],
-     "salary": 49800
+     "salary": 50000
     },
     {
      "label": "Devon Dampier captain",
@@ -3995,8 +3995,8 @@
        "sal": 4400
       },
       {
-       "name": "Joshua Moore",
-       "team": "MIA",
+       "name": "Kyri Shoels",
+       "team": "UTAH",
        "pos": "WR",
        "slot": "FLEX",
        "sal": 1000
@@ -4005,55 +4005,7 @@
      "salary": 50000
     },
     {
-     "p": 0.066,
-     "players": [
-      {
-       "name": "Devon Dampier",
-       "team": "UTAH",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 16800
-      },
-      {
-       "name": "Darian Mensah",
-       "team": "MIA",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 10600
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 10000
-      },
-      {
-       "name": "Braden Pegan",
-       "team": "UTAH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 7800
-      },
-      {
-       "name": "Elija Lofton",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3800
-      },
-      {
-       "name": "Joshua Moore",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 1000
-      }
-     ],
-     "salary": 50000
-    },
-    {
-     "p": 0.057,
+     "p": 0.06,
      "players": [
       {
        "name": "Braden Pegan",
@@ -4101,7 +4053,7 @@
      "salary": 49900
     },
     {
-     "p": 0.044,
+     "p": 0.058,
      "players": [
       {
        "name": "Devon Dampier",
@@ -4149,7 +4101,55 @@
      "salary": 50000
     },
     {
-     "p": 0.042,
+     "p": 0.048,
+     "players": [
+      {
+       "name": "Devon Dampier",
+       "team": "UTAH",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16800
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Braden Pegan",
+       "team": "UTAH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Elija Lofton",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Joshua Moore",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "p": 0.045,
      "players": [
       {
        "name": "Malachi Toney",
@@ -4187,8 +4187,8 @@
        "sal": 4400
       },
       {
-       "name": "Kyri Shoels",
-       "team": "UTAH",
+       "name": "Joshua Moore",
+       "team": "MIA",
        "pos": "WR",
        "slot": "FLEX",
        "sal": 1000
@@ -4197,7 +4197,7 @@
      "salary": 50000
     },
     {
-     "p": 0.027,
+     "p": 0.026,
      "players": [
       {
        "name": "Malachi Toney",
@@ -4245,103 +4245,7 @@
      "salary": 49600
     },
     {
-     "p": 0.019,
-     "players": [
-      {
-       "name": "Darian Mensah",
-       "team": "MIA",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 15900
-      },
-      {
-       "name": "Devon Dampier",
-       "team": "UTAH",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 11200
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 10000
-      },
-      {
-       "name": "Braden Pegan",
-       "team": "UTAH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 7800
-      },
-      {
-       "name": "Elija Lofton",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3800
-      },
-      {
-       "name": "Joshua Moore",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 1000
-      }
-     ],
-     "salary": 49700
-    },
-    {
-     "p": 0.017,
-     "players": [
-      {
-       "name": "Devon Dampier",
-       "team": "UTAH",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 16800
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 10000
-      },
-      {
-       "name": "Braden Pegan",
-       "team": "UTAH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 7800
-      },
-      {
-       "name": "Mark Fletcher Jr.",
-       "team": "MIA",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 7400
-      },
-      {
-       "name": "Creed Whittemore",
-       "team": "UTAH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4400
-      },
-      {
-       "name": "Larry Simmons",
-       "team": "UTAH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3000
-      }
-     ],
-     "salary": 49400
-    },
-    {
-     "p": 0.017,
+     "p": 0.02,
      "players": [
       {
        "name": "Darian Mensah",
@@ -4389,14 +4293,14 @@
      "salary": 49700
     },
     {
-     "p": 0.014,
+     "p": 0.018,
      "players": [
       {
-       "name": "Malachi Toney",
+       "name": "Darian Mensah",
        "team": "MIA",
-       "pos": "WR",
+       "pos": "QB",
        "slot": "CPT",
-       "sal": 15000
+       "sal": 15900
       },
       {
        "name": "Devon Dampier",
@@ -4406,11 +4310,11 @@
        "sal": 11200
       },
       {
-       "name": "Darian Mensah",
+       "name": "Malachi Toney",
        "team": "MIA",
-       "pos": "QB",
+       "pos": "WR",
        "slot": "FLEX",
-       "sal": 10600
+       "sal": 10000
       },
       {
        "name": "Braden Pegan",
@@ -4434,7 +4338,103 @@
        "sal": 1000
       }
      ],
+     "salary": 49700
+    },
+    {
+     "p": 0.014,
+     "players": [
+      {
+       "name": "Devon Dampier",
+       "team": "UTAH",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16800
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Braden Pegan",
+       "team": "UTAH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Creed Whittemore",
+       "team": "UTAH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Larry Simmons",
+       "team": "UTAH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3000
+      }
+     ],
      "salary": 49400
+    },
+    {
+     "p": 0.012,
+     "players": [
+      {
+       "name": "Devon Dampier",
+       "team": "UTAH",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 16800
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Braden Pegan",
+       "team": "UTAH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 7800
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Creed Whittemore",
+       "team": "UTAH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Noah Bennee",
+       "team": "UTAH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3400
+      }
+     ],
+     "salary": 49800
     },
     {
      "p": 0.012,
@@ -4488,18 +4488,25 @@
      "p": 0.011,
      "players": [
       {
-       "name": "Devon Dampier",
-       "team": "UTAH",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 16800
-      },
-      {
        "name": "Malachi Toney",
        "team": "MIA",
        "pos": "WR",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Devon Dampier",
+       "team": "UTAH",
+       "pos": "QB",
        "slot": "FLEX",
-       "sal": 10000
+       "sal": 11200
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10600
       },
       {
        "name": "Braden Pegan",
@@ -4509,28 +4516,21 @@
        "sal": 7800
       },
       {
-       "name": "Mark Fletcher Jr.",
+       "name": "Elija Lofton",
        "team": "MIA",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 7400
-      },
-      {
-       "name": "Creed Whittemore",
-       "team": "UTAH",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 4400
+       "sal": 3800
       },
       {
-       "name": "Noah Bennee",
-       "team": "UTAH",
+       "name": "Joshua Moore",
+       "team": "MIA",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3400
+       "sal": 1000
       }
      ],
-     "salary": 49800
+     "salary": 49400
     }
    ]
   }
