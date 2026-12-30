@@ -1,5 +1,5 @@
 {
- "asof": "10:52 AM ET, 30 Dec 2026",
+ "asof": "2:32 PM ET, 30 Dec 2026",
  "teams": {
   "KENNS": {
    "color": "#FDBB30",
@@ -1198,11 +1198,11 @@
        "sal": 3800
       },
       {
-       "name": "Noah Bennee",
-       "team": "UTAH",
+       "name": "Nic Anderson",
+       "team": "UK",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3700
+       "sal": 3600
       },
       {
        "name": "Matt Ponatoski",
@@ -1212,7 +1212,7 @@
        "sal": 4500
       }
      ],
-     "salary": 49900
+     "salary": 49800
     },
     {
      "label": "Another build",
@@ -1287,18 +1287,18 @@
        "sal": 9700
       },
       {
+       "name": "Wayshawn Parker",
+       "team": "UTAH",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
        "name": "Jovantae Barnes",
        "team": "UK",
        "pos": "RB",
        "slot": "RB",
        "sal": 5100
-      },
-      {
-       "name": "Jason Patterson",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4300
       },
       {
        "name": "Malachi Toney",
@@ -1308,18 +1308,18 @@
        "sal": 8900
       },
       {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5000
-      },
-      {
-       "name": "Creed Whittemore",
+       "name": "Braden Pegan",
        "team": "UTAH",
        "pos": "WR",
        "slot": "WR",
-       "sal": 4200
+       "sal": 7300
+      },
+      {
+       "name": "DJ Miller",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3900
       },
       {
        "name": "Zay Robinson",
@@ -1329,14 +1329,14 @@
        "sal": 3800
       },
       {
-       "name": "Darian Mensah",
-       "team": "MIA",
-       "pos": "QB",
+       "name": "Nic Anderson",
+       "team": "UK",
+       "pos": "WR",
        "slot": "S-FLEX",
-       "sal": 9000
+       "sal": 3600
       }
      ],
-     "salary": 50000
+     "salary": 49500
     },
     {
      "label": "Another build",
@@ -1349,18 +1349,18 @@
        "sal": 9700
       },
       {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6900
+      },
+      {
        "name": "Jovantae Barnes",
        "team": "UK",
        "pos": "RB",
        "slot": "RB",
        "sal": 5100
-      },
-      {
-       "name": "Jason Patterson",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4300
       },
       {
        "name": "Malachi Toney",
@@ -1370,35 +1370,35 @@
        "sal": 8900
       },
       {
-       "name": "Kenny Darby",
-       "team": "UK",
+       "name": "Braden Pegan",
+       "team": "UTAH",
        "pos": "WR",
        "slot": "WR",
-       "sal": 5200
+       "sal": 7300
+      },
+      {
+       "name": "Creed Whittemore",
+       "team": "UTAH",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4200
+      },
+      {
+       "name": "DJ Miller",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3900
       },
       {
        "name": "Zay Robinson",
        "team": "PSU",
        "pos": "WR",
-       "slot": "WR",
-       "sal": 3800
-      },
-      {
-       "name": "Brett Eskildsen",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3500
-      },
-      {
-       "name": "Darian Mensah",
-       "team": "MIA",
-       "pos": "QB",
        "slot": "S-FLEX",
-       "sal": 9000
+       "sal": 3800
       }
      ],
-     "salary": 49500
+     "salary": 49800
     }
    ],
    "note": "When two of our picks are close, we list first the one with more players from the later games, you can still swap them after the first game. Lineups are in DraftKings entry order (QB, RB, RB, WR, WR, WR, FLEX, S-FLEX), with the later-game players in FLEX and S-FLEX when the roster allows.",
@@ -1466,7 +1466,7 @@
      "salary": 49800
     },
     {
-     "p": 0.103,
+     "p": 0.109,
      "players": [
       {
        "name": "Devon Dampier",
@@ -1528,69 +1528,7 @@
      "salary": 50000
     },
     {
-     "p": 0.096,
-     "players": [
-      {
-       "name": "Devon Dampier",
-       "team": "UTAH",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 9700
-      },
-      {
-       "name": "Jovantae Barnes",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 5100
-      },
-      {
-       "name": "Jason Patterson",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4300
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 8900
-      },
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5000
-      },
-      {
-       "name": "Creed Whittemore",
-       "team": "UTAH",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 4200
-      },
-      {
-       "name": "Zay Robinson",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3800
-      },
-      {
-       "name": "Darian Mensah",
-       "team": "MIA",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 9000
-      }
-     ],
-     "salary": 50000
-    },
-    {
-     "p": 0.065,
+     "p": 0.072,
      "players": [
       {
        "name": "Devon Dampier",
@@ -1607,11 +1545,11 @@
        "sal": 6900
       },
       {
-       "name": "Jovantae Barnes",
+       "name": "Jason Patterson",
        "team": "UK",
        "pos": "RB",
        "slot": "RB",
-       "sal": 5100
+       "sal": 4300
       },
       {
        "name": "Malachi Toney",
@@ -1619,13 +1557,6 @@
        "pos": "WR",
        "slot": "WR",
        "sal": 8900
-      },
-      {
-       "name": "Braden Pegan",
-       "team": "UTAH",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 7300
       },
       {
        "name": "Zay Robinson",
@@ -1638,21 +1569,90 @@
        "name": "Brett Eskildsen",
        "team": "PSU",
        "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Mikkel Skinner",
+       "team": "UK",
+       "pos": "WR",
        "slot": "FLEX",
        "sal": 3500
       },
       {
-       "name": "Matt Ponatoski",
-       "team": "UK",
+       "name": "Darian Mensah",
+       "team": "MIA",
        "pos": "QB",
        "slot": "S-FLEX",
-       "sal": 4500
+       "sal": 9000
       }
      ],
-     "salary": 49700
+     "salary": 49600
     },
     {
-     "p": 0.065,
+     "p": 0.062,
+     "players": [
+      {
+       "name": "Devon Dampier",
+       "team": "UTAH",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 9700
+      },
+      {
+       "name": "Wayshawn Parker",
+       "team": "UTAH",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 7200
+      },
+      {
+       "name": "Jason Patterson",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4300
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 8900
+      },
+      {
+       "name": "Zay Robinson",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3800
+      },
+      {
+       "name": "Brett Eskildsen",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3500
+      },
+      {
+       "name": "Mikkel Skinner",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3500
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 9000
+      }
+     ],
+     "salary": 49900
+    },
+    {
+     "p": 0.06,
      "players": [
       {
        "name": "Devon Dampier",
@@ -1714,7 +1714,131 @@
      "salary": 50000
     },
     {
-     "p": 0.037,
+     "p": 0.06,
+     "players": [
+      {
+       "name": "Devon Dampier",
+       "team": "UTAH",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 9700
+      },
+      {
+       "name": "Jovantae Barnes",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5100
+      },
+      {
+       "name": "Jason Patterson",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 4300
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 8900
+      },
+      {
+       "name": "Benjamin Brahmer",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4600
+      },
+      {
+       "name": "Creed Whittemore",
+       "team": "UTAH",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 4200
+      },
+      {
+       "name": "Zay Robinson",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3800
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 9000
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.06,
+     "players": [
+      {
+       "name": "Devon Dampier",
+       "team": "UTAH",
+       "pos": "QB",
+       "slot": "QB",
+       "sal": 9700
+      },
+      {
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 6900
+      },
+      {
+       "name": "Jovantae Barnes",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "RB",
+       "sal": 5100
+      },
+      {
+       "name": "Malachi Toney",
+       "team": "MIA",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 8900
+      },
+      {
+       "name": "Braden Pegan",
+       "team": "UTAH",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7300
+      },
+      {
+       "name": "Zay Robinson",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 3800
+      },
+      {
+       "name": "Brett Eskildsen",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3500
+      },
+      {
+       "name": "Matt Ponatoski",
+       "team": "UK",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 4500
+      }
+     ],
+     "salary": 49700
+    },
+    {
+     "p": 0.042,
      "players": [
       {
        "name": "Devon Dampier",
@@ -1776,69 +1900,7 @@
      "salary": 49700
     },
     {
-     "p": 0.033,
-     "players": [
-      {
-       "name": "Devon Dampier",
-       "team": "UTAH",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 9700
-      },
-      {
-       "name": "Jovantae Barnes",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 5100
-      },
-      {
-       "name": "Jason Patterson",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4300
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 8900
-      },
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5000
-      },
-      {
-       "name": "Zay Robinson",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3800
-      },
-      {
-       "name": "Brett Eskildsen",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3500
-      },
-      {
-       "name": "Darian Mensah",
-       "team": "MIA",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 9000
-      }
-     ],
-     "salary": 49300
-    },
-    {
-     "p": 0.033,
+     "p": 0.041,
      "players": [
       {
        "name": "Devon Dampier",
@@ -1900,69 +1962,7 @@
      "salary": 49800
     },
     {
-     "p": 0.03,
-     "players": [
-      {
-       "name": "Devon Dampier",
-       "team": "UTAH",
-       "pos": "QB",
-       "slot": "QB",
-       "sal": 9700
-      },
-      {
-       "name": "Jovantae Barnes",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 5100
-      },
-      {
-       "name": "Jason Patterson",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "RB",
-       "sal": 4300
-      },
-      {
-       "name": "Malachi Toney",
-       "team": "MIA",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 8900
-      },
-      {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5200
-      },
-      {
-       "name": "Zay Robinson",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 3800
-      },
-      {
-       "name": "Brett Eskildsen",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3500
-      },
-      {
-       "name": "Darian Mensah",
-       "team": "MIA",
-       "pos": "QB",
-       "slot": "S-FLEX",
-       "sal": 9000
-      }
-     ],
-     "salary": 49500
-    },
-    {
-     "p": 0.03,
+     "p": 0.033,
      "players": [
       {
        "name": "Devon Dampier",
@@ -2024,7 +2024,7 @@
      "salary": 50000
     },
     {
-     "p": 0.027,
+     "p": 0.032,
      "players": [
       {
        "name": "Devon Dampier",
@@ -2034,11 +2034,11 @@
        "sal": 9700
       },
       {
-       "name": "Wayshawn Parker",
-       "team": "UTAH",
+       "name": "Mark Fletcher Jr.",
+       "team": "MIA",
        "pos": "RB",
        "slot": "RB",
-       "sal": 7200
+       "sal": 6900
       },
       {
        "name": "Jason Patterson",
@@ -2055,38 +2055,38 @@
        "sal": 8900
       },
       {
-       "name": "Braden Pegan",
+       "name": "Creed Whittemore",
        "team": "UTAH",
        "pos": "WR",
        "slot": "WR",
-       "sal": 7300
-      },
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 5000
-      },
-      {
-       "name": "Zay Robinson",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3800
+       "sal": 4200
       },
       {
        "name": "Brett Eskildsen",
        "team": "PSU",
        "pos": "WR",
-       "slot": "S-FLEX",
+       "slot": "WR",
        "sal": 3500
+      },
+      {
+       "name": "Mikkel Skinner",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3500
+      },
+      {
+       "name": "Darian Mensah",
+       "team": "MIA",
+       "pos": "QB",
+       "slot": "S-FLEX",
+       "sal": 9000
       }
      ],
-     "salary": 49700
+     "salary": 50000
     },
     {
-     "p": 0.026,
+     "p": 0.03,
      "players": [
       {
        "name": "Devon Dampier",
@@ -2117,6 +2117,13 @@
        "sal": 8900
       },
       {
+       "name": "Braden Pegan",
+       "team": "UTAH",
+       "pos": "WR",
+       "slot": "WR",
+       "sal": 7300
+      },
+      {
        "name": "Benjamin Brahmer",
        "team": "PSU",
        "pos": "WR",
@@ -2124,28 +2131,21 @@
        "sal": 4600
       },
       {
-       "name": "Creed Whittemore",
-       "team": "UTAH",
-       "pos": "WR",
-       "slot": "WR",
-       "sal": 4200
-      },
-      {
-       "name": "Zay Robinson",
+       "name": "Brett Eskildsen",
        "team": "PSU",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3800
+       "sal": 3500
       },
       {
-       "name": "Darian Mensah",
-       "team": "MIA",
+       "name": "Rocco Becht",
+       "team": "PSU",
        "pos": "QB",
        "slot": "S-FLEX",
-       "sal": 9000
+       "sal": 6500
       }
      ],
-     "salary": 49600
+     "salary": 49900
     }
    ]
   },
@@ -2897,25 +2897,11 @@
        "sal": 14700
       },
       {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
        "name": "Jovantae Barnes",
        "team": "UK",
        "pos": "RB",
        "slot": "FLEX",
        "sal": 6400
-      },
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6200
       },
       {
        "name": "Matt Ponatoski",
@@ -2925,6 +2911,20 @@
        "sal": 6000
       },
       {
+       "name": "Benjamin Brahmer",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "DJ Miller",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4000
+      },
+      {
        "name": "Zay Robinson",
        "team": "PSU",
        "pos": "WR",
@@ -2932,7 +2932,7 @@
        "sal": 3600
       }
      ],
-     "salary": 43700
+     "salary": 39500
     },
     {
      "label": "Different build",
@@ -2966,21 +2966,21 @@
        "sal": 6000
       },
       {
-       "name": "Zay Robinson",
-       "team": "PSU",
+       "name": "DJ Miller",
+       "team": "UK",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3600
+       "sal": 4000
       },
       {
-       "name": "Brett Eskildsen",
-       "team": "PSU",
+       "name": "Nic Anderson",
+       "team": "UK",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3000
+       "sal": 3200
       }
      ],
-     "salary": 42500
+     "salary": 43100
     },
     {
      "label": "Matt Ponatoski captain",
@@ -3000,13 +3000,6 @@
        "sal": 9800
       },
       {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
        "name": "Jovantae Barnes",
        "team": "UK",
        "pos": "RB",
@@ -3014,11 +3007,18 @@
        "sal": 6400
       },
       {
-       "name": "Willie Rodriguez",
+       "name": "Benjamin Brahmer",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "DJ Miller",
        "team": "UK",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 6200
+       "sal": 4000
       },
       {
        "name": "Zay Robinson",
@@ -3028,7 +3028,7 @@
        "sal": 3600
       }
      ],
-     "salary": 41800
+     "salary": 37600
     },
     {
      "label": "Jovantae Barnes captain",
@@ -3048,25 +3048,25 @@
        "sal": 9800
       },
       {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6200
-      },
-      {
        "name": "Matt Ponatoski",
        "team": "UK",
        "pos": "QB",
        "slot": "FLEX",
        "sal": 6000
+      },
+      {
+       "name": "Benjamin Brahmer",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "DJ Miller",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4000
       },
       {
        "name": "Zay Robinson",
@@ -3076,17 +3076,17 @@
        "sal": 3600
       }
      ],
-     "salary": 42000
+     "salary": 37800
     },
     {
-     "label": "Kenny Darby captain",
+     "label": "Zay Robinson captain",
      "players": [
       {
-       "name": "Kenny Darby",
-       "team": "UK",
+       "name": "Zay Robinson",
+       "team": "PSU",
        "pos": "WR",
        "slot": "CPT",
-       "sal": 10200
+       "sal": 5400
       },
       {
        "name": "Rocco Becht",
@@ -3103,13 +3103,6 @@
        "sal": 6400
       },
       {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6200
-      },
-      {
        "name": "Matt Ponatoski",
        "team": "UK",
        "pos": "QB",
@@ -3117,212 +3110,27 @@
        "sal": 6000
       },
       {
-       "name": "Zay Robinson",
-       "team": "PSU",
+       "name": "DJ Miller",
+       "team": "UK",
        "pos": "WR",
        "slot": "FLEX",
-       "sal": 3600
+       "sal": 4000
+      },
+      {
+       "name": "Nic Anderson",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3200
       }
      ],
-     "salary": 42200
+     "salary": 34800
     }
    ],
    "note": "",
    "guesses": [
     {
      "p": 0.6,
-     "players": [
-      {
-       "name": "Rocco Becht",
-       "team": "PSU",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 14700
-      },
-      {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Jovantae Barnes",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 6400
-      },
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6200
-      },
-      {
-       "name": "Matt Ponatoski",
-       "team": "UK",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 6000
-      },
-      {
-       "name": "Benjamin Brahmer",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4800
-      }
-     ],
-     "salary": 44900
-    },
-    {
-     "p": 0.04,
-     "players": [
-      {
-       "name": "Rocco Becht",
-       "team": "PSU",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 14700
-      },
-      {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Jovantae Barnes",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 6400
-      },
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6200
-      },
-      {
-       "name": "Benjamin Brahmer",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4800
-      },
-      {
-       "name": "Zay Robinson",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      }
-     ],
-     "salary": 42500
-    },
-    {
-     "p": 0.032,
-     "players": [
-      {
-       "name": "Rocco Becht",
-       "team": "PSU",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 14700
-      },
-      {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Jovantae Barnes",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 6400
-      },
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6200
-      },
-      {
-       "name": "Matt Ponatoski",
-       "team": "UK",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 6000
-      },
-      {
-       "name": "Zay Robinson",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      }
-     ],
-     "salary": 43700
-    },
-    {
-     "p": 0.03,
-     "players": [
-      {
-       "name": "Rocco Becht",
-       "team": "PSU",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 14700
-      },
-      {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6200
-      },
-      {
-       "name": "Matt Ponatoski",
-       "team": "UK",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 6000
-      },
-      {
-       "name": "Benjamin Brahmer",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4800
-      },
-      {
-       "name": "Zay Robinson",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      }
-     ],
-     "salary": 42100
-    },
-    {
-     "p": 0.022,
      "players": [
       {
        "name": "Rocco Becht",
@@ -3339,13 +3147,6 @@
        "sal": 8800
       },
       {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
        "name": "Jovantae Barnes",
        "team": "UK",
        "pos": "RB",
@@ -3353,52 +3154,11 @@
        "sal": 6400
       },
       {
-       "name": "Willie Rodriguez",
+       "name": "Matt Ponatoski",
        "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6200
-      },
-      {
-       "name": "Benjamin Brahmer",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4800
-      }
-     ],
-     "salary": 47700
-    },
-    {
-     "p": 0.019,
-     "players": [
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "CPT",
-       "sal": 9300
-      },
-      {
-       "name": "Rocco Becht",
-       "team": "PSU",
        "pos": "QB",
        "slot": "FLEX",
-       "sal": 9800
-      },
-      {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Jovantae Barnes",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 6400
+       "sal": 6000
       },
       {
        "name": "Benjamin Brahmer",
@@ -3415,250 +3175,10 @@
        "sal": 3600
       }
      ],
-     "salary": 40700
+     "salary": 44300
     },
     {
-     "p": 0.017,
-     "players": [
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "CPT",
-       "sal": 9300
-      },
-      {
-       "name": "Rocco Becht",
-       "team": "PSU",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9800
-      },
-      {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Jovantae Barnes",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 6400
-      },
-      {
-       "name": "Matt Ponatoski",
-       "team": "UK",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 6000
-      },
-      {
-       "name": "Benjamin Brahmer",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4800
-      }
-     ],
-     "salary": 43100
-    },
-    {
-     "p": 0.017,
-     "players": [
-      {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "CPT",
-       "sal": 10200
-      },
-      {
-       "name": "Rocco Becht",
-       "team": "PSU",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9800
-      },
-      {
-       "name": "Jovantae Barnes",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 6400
-      },
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6200
-      },
-      {
-       "name": "Matt Ponatoski",
-       "team": "UK",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 6000
-      },
-      {
-       "name": "Benjamin Brahmer",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4800
-      }
-     ],
-     "salary": 43400
-    },
-    {
-     "p": 0.015,
-     "players": [
-      {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "CPT",
-       "sal": 10200
-      },
-      {
-       "name": "Rocco Becht",
-       "team": "PSU",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9800
-      },
-      {
-       "name": "Jovantae Barnes",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 6400
-      },
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6200
-      },
-      {
-       "name": "Benjamin Brahmer",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4800
-      },
-      {
-       "name": "Zay Robinson",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      }
-     ],
-     "salary": 41000
-    },
-    {
-     "p": 0.014,
-     "players": [
-      {
-       "name": "Matt Ponatoski",
-       "team": "UK",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 9000
-      },
-      {
-       "name": "Rocco Becht",
-       "team": "PSU",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9800
-      },
-      {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Jovantae Barnes",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 6400
-      },
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6200
-      },
-      {
-       "name": "Benjamin Brahmer",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4800
-      }
-     ],
-     "salary": 43000
-    },
-    {
-     "p": 0.013,
-     "players": [
-      {
-       "name": "Benjamin Brahmer",
-       "team": "PSU",
-       "pos": "WR",
-       "slot": "CPT",
-       "sal": 7200
-      },
-      {
-       "name": "Rocco Becht",
-       "team": "PSU",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9800
-      },
-      {
-       "name": "Kenny Darby",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Jovantae Barnes",
-       "team": "UK",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 6400
-      },
-      {
-       "name": "Willie Rodriguez",
-       "team": "UK",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6200
-      },
-      {
-       "name": "Matt Ponatoski",
-       "team": "UK",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 6000
-      }
-     ],
-     "salary": 42400
-    },
-    {
-     "p": 0.013,
+     "p": 0.058,
      "players": [
       {
        "name": "Rocco Becht",
@@ -3704,6 +3224,486 @@
       }
      ],
      "salary": 41700
+    },
+    {
+     "p": 0.029,
+     "players": [
+      {
+       "name": "Rocco Becht",
+       "team": "PSU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 14700
+      },
+      {
+       "name": "Carson Hansen",
+       "team": "PSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Jovantae Barnes",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Willie Rodriguez",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Benjamin Brahmer",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Zay Robinson",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 44500
+    },
+    {
+     "p": 0.027,
+     "players": [
+      {
+       "name": "Rocco Becht",
+       "team": "PSU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 14700
+      },
+      {
+       "name": "Carson Hansen",
+       "team": "PSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Jovantae Barnes",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Willie Rodriguez",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Matt Ponatoski",
+       "team": "UK",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Benjamin Brahmer",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4800
+      }
+     ],
+     "salary": 46900
+    },
+    {
+     "p": 0.027,
+     "players": [
+      {
+       "name": "Rocco Becht",
+       "team": "PSU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 14700
+      },
+      {
+       "name": "Jovantae Barnes",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Matt Ponatoski",
+       "team": "UK",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Benjamin Brahmer",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Jason Patterson",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 4200
+      },
+      {
+       "name": "Zay Robinson",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 39700
+    },
+    {
+     "p": 0.019,
+     "players": [
+      {
+       "name": "Benjamin Brahmer",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 7200
+      },
+      {
+       "name": "Rocco Becht",
+       "team": "PSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Carson Hansen",
+       "team": "PSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Jovantae Barnes",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Matt Ponatoski",
+       "team": "UK",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Zay Robinson",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 41800
+    },
+    {
+     "p": 0.018,
+     "players": [
+      {
+       "name": "Jovantae Barnes",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 9600
+      },
+      {
+       "name": "Rocco Becht",
+       "team": "PSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Carson Hansen",
+       "team": "PSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Matt Ponatoski",
+       "team": "UK",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Benjamin Brahmer",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Zay Robinson",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 42600
+    },
+    {
+     "p": 0.018,
+     "players": [
+      {
+       "name": "Rocco Becht",
+       "team": "PSU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 14700
+      },
+      {
+       "name": "Carson Hansen",
+       "team": "PSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Willie Rodriguez",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Matt Ponatoski",
+       "team": "UK",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Benjamin Brahmer",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Zay Robinson",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 44100
+    },
+    {
+     "p": 0.018,
+     "players": [
+      {
+       "name": "Benjamin Brahmer",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 7200
+      },
+      {
+       "name": "Rocco Becht",
+       "team": "PSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Jovantae Barnes",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Willie Rodriguez",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Matt Ponatoski",
+       "team": "UK",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Zay Robinson",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 39200
+    },
+    {
+     "p": 0.017,
+     "players": [
+      {
+       "name": "Jovantae Barnes",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "CPT",
+       "sal": 9600
+      },
+      {
+       "name": "Rocco Becht",
+       "team": "PSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Willie Rodriguez",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Matt Ponatoski",
+       "team": "UK",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Benjamin Brahmer",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Zay Robinson",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 40000
+    },
+    {
+     "p": 0.016,
+     "players": [
+      {
+       "name": "Rocco Becht",
+       "team": "PSU",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 14700
+      },
+      {
+       "name": "Carson Hansen",
+       "team": "PSU",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8800
+      },
+      {
+       "name": "Jovantae Barnes",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Willie Rodriguez",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Matt Ponatoski",
+       "team": "UK",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 6000
+      },
+      {
+       "name": "Zay Robinson",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 45700
+    },
+    {
+     "p": 0.014,
+     "players": [
+      {
+       "name": "Matt Ponatoski",
+       "team": "UK",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 9000
+      },
+      {
+       "name": "Rocco Becht",
+       "team": "PSU",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9800
+      },
+      {
+       "name": "Jovantae Barnes",
+       "team": "UK",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Willie Rodriguez",
+       "team": "UK",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6200
+      },
+      {
+       "name": "Benjamin Brahmer",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4800
+      },
+      {
+       "name": "Zay Robinson",
+       "team": "PSU",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 39800
     }
    ]
   },
