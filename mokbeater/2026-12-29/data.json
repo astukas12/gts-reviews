@@ -1,5 +1,5 @@
 {
- "asof": "4:56 PM ET, 29 Dec 2026",
+ "asof": "7:58 PM ET, 29 Dec 2026",
  "teams": {
   "KENNS": {
    "color": "#FDBB30",
@@ -2748,6 +2748,150 @@
      "label": "Our top pick",
      "players": [
       {
+       "name": "Keisean Henderson",
+       "team": "UH",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Dylan Raiola",
+       "team": "ORE",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Makhi Hughes",
+       "team": "UH",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Amare Thomas",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Jamari Johnson",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Evan Stewart",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 48800
+    },
+    {
+     "label": "Different build",
+     "players": [
+      {
+       "name": "Keisean Henderson",
+       "team": "UH",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Dylan Raiola",
+       "team": "ORE",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Makhi Hughes",
+       "team": "UH",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Amare Thomas",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Dierre Hill Jr.",
+       "team": "ORE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "DJ Butler",
+       "team": "UH",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 1000
+      }
+     ],
+     "salary": 48400
+    },
+    {
+     "label": "Amare Thomas captain",
+     "players": [
+      {
+       "name": "Amare Thomas",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "CPT",
+       "sal": 12000
+      },
+      {
+       "name": "Keisean Henderson",
+       "team": "UH",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 10000
+      },
+      {
+       "name": "Dylan Raiola",
+       "team": "ORE",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Makhi Hughes",
+       "team": "UH",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
+      },
+      {
+       "name": "Dierre Hill Jr.",
+       "team": "ORE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7200
+      },
+      {
+       "name": "Koby Young",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 50000
+    },
+    {
+     "label": "Dylan Raiola captain",
+     "players": [
+      {
        "name": "Dylan Raiola",
        "team": "ORE",
        "pos": "QB",
@@ -2793,150 +2937,6 @@
      "salary": 49700
     },
     {
-     "label": "Different build",
-     "players": [
-      {
-       "name": "Dylan Raiola",
-       "team": "ORE",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 13500
-      },
-      {
-       "name": "Keisean Henderson",
-       "team": "UH",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 10000
-      },
-      {
-       "name": "Dakorien Moore",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 9400
-      },
-      {
-       "name": "Amare Thomas",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8000
-      },
-      {
-       "name": "Jamari Johnson",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4400
-      },
-      {
-       "name": "Evan Stewart",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4200
-      }
-     ],
-     "salary": 49500
-    },
-    {
-     "label": "Keisean Henderson captain",
-     "players": [
-      {
-       "name": "Keisean Henderson",
-       "team": "UH",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 15000
-      },
-      {
-       "name": "Dylan Raiola",
-       "team": "ORE",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9000
-      },
-      {
-       "name": "Amare Thomas",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8000
-      },
-      {
-       "name": "Dierre Hill Jr.",
-       "team": "ORE",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 7200
-      },
-      {
-       "name": "Patrick Overmyer",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Koby Young",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      }
-     ],
-     "salary": 49600
-    },
-    {
-     "label": "Amare Thomas captain",
-     "players": [
-      {
-       "name": "Amare Thomas",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "CPT",
-       "sal": 12000
-      },
-      {
-       "name": "Keisean Henderson",
-       "team": "UH",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 10000
-      },
-      {
-       "name": "Dylan Raiola",
-       "team": "ORE",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9000
-      },
-      {
-       "name": "Dierre Hill Jr.",
-       "team": "ORE",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 7200
-      },
-      {
-       "name": "Patrick Overmyer",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Evan Stewart",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4200
-      }
-     ],
-     "salary": 49200
-    },
-    {
      "label": "Evan Stewart captain",
      "players": [
       {
@@ -2954,18 +2954,18 @@
        "sal": 10000
       },
       {
-       "name": "Dakorien Moore",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 9400
-      },
-      {
        "name": "Dylan Raiola",
        "team": "ORE",
        "pos": "QB",
        "slot": "FLEX",
        "sal": 9000
+      },
+      {
+       "name": "Makhi Hughes",
+       "team": "UH",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 8200
       },
       {
        "name": "Amare Thomas",
@@ -2982,7 +2982,7 @@
        "sal": 7200
       }
      ],
-     "salary": 49900
+     "salary": 48700
     }
    ],
    "note": "",
@@ -3036,7 +3036,7 @@
      "salary": 50000
     },
     {
-     "p": 0.113,
+     "p": 0.093,
      "players": [
       {
        "name": "Dylan Raiola",
@@ -3084,7 +3084,7 @@
      "salary": 49500
     },
     {
-     "p": 0.086,
+     "p": 0.088,
      "players": [
       {
        "name": "Dylan Raiola",
@@ -3132,7 +3132,7 @@
      "salary": 49900
     },
     {
-     "p": 0.054,
+     "p": 0.052,
      "players": [
       {
        "name": "Amare Thomas",
@@ -3180,7 +3180,7 @@
      "salary": 49600
     },
     {
-     "p": 0.051,
+     "p": 0.039,
      "players": [
       {
        "name": "Jamari Johnson",
@@ -3228,199 +3228,7 @@
      "salary": 49800
     },
     {
-     "p": 0.023,
-     "players": [
-      {
-       "name": "Keisean Henderson",
-       "team": "UH",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 15000
-      },
-      {
-       "name": "Dylan Raiola",
-       "team": "ORE",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9000
-      },
-      {
-       "name": "Amare Thomas",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8000
-      },
-      {
-       "name": "Patrick Overmyer",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Jeremiah McClellan",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6400
-      },
-      {
-       "name": "Jamari Johnson",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4400
-      }
-     ],
-     "salary": 49600
-    },
-    {
-     "p": 0.019,
-     "players": [
-      {
-       "name": "Keisean Henderson",
-       "team": "UH",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 15000
-      },
-      {
-       "name": "Dylan Raiola",
-       "team": "ORE",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9000
-      },
-      {
-       "name": "Amare Thomas",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 8000
-      },
-      {
-       "name": "Brandon Smith",
-       "team": "ORE",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 7400
-      },
-      {
-       "name": "Patrick Overmyer",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Koby Young",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 3600
-      }
-     ],
-     "salary": 49800
-    },
-    {
-     "p": 0.018,
-     "players": [
-      {
-       "name": "Keisean Henderson",
-       "team": "UH",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 15000
-      },
-      {
-       "name": "Dakorien Moore",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 9400
-      },
-      {
-       "name": "Dylan Raiola",
-       "team": "ORE",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9000
-      },
-      {
-       "name": "Patrick Overmyer",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Jamari Johnson",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4400
-      },
-      {
-       "name": "Evan Stewart",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4200
-      }
-     ],
-     "salary": 48800
-    },
-    {
-     "p": 0.009,
-     "players": [
-      {
-       "name": "Keisean Henderson",
-       "team": "UH",
-       "pos": "QB",
-       "slot": "CPT",
-       "sal": 15000
-      },
-      {
-       "name": "Dakorien Moore",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 9400
-      },
-      {
-       "name": "Dylan Raiola",
-       "team": "ORE",
-       "pos": "QB",
-       "slot": "FLEX",
-       "sal": 9000
-      },
-      {
-       "name": "Brandon Smith",
-       "team": "ORE",
-       "pos": "RB",
-       "slot": "FLEX",
-       "sal": 7400
-      },
-      {
-       "name": "Jamari Johnson",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4400
-      },
-      {
-       "name": "Evan Stewart",
-       "team": "ORE",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 4200
-      }
-     ],
-     "salary": 49400
-    },
-    {
-     "p": 0.007,
+     "p": 0.029,
      "players": [
       {
        "name": "Keisean Henderson",
@@ -3468,7 +3276,199 @@
      "salary": 48800
     },
     {
-     "p": 0.007,
+     "p": 0.028,
+     "players": [
+      {
+       "name": "Keisean Henderson",
+       "team": "UH",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Dylan Raiola",
+       "team": "ORE",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Amare Thomas",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Patrick Overmyer",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6800
+      },
+      {
+       "name": "Jeremiah McClellan",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6400
+      },
+      {
+       "name": "Jamari Johnson",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      }
+     ],
+     "salary": 49600
+    },
+    {
+     "p": 0.025,
+     "players": [
+      {
+       "name": "Keisean Henderson",
+       "team": "UH",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Dylan Raiola",
+       "team": "ORE",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Amare Thomas",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 8000
+      },
+      {
+       "name": "Brandon Smith",
+       "team": "ORE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Patrick Overmyer",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6800
+      },
+      {
+       "name": "Koby Young",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 3600
+      }
+     ],
+     "salary": 49800
+    },
+    {
+     "p": 0.014,
+     "players": [
+      {
+       "name": "Keisean Henderson",
+       "team": "UH",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Dakorien Moore",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Dylan Raiola",
+       "team": "ORE",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Patrick Overmyer",
+       "team": "UH",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 6800
+      },
+      {
+       "name": "Jamari Johnson",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Evan Stewart",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 48800
+    },
+    {
+     "p": 0.012,
+     "players": [
+      {
+       "name": "Keisean Henderson",
+       "team": "UH",
+       "pos": "QB",
+       "slot": "CPT",
+       "sal": 15000
+      },
+      {
+       "name": "Dakorien Moore",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 9400
+      },
+      {
+       "name": "Dylan Raiola",
+       "team": "ORE",
+       "pos": "QB",
+       "slot": "FLEX",
+       "sal": 9000
+      },
+      {
+       "name": "Brandon Smith",
+       "team": "ORE",
+       "pos": "RB",
+       "slot": "FLEX",
+       "sal": 7400
+      },
+      {
+       "name": "Jamari Johnson",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4400
+      },
+      {
+       "name": "Evan Stewart",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
+      }
+     ],
+     "salary": 49400
+    },
+    {
+     "p": 0.008,
      "players": [
       {
        "name": "Keisean Henderson",
@@ -3516,7 +3516,7 @@
      "salary": 49400
     },
     {
-     "p": 0.007,
+     "p": 0.006,
      "players": [
       {
        "name": "Keisean Henderson",
@@ -3540,18 +3540,11 @@
        "sal": 8000
       },
       {
-       "name": "Patrick Overmyer",
-       "team": "UH",
-       "pos": "WR",
-       "slot": "FLEX",
-       "sal": 6800
-      },
-      {
-       "name": "Re'Shaun Sanford II",
-       "team": "UH",
+       "name": "Brandon Smith",
+       "team": "ORE",
        "pos": "RB",
        "slot": "FLEX",
-       "sal": 5600
+       "sal": 7400
       },
       {
        "name": "Jamari Johnson",
@@ -3559,9 +3552,16 @@
        "pos": "WR",
        "slot": "FLEX",
        "sal": 4400
+      },
+      {
+       "name": "Evan Stewart",
+       "team": "ORE",
+       "pos": "WR",
+       "slot": "FLEX",
+       "sal": 4200
       }
      ],
-     "salary": 48800
+     "salary": 48000
     }
    ]
   }
